@@ -2,14 +2,6 @@ name: Frontend checks
 
 on:
   pull_request:
-    paths:
-      - 'frontend/**'
-      - 'src/agentic_rag/data_platform/**'
-      - 'src/agentic_rag/retrieval/**'
-      - 'tests/test_html_table_rows.py'
-      - 'tests/test_published_retrieval.py'
-      - 'scripts/verify_financial_context.py'
-      - '.github/workflows/frontend-checks.yml'
   push:
     branches:
       - 'feat/-nex-frontend'
