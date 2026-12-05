@@ -1,0 +1,267 @@
+{
+  "recorded_at": "2026-11-28T03:08:42.354826+00:00",
+  "source_commit": "5443b0b0e5a1b5b69b06bed8f7b8c85b08d54489",
+  "scope": "Authorized body-free document catalog, binary keyset revision navigation and auditable cleaning quality rejection",
+  "passed": true,
+  "whole_platform_enterprise_acceptance": false,
+  "schema_version": 6,
+  "cleaning_policy_version": "standard-text-v2",
+  "local": {
+    "source_tests": 547,
+    "installed_wheel_tests": 547,
+    "catalog_contract_sqlite_and_api_tests": 25,
+    "cleaning_quality_tests": 24,
+    "ruff_check": "passed",
+    "ruff_format_files": 158,
+    "build": "sdist and wheel passed",
+    "wheel_runtime_files_match_source": 89,
+    "compatible_installed_dependencies": 195,
+    "compose_config": "passed with synthetic required inputs; no deploy",
+    "configured_secret_scan": "passed",
+    "artifact_sha256": {
+      "agentic_rag_backend-0.1.0-py3-none-any.whl": "e789140462ba5da362c3ffce0d11debfe6bc9e7e1cc3f8acd70880a685c15fec",
+      "agentic_rag_backend-0.1.0.tar.gz": "4a5dfa184a27570ea5bd244288b181893533632ca015d11f046bc4aecc9ea63c"
+    }
+  },
+  "native_batch": {
+    "catalog": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "v5_to_v6_preserves_real_catalog_and_acl": true,
+          "native_acl_before_pagination_binary_order_and_literal_filters": true,
+          "native_sql_never_selects_bodies_or_full_quality_report": true,
+          "real_worker_quality_rejection_report_and_no_index_leak": true,
+          "real_worker_forged_marker_cannot_hide_pii_or_enter_index": true,
+          "native_latest_tombstone_never_resurrects_old_published_revision": true,
+          "native_check_rolls_back_quality_report_lineage_and_job_finish": true,
+          "revocation_and_quality_report_survive_restart": true,
+          "stream_cleaned": true,
+          "schema_cleaned": true,
+          "completed": true
+        },
+        "counts": {
+          "http_assertions": 15,
+          "bounded_real_sql_reads": 3,
+          "worker_messages": 9
+        }
+      }
+    },
+    "acl": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "v3_to_v4_preserves_six_real_row_types": true,
+          "legacy_default_deny": true,
+          "explicit_bootstrap_dry_run_apply_audit_immutable_owner": true,
+          "signed_identity_default_deny_cross_tenant_and_forged_system": true,
+          "owner_immutable_and_put_metadata_cannot_escalate": true,
+          "reader_read_only": true,
+          "editor_processes_rebuilds_and_inherits_owner_without_management": true,
+          "manager_and_explicit_document_grant": true,
+          "native_audit_check_rolls_back_grant_and_event": true,
+          "inheritance_disabled_survives_restart": true,
+          "source_revocation_survives_restart": true,
+          "real_worker_completes_revoked_submitter_task_with_sql_index": true,
+          "audit_contains_only_safe_fields_and_types": true,
+          "stream_cleaned": true,
+          "schema_cleaned": true,
+          "completed": true
+        },
+        "counts": {
+          "migration_preserved_rows": 7,
+          "http_assertions": 90,
+          "native_check_violations": 1,
+          "worker_messages": 3,
+          "sql_index_chunks": 1,
+          "audit_events": 16
+        }
+      }
+    },
+    "outbox": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "requires_isolated_disposable_database": true,
+          "v2_to_current_preserves_job_and_lease": true,
+          "kill_after_commit_before_enqueue": true,
+          "crash_worker_replays_and_acks": true,
+          "native_enqueue_marker_rollback": true,
+          "duplicate_once_and_acked": true,
+          "two_pg_connections_one_dispatch": true,
+          "parallel_dispatch_processed_and_acked": true,
+          "controlled_queue_fault_backoff": true,
+          "backoff_skips_probe_without_job_retry": true,
+          "real_redis_restored_worker_replays": true,
+          "same_worker_recovers_after_native_redis_pause": true,
+          "outbox_database_error_rolls_back_entire_intake": true,
+          "cleanup_completed": true
+        },
+        "counts_before_cleanup": {
+          "parallel_dispatches": 1,
+          "redis_loop_network_errors": 11,
+          "processing_outbox": 5,
+          "processing_leases": 1,
+          "index_records": 5,
+          "chunks": 5,
+          "lineage_events": 10,
+          "processing_jobs": 6,
+          "document_versions": 5,
+          "raw_objects": 5,
+          "original_uploads": 0,
+          "data_sources": 1
+        }
+      }
+    },
+    "intake": {
+      "exit": 0,
+      "report": {
+        "scope": "real_postgresql_and_redis_intake_reliability",
+        "database": {
+          "passed": true,
+          "checks": {
+            "four_actual_connections": true,
+            "concurrent_versions_contiguous": true,
+            "no_revision_lost": true,
+            "one_job_and_lineage_per_revision": true,
+            "actual_db_error_rolled_back_all_tables": true,
+            "nested_intake_rejected_before_dispatch": true,
+            "failed_intake_did_not_consume_revision": true,
+            "revision_conflict_keeps_original": true
+          },
+          "allocated_revisions": 33
+        },
+        "queue": {
+          "passed": true,
+          "checks": {
+            "active_oldest_does_not_hide_stale": true,
+            "one_receive_claims_only_one": true,
+            "second_pending_delivered": true,
+            "all_deliveries_acknowledged": true,
+            "empty_poll_returns_without_block_zero": true
+          },
+          "empty_poll_seconds": 0.0008
+        },
+        "passed": true
+      }
+    },
+    "containers_removed": 2,
+    "all_created_containers_removed": true,
+    "images_created": 0,
+    "passed": true
+  },
+  "real_pdf": {
+    "scope": "authenticated_asgi_real_pdf_sqlite_pipeline",
+    "passed": true,
+    "checks": {
+      "binary_upload_accepted": true,
+      "processing_http_success": true,
+      "raw_bytes_unchanged": true,
+      "raw_checksum_matches": true,
+      "succeeded_job": true,
+      "chunks_have_source_pages": true,
+      "document_inspection_has_no_body": true,
+      "parsing_provenance_in_lineage": true,
+      "known_source_page_match": true
+    },
+    "source_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+    "source_bytes": 3626217,
+    "parsing": {
+      "parser": "pypdf-v1",
+      "section_count": 143,
+      "source_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30"
+    },
+    "chunks": 200,
+    "job_status": "succeeded",
+    "elapsed_seconds": 5.866,
+    "limits": "No model, remote index, deployment or memory-ceiling acceptance"
+  },
+  "test_harness_failures": [
+    {
+      "reason": "Acceptance projection used id instead of chunk_id for SQL index records; corrected verifier",
+      "safe_report": {
+        "catalog": {
+          "exit": 1,
+          "report": {
+            "passed": false,
+            "checks": {
+              "v5_to_v6_preserves_real_catalog_and_acl": true,
+              "native_acl_before_pagination_binary_order_and_literal_filters": true,
+              "native_sql_never_selects_bodies_or_full_quality_report": true,
+              "stream_cleaned": true,
+              "schema_cleaned": true,
+              "completed": false
+            },
+            "counts": {
+              "http_assertions": 10,
+              "bounded_real_sql_reads": 3,
+              "worker_messages": 5,
+              "UndefinedColumn": 1
+            }
+          }
+        },
+        "error_type": "RuntimeError",
+        "containers_removed": 2,
+        "all_created_containers_removed": true,
+        "images_created": 0,
+        "passed": false
+      }
+    },
+    {
+      "reason": "Added forged-marker fixture needed its configured retries; verifier drain budget now derives from max_attempts",
+      "safe_report": {
+        "catalog": {
+          "exit": 1,
+          "report": {
+            "passed": false,
+            "checks": {
+              "v5_to_v6_preserves_real_catalog_and_acl": true,
+              "native_acl_before_pagination_binary_order_and_literal_filters": true,
+              "native_sql_never_selects_bodies_or_full_quality_report": true,
+              "real_worker_quality_rejection_report_and_no_index_leak": true,
+              "stream_cleaned": true,
+              "schema_cleaned": true,
+              "completed": false
+            },
+            "counts": {
+              "http_assertions": 11,
+              "bounded_real_sql_reads": 3,
+              "worker_messages": 8,
+              "AssertionError": 1
+            }
+          }
+        },
+        "error_type": "RuntimeError",
+        "containers_removed": 2,
+        "all_created_containers_removed": true,
+        "images_created": 0,
+        "passed": false
+      }
+    }
+  ],
+  "resources": {
+    "new_images": 0,
+    "postgres_memory_limit_bytes": 268435456,
+    "redis_memory_limit_bytes": 67108864,
+    "each_batch_reuses_one_pg_and_one_redis_for_all_verifiers": true,
+    "all_temporary_containers_and_schema_stream_data_removed": true,
+    "temporary_credentials_removed": true,
+    "preexisting_qdrant_cassandra_bookie_untouched": true,
+    "local_models_loaded": 0,
+    "model_api_calls": 0,
+    "no_new_runtime_dependencies": true
+  },
+  "boundaries": [
+    "Current-state pages; no cross-request snapshot or tenant-wide total",
+    "Exact per-section line deduplication, not cross-document/semantic deduplication",
+    "New redaction ratios count replaced characters; PII-dense documents can now be rejected rather than silently published",
+    "Trusted worker-owned cleaning policy injection; no user regex/configuration API or regex time sandbox",
+    "Actual ASGI app, PostgreSQL/Redis and SQL index, not external TCP/TLS ingress or PipesHub/rag_search acceptance",
+    "Remote-original S3 network verification from the earlier batch was not repeated here",
+    "No Data-Juicer operators, Word/Excel/OCR or enterprise/database/Web connector integration in this batch",
+    "No production throughput, multi-replica partition, backup/restore or whole-platform laptop capacity acceptance"
+  ]
+}

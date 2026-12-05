@@ -1,0 +1,92 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.presence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.option {
+  position: relative;
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: var(--nex-muted);
+  font-size: 12px;
+  cursor: pointer;
+  transition:
+    color var(--motion-hover),
+    background-color var(--motion-hover);
+}
+
+.option input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+
+.option[data-checked='true'] {
+  border-color: var(--nex-border);
+  background: var(--nex-subtle);
+  color: var(--nex-text);
+}
+
+.option:focus-within {
+  outline: 2px solid var(--nex-accent);
+  outline-offset: 2px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #28a67b;
+}
+
+.dot[data-status='忙碌'],
+.dot[data-status='勿扰'] {
+  background: #d56363;
+}
+
+.dot[data-status='离开'] {
+  background: #c49743;
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+@media (hover: hover) {
+  .option:hover {
+    background: var(--nex-subtle);
+    color: var(--nex-text);
+  }
+}

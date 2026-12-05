@@ -1,0 +1,233 @@
+.page {
+  padding-top: 32px;
+}
+
+.page h1 {
+  font-size: 30px;
+  letter-spacing: -0.025em;
+}
+
+.page > :first-child {
+  flex-wrap: nowrap;
+}
+
+.page > :first-child > div:first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.toolbar {
+  padding: 14px;
+  background: var(--nex-subtle);
+  border-radius: 12px;
+}
+
+.personalDrive {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  grid-column: 1 / -1;
+  overflow: hidden;
+  min-height: 218px;
+  padding: 28px 32px;
+  border: 0;
+  border-radius: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 240ms var(--nex-ease);
+}
+
+.personalDrive[type='button'] {
+  background: #252e40;
+  color: #fff;
+}
+
+.personalDrive::before {
+  position: absolute;
+  content: '';
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 74% 0%, rgb(121 151 222 / 22%), transparent 65%);
+}
+
+.personalDrive[type='button']:hover {
+  background: #2c3850;
+}
+
+.driveContent {
+  position: relative;
+  z-index: 2;
+}
+
+.driveHeading {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.driveHeading h2 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: 550;
+  letter-spacing: -0.025em;
+}
+
+.driveHeading > svg:last-child {
+  color: #b3c0d8;
+  margin-left: 2px;
+}
+
+.driveContent > p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #c0cadd;
+  margin: 14px 0;
+}
+
+.driveContent :global([data-slot='badge']) {
+  color: #c6d0e3;
+  border-color: #526079;
+}
+
+.driveFooter {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-top: 26px;
+  font-size: 11px;
+  color: #c0cadd;
+}
+
+.driveFooter > span:last-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+}
+
+.drivePreview {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  color: #9baac6;
+  perspective: 900px;
+  transform-style: preserve-3d;
+}
+
+.document {
+  position: absolute;
+  width: 150px;
+  height: 168px;
+  border-radius: 12px;
+  background: linear-gradient(130deg, #fff, #e7edf8);
+  padding: 18px;
+  color: #4261a9;
+  box-shadow: 6px 22px 30px rgb(9 16 30 / 30%);
+  transform: translate3d(0, 12px, 35px) rotateX(8deg) rotateY(-12deg) rotateZ(5deg);
+  transition: transform 320ms var(--nex-ease);
+}
+
+.document[data-position='0'] {
+  transform: translate3d(-80px, 15px, -20px) rotateX(10deg) rotateY(-15deg) rotateZ(-12deg);
+  background: #c8d4ee;
+}
+
+.document[data-position='1'] {
+  transform: translate3d(58px, 28px, 0) rotateX(10deg) rotateY(-12deg) rotateZ(15deg);
+  background: #e1e7f4;
+}
+
+.personalDrive:hover .document[data-position='0'] {
+  transform: translate3d(-92px, 10px, -10px) rotateX(4deg) rotateY(-8deg) rotateZ(-15deg);
+}
+
+.personalDrive:hover .document[data-position='1'] {
+  transform: translate3d(70px, 22px, 15px) rotateX(4deg) rotateY(-6deg) rotateZ(18deg);
+}
+
+.personalDrive:hover .document[data-position='2'] {
+  transform: translate3d(0, 0, 55px) rotateX(3deg) rotateY(-5deg) rotateZ(2deg);
+}
+
+.document strong {
+  display: block;
+  color: #26354d;
+  font-size: 11px;
+  line-height: 1.6;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin: 16px 0 4px;
+}
+
+.document > span {
+  display: block;
+  font-size: 9px;
+  color: #61708b;
+}
+
+.document > i {
+  display: block;
+  height: 4px;
+  border-radius: 2px;
+  background: #c7d2e6;
+  margin-top: 10px;
+}
+
+.document > i:last-child {
+  width: 60%;
+}
+
+@media (width <= 1000px) {
+  .personalDrive {
+    grid-template-columns: 1.2fr 0.8fr;
+    padding: 24px;
+  }
+
+  .document {
+    width: 125px;
+    height: 165px;
+    padding: 14px;
+  }
+
+  .document[data-position='0'] {
+    transform: translate(-40px, 15px) rotate(-12deg);
+  }
+
+  .document[data-position='1'] {
+    transform: translate(35px, 28px) rotate(15deg);
+  }
+
+  .driveFooter {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (width <= 650px) {
+  .page {
+    padding-top: 24px;
+  }
+
+  .page h1 {
+    font-size: 26px;
+  }
+
+  .toolbar {
+    padding: 12px;
+  }
+
+  .personalDrive {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .drivePreview {
+    display: none;
+  }
+
+  .driveContent > p {
+    font-size: 12px;
+  }
+}

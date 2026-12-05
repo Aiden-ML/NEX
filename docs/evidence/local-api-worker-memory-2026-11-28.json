@@ -1,0 +1,25 @@
+{
+  "recorded_at": "2026-11-28T07:25:45.9189856Z",
+  "scope": "Actual Windows API and Worker processes with a PostgreSQL and Redis SQL-index fixture; reports per-process resident memory, without native RAG load",
+  "evidence": {
+    "checks": {
+      "real_worker_consumes_pg_redis_job": true,
+      "valid_resident_memory_for_both_children": true,
+      "api_child_reaped": true,
+      "worker_child_reaped": true,
+      "cleanup_completed": true
+    },
+    "passed": true,
+    "scope": "Real production API and worker with PostgreSQL and Redis fixture and SQL index. No native RAG load.",
+    "memory": {
+      "api": {
+        "resident_bytes": 145444864,
+        "peak_resident_bytes": 147542016
+      },
+      "worker": {
+        "resident_bytes": 144400384,
+        "peak_resident_bytes": 144400384
+      }
+    }
+  }
+}

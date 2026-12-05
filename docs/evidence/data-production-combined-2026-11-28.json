@@ -1,0 +1,144 @@
+{
+  "recorded_at": "2026-11-28T06:33:20.4209820Z",
+  "source_base": "50059d79be60ab936bbfef8f9a8a5f77fcb6e4d4",
+  "scope": "Production API and Worker processes over TCP with real PostgreSQL source and state, Redis, SeaweedFS S3, Data-Juicer, PipesHub, and hosted embedding. Disconnect and restore the application-side Redis path.",
+  "passed": true,
+  "compose_configuration": "base, managed PipesHub, and source collection overlays validated together",
+  "resource_sample": {
+    "interval_seconds_approximate": 7.5,
+    "samples": 29,
+    "all_service_containers_samples": 14,
+    "min_host_available_memory_mib": 305,
+    "min_host_available_memory_mib_with_all_service_containers_running": 451,
+    "peak_combined_service_container_memory_mib": 4389.8,
+    "server_processes_outside_docker": [
+      "platform API",
+      "platform worker",
+      "Data-Juicer",
+      "SeaweedFS"
+    ],
+    "scope": "Point samples on one laptop during one snapshot publication and query workflow"
+  },
+  "live": {
+    "mode": "production",
+    "health": {
+      "api": true,
+      "connectors": true,
+      "query": true,
+      "indexing": true
+    },
+    "passed": true,
+    "embedding_config": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true
+      },
+      "passed": true
+    },
+    "remote_embedding": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true,
+        "native_query_embedding": true
+      },
+      "embedding_dimension": 1024,
+      "passed": true
+    },
+    "parent_verifier": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true,
+        "real_owner_login": true,
+        "kb_push_enabled": true,
+        "parent_completed": true,
+        "original_encrypted_settings_restored": true
+      },
+      "parent": {
+        "checks": {
+          "real_fixtures_ready": true,
+          "production_verifier_passed": true,
+          "both_workflow_containers_removed": true
+        },
+        "new_docker_images": 0,
+        "passed": true,
+        "production": {
+          "checks": {
+            "collected_and_durably_queued_during_redis_partition": true,
+            "unpublished_snapshot_has_no_evidence": true,
+            "s3_received_exact_read_only_postgres_snapshot": true,
+            "same_worker_automatically_recovers_outbox_delivery": true,
+            "native_index_and_version_published": true,
+            "real_data_juicer_preprocessor_recorded": true,
+            "rag_search_returns_postgres_row_citation": true,
+            "ungranted_reader_has_no_evidence": true,
+            "granted_reader_has_same_row_citation": true,
+            "revocation_removes_evidence": true,
+            "duplicate_collection_reuses_version_and_job": true,
+            "published_lineage_links_snapshot_and_chunks": true,
+            "deletion_hides_evidence_and_preserves_s3_original": true
+          },
+          "processing_attempt": 0,
+          "redis_recovery_to_publication_seconds": 60.03,
+          "passed": true
+        }
+      },
+      "passed": true
+    },
+    "container_states": {
+      "indexing": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "query": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "connectors": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "api": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 402653184
+      },
+      "seed-blobs": {
+        "running": false,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 134217728
+      },
+      "qdrant": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 134217728
+      },
+      "neo4j": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 805306368
+      },
+      "redis": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 100663296
+      },
+      "mongo": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 402653184
+      }
+    },
+    "containers_removed": 9,
+    "all_created_containers_removed": true,
+    "unrelated_container_states_preserved": true
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-28",
+  "scope": "Installed wheel, real PostgreSQL 16.16 and Redis 7.4.12, separate collector processes, a loopback HTTP export and a PostgreSQL relation. Redis recovery uses the actual Worker and PostgreSQL reference index.",
+  "checks": {
+    "operator_rejects_actor_without_source_editor_access": true,
+    "concurrent_collectors_issue_one_fetch_while_the_owner_session_is_healthy": true,
+    "terminating_owner_session_allows_new_collector_to_take_over": true,
+    "stale_collector_cannot_reconnect_and_commit": true,
+    "retry_keeps_one_original_version_and_job": true,
+    "restarted_collector_reuses_etag_and_prior_job": true,
+    "revoked_source_actor_is_blocked_before_network": true,
+    "pause_preserves_status_and_stops_collection": true,
+    "schedule_completion_error_preserves_committed_intake": true,
+    "redis_outage_leaves_durable_outbox_and_worker_completes_it_after_recovery": true,
+    "postgresql_source_creates_ordered_csv_with_exact_original_bytes": true,
+    "production_compose_with_pipeshub_and_scheduled_collection_profile_is_valid": true,
+    "isolated_schemas_streams_and_containers_removed": true
+  },
+  "verification": {
+    "installed_wheel_tests_passed": 271,
+    "native_outbox_regression_checks_passed": 24,
+    "new_docker_images": 0,
+    "model_calls": 0
+  },
+  "repeat": {
+    "suite": "python -m unittest discover -s tests -p test_collection_scheduler_native.py -v",
+    "environment": ["TEST_COLLECTION_SCHEDULE_POSTGRES_DSN", "TEST_COLLECTION_SCHEDULE_REDIS_URL"],
+    "requirements": "Use disposable services. The PostgreSQL user needs temporary schema and connection termination permissions. The suite removes only its synthetic schema and Redis stream."
+  },
+  "passed": true
+}

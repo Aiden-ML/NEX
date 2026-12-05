@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "status": "ISOLATED_INSTALL_AND_BASIC_COLD_START_VERIFIED",
+  "python": "3.12.13",
+  "installed_packages": 200,
+  "dependency_compatibility": "uv pip check: 200 packages compatible",
+  "new_venv": true,
+  "user_site_enabled": false,
+  "shared_environment_modified": false,
+  "offline_install": true,
+  "pythonpath_during_installed_tests": null,
+  "source_revisions": {
+    "backend": "cc342c3df3b3db5c7d053949418aeff7d9163af9",
+    "fast-agent": "9775e35d9e43e134194d7714dc58f0e05b4a3186",
+    "finrobot/finrobot_desktop": "b1d464af774040e2aba4ea9c0b4faad2cbcee227"
+  },
+  "source_file_manifest_sha256": "807c20cdd44db40afce49527b7ea61df94d9243d4577d6a3775f115dee2ab405",
+  "constraints_sha256": "ca0540be08c40e5c9f8c12afb6f5faea94771000e5d37d4b8ef8bd17179da5dc",
+  "cold_start": {
+    "passed": true,
+    "transport": "real TCP on loopback",
+    "ready": {
+      "status": "ready",
+      "storage": "ok"
+    },
+    "unauthenticated_status": 401,
+    "organization_register_status": 201,
+    "password_login_status": 200,
+    "session_role": "admin",
+    "fresh_database": true,
+    "new_environment_install": true,
+    "paid_calls": 0
+  },
+  "installed_copy_data_platform_tests": {
+    "total": 9,
+    "passed": 9
+  },
+  "limits": [
+    "Source copies include dirty content; revision alone does not identify the installed snapshot.",
+    "The copied snapshot predates final tool-argument and citation fixes.",
+    "Full regression was run separately on the current worktree with the existing runtime.",
+    "Local dependency cache was reused; an uncached new machine and production deployment were not tested.",
+    "Raw logs, constraints and full source manifest remain in ignored local data, not in this repository."
+  ],
+  "local_artifacts": {
+    "install-offline.log": {
+      "path": "data/clean-install-1202/run-1796225292/install-offline.log",
+      "sha256": "d89b918840fdbe69615fa6285a1aa80bb6fa7d54d1556e61b578b71e71f5aa7b"
+    },
+    "installed-cold.log": {
+      "path": "data/clean-install-1202/run-1796225292/installed-cold.log",
+      "sha256": "5e003c2631cf42fa4d11042d047ca40c5bf1d0920540142a3af0a117da8097a1"
+    },
+    "installed-data-tests.log": {
+      "path": "data/clean-install-1202/run-1796225292/installed-data-tests.log",
+      "sha256": "c472b9f167de8a28438e3e2a600799765f73e1e1cb9483beb77f7949daa93047"
+    }
+  }
+}

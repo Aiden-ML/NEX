@@ -1,0 +1,47 @@
+{
+  "recorded_at": "2026-11-28T06:42:56.6438020Z",
+  "scope": "Live PostgreSQL session termination and rollback on API readiness and document guards, with concurrent intake and Redis regression",
+  "passed": true,
+  "new_images": 0,
+  "temporary_containers_removed": true,
+  "evidence": {
+    "scope": "real_postgresql_and_redis_intake_reliability",
+    "database": {
+      "passed": true,
+      "checks": {
+        "four_actual_connections": true,
+        "concurrent_versions_contiguous": true,
+        "no_revision_lost": true,
+        "one_job_and_lineage_per_revision": true,
+        "actual_db_error_rolled_back_all_tables": true,
+        "nested_intake_rejected_before_dispatch": true,
+        "failed_intake_did_not_consume_revision": true,
+        "revision_conflict_keeps_original": true
+      },
+      "allocated_revisions": 33
+    },
+    "queue": {
+      "passed": true,
+      "checks": {
+        "active_oldest_does_not_hide_stale": true,
+        "one_receive_claims_only_one": true,
+        "second_pending_delivered": true,
+        "all_deliveries_acknowledged": true,
+        "empty_poll_returns_without_block_zero": true
+      },
+      "empty_poll_seconds": 0.0013
+    },
+    "recovery": {
+      "passed": true,
+      "checks": {
+        "readiness_before_disconnect": true,
+        "readiness_surfaces_the_first_session_loss": true,
+        "same_api_recovers_with_new_backend_pid": true,
+        "transaction_loss_surfaces_and_reopens_between_operations": true,
+        "guard_loss_surfaces_and_reopens_between_operations": true,
+        "uncommitted_and_unpinned_writes_absent": true
+      }
+    },
+    "passed": true
+  }
+}

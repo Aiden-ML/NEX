@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-03",
+  "status": "TABLE_CONTEXT_FIXED_BOUNDED_GENERATION_VERIFIED_OVERALL_RAG_NOT_ACCEPTED",
+  "candidate_sha256": "4f3d08df7733e4ada2ebc7cbe55de56e5508f1318a2e45c28b7c3c7fc85fb3ca",
+  "model": {
+    "name": "qwen3.5:4b-q4_K_M",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  },
+  "request_options": {
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "seed": 23
+  },
+  "paid_calls": 0,
+  "wsl_started": false,
+  "live_vector_retrieval": false,
+  "review": "coding_assistant_source_comparison_not_independent_human_review",
+  "autonomous_probe": {
+    "surface": "agent",
+    "script_sha256": "b681f010ea4d8218454e6cf952b6ced9304c1ad473a82fe97c046cf952999d29",
+    "cases": [
+      {
+        "id": "original-before",
+        "query": "微软2024财年净利润是多少百万美元？请使用2025年公布的利润表中的2024比较列。",
+        "status": "success",
+        "answer": "根据检索到的微软（Microsoft）FY2025 利润表数据，2024财年的净利润为 **101,832百万美元**。\n\n[证据:chunk_7f3a04a628cd5dd4b7514c29bc20015f]",
+        "rag_search_called": true,
+        "prompt_tokens": 2971,
+        "completion_tokens": 134
+      },
+      {
+        "id": "original-after",
+        "query": "微软2024财年净利润是多少百万美元？请使用2025年公布的利润表中的2024比较列。",
+        "status": "success",
+        "answer": "根据微软2025财年（截至2025年6月30日）公布的利润表，2024财年的净利润为 **88,136百万美元**。\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]",
+        "rag_search_called": true,
+        "prompt_tokens": 3126,
+        "completion_tokens": 140
+      },
+      {
+        "id": "year-2025",
+        "query": "根据所给利润表，微软2025财年净利润是多少？保留原表金额单位。",
+        "status": "success",
+        "answer": "根据检索到的微软2025财年利润表数据：\n\n*   **净利润**：**$ 101,832百万美元**（即约1018.32亿美元）。\n*   **单位**：百万美元（In millions）。\n*   **期间**：截至2025年6月30日。\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]",
+        "rag_search_called": true,
+        "prompt_tokens": 3075,
+        "completion_tokens": 158
+      },
+      {
+        "id": "year-2023",
+        "query": "根据所给利润表，微软2023财年净利润是多少？保留原表金额单位。",
+        "status": "success",
+        "answer": "根据检索到的微软财报数据，2023财年（截至2023年6月30日）的净利润为 **72,361百万美元**（即723.61亿美元）。\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]",
+        "rag_search_called": true,
+        "prompt_tokens": 3078,
+        "completion_tokens": 129
+      },
+      {
+        "id": "english-2024",
+        "query": "What was Microsoft's fiscal 2024 net income, in the original table units? Use the comparative column.",
+        "status": "success",
+        "answer": "Microsoft's fiscal 2024 net income was **$88,136 million**.\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]",
+        "rag_search_called": true,
+        "prompt_tokens": 3091,
+        "completion_tokens": 109
+      },
+      {
+        "id": "missing-2027",
+        "query": "What was Microsoft's actual fiscal 2027 net income? If the supplied table lacks that year, say so without substituting a different period.",
+        "status": "success",
+        "answer": "The supplied table does not contain Microsoft's fiscal 2027 net income. The available data only covers the fiscal years ended June 30, 2025, 2024, and 2023.\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]",
+        "rag_search_called": true,
+        "prompt_tokens": 3101,
+        "completion_tokens": 133
+      }
+    ],
+    "source_row": "Net income | $ 101,832 | $ 88,136 | $ 72,361",
+    "source_header": "(In millions, except per share amounts) | Year Ended June 30, / 2025 | 2024 | 2023",
+    "source_line": 1464,
+    "findings": [
+      "Original-before assigns 101,832 to fiscal 2024 despite status=success: incorrect.",
+      "Original-after assigns 88,136 to fiscal 2024; 2025=101,832, 2023=72,361 and the English 2024 variant match the supplied table.",
+      "Missing-2027 explicitly states the supplied table does not contain that period.",
+      "All six executions actually called rag_search, whose hits are a recorded public fixture, not new vector queries."
+    ]
+  },
+  "synthesis_diagnostic": {
+    "cases": [
+      {
+        "id": "original-before",
+        "status": "success",
+        "answer": "根据提供的财报数据，微软（Microsoft）2024财年的净利润为 **88,136** 百万美元。\n\n该数值来源于2025财年利润表中的“2024”比较列（即上一财年数据），具体证据如下：\n*   在\"Net income\"行与\"2024\"列的交叉处，明确显示金额为 **$ 88,136**。[证据:chunk_7f3a04a628cd5dd4b7514c29bc20015f]\n*   该表格的表头确认了列的顺序为\"2025 | 2024 | 2023\"，因此第二列数据对应2024财年。[证据:chunk_71885dacf3545a5fa233f48c558d5bf5]\n\n**结论：**\n微软2024财年的净利润为 **88,136** 百万美元。"
+      },
+      {
+        "id": "original-after",
+        "status": "success",
+        "answer": "根据提供的财报数据，微软 2024 财年的净利润（Net income）为 **88,136** 百万美元。\n\n该数值来源于 Microsoft FY2025 年报中“截至 2024 年 6 月 30 日”的年度比较列，单位均为百万美元 [证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]。"
+      },
+      {
+        "id": "year-2025",
+        "status": "success",
+        "answer": "根据提供的财报数据，微软 2025 财年的净利润为 **101,832** 百万美元（即 1018.32 亿美元）。\n\n**证据来源：**\n在“Microsoft FY2025 income statements”表格中，“Net income”（净利润）行对应的\"Year Ended June 30, 2025\"列明确显示数值为 $101,832。该表头注明单位是百万美元（In millions）。\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]"
+      },
+      {
+        "id": "year-2023",
+        "status": "success",
+        "answer": "根据提供的财报数据，微软 2023 财年的净利润（Net income）为 **72,361** 百万美元。\n\n该数值来源于“Microsoft FY2025 income statements”中的表格，表头明确标注单位为\"In millions\"（百万），对应“Year Ended June 30, 2023”列下的 Net income 行数据 [证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]。"
+      },
+      {
+        "id": "english-2024",
+        "status": "success",
+        "answer": "Microsoft's fiscal 2024 net income was **$88,136 million**. This figure is found in the comparative column for the year ended June 30, 2024, within the provided income statement data.\n\n[证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]"
+      },
+      {
+        "id": "missing-2027",
+        "status": "success",
+        "answer": "Microsoft's actual fiscal 2027 net income is not available in the provided source snapshots. The supplied evidence only contains data for fiscal years ending June 30, 2025, 2024, and 2023. Specifically, the table shows Microsoft's net income for FY2025 as $101,832 million, but no figures are provided for FY2027 [证据:contextprobe_0457742fd73bce79ef3c5369a3cb1914]."
+      }
+    ],
+    "finding": "Both before and after were correct on the evidence-only path. It alone does not demonstrate a causal generation improvement."
+  },
+  "bm25_reference_span_recall_at_10": {
+    "historical_before": 0.7727272727272727,
+    "header_repetition_without_ranking_separation": 0.6136363636363636,
+    "final": {
+      "cases": 50,
+      "answerable_cases": 44,
+      "mean_reference_span_recall_at_10": 0.7727272727272727,
+      "all_reference_spans_at_10_rate": 0.7272727272727273,
+      "mean_reciprocal_first_reference_rank": 0.423728354978355,
+      "acl_scenarios": 3,
+      "acl_leaks": 0,
+      "latency_p50_ms": 172.49189999711234,
+      "latency_p95_ms": 264.5502000086708,
+      "missed_case_ids": [
+        "business-002",
+        "business-004",
+        "business-006",
+        "business-008",
+        "business-010",
+        "business-012",
+        "business-030",
+        "business-036",
+        "business-037",
+        "business-042",
+        "business-043",
+        "business-044"
+      ],
+      "answer_correctness": "NOT_RUN",
+      "claim_support": "NOT_RUN",
+      "refusal_accuracy": "NOT_RUN"
+    },
+    "historical_reference": "data/business-vector-v1/bad982e160ed/results.json"
+  },
+  "tests": {
+    "backend_total": 1051,
+    "backend_passed": 1037,
+    "backend_skipped": 14,
+    "ruff_lint": "passed",
+    "ruff_format_files": 357,
+    "isolated_targeted_tests": 10,
+    "isolated_environment_has_fast_agent": false
+  },
+  "browser": {
+    "real_session": true,
+    "origin": "http://127.0.0.1:3002",
+    "workspace_created_through_ui": true,
+    "published_document_and_preview_opened_through_ui": true,
+    "observed": "Net income row visibly retained In millions, Year Ended June 30 and 2025/2024/2023 headers.",
+    "file_selection": "blocked by extension file-URL permission; the browser upload was not completed",
+    "file_intake": "normal authenticated API upload; intake 202/process 200/preview 200",
+    "final_api_preview_excerpt_matches_observed_preview": true
+  },
+  "limits": [
+    "Frozen-hit local probes are development diagnostics, not live retrieval quality or independent held-out accuracy.",
+    "No new dense/Qdrant or native PipesHub comparison was run; new published vectors need normal rebuild/republication.",
+    "Existing persisted versions and old evidence IDs are not rewritten.",
+    "Only explicit HTML thead rows are propagated; no column relationships or missing periods are inferred.",
+    "Custom cleaners that change line structure and complex nested/spanning tables require separate validation.",
+    "The previous Apple FY2027/nine-month failure and overall generation quality remain unaccepted.",
+    "CI covers selected parser/retrieval regressions, not the whole backend integration suite.",
+    "Raw reports and archived probe source remain in ignored local data."
+  ],
+  "local_artifacts": {
+    "data/financial-context-1203/autonomous-final/results.json": {
+      "sha256": "41d8723eb5bb4d7f19d4e10062c7cf15afb3ee39516c6e8017fac2e02b2dee40"
+    },
+    "data/financial-context-1203/paired-01/results.json": {
+      "sha256": "a5bfb6a27c1ef6c650f8dc02f4d925e7441962928eb66c9d19df6b656a6f98b1"
+    },
+    "data/financial-context-1203/retrieval-results-final.json": {
+      "sha256": "6f7202e6484c3abeabece3762f4ebfaee41a42979c350094be36dcd432aad1cf"
+    },
+    "data/financial-context-1203/retrieval-results.json": {
+      "sha256": "53b6d39bacecaf2fe4ba6207f7af4eb1fb85600f87390ab88fff8a7792146658"
+    },
+    "data/financial-context-1203/autonomous-final/probe-script.py": {
+      "sha256": "b681f010ea4d8218454e6cf952b6ced9304c1ad473a82fe97c046cf952999d29"
+    },
+    "data/qa-runtime/financial-context-backend-final.log": {
+      "sha256": "5bfc2b6e08c2faaf5debde06bcbbde14c1609beff7685dacaf9d273886a903a0"
+    },
+    "data/qa-runtime/financial-context-lint.log": {
+      "sha256": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0"
+    },
+    "data/qa-runtime/financial-context-format.log": {
+      "sha256": "64a5fa8c7ea34441b2ca65db8d0338648c47656bd4399e7977ad715a549ac266"
+    },
+    "data/qa-runtime/financial-table-context-red.log": {
+      "sha256": "697dae73cc3a38c06700a62640cf55392a29c862c72cb595dd7134e5c7981d72"
+    },
+    "data/qa-runtime/financial-context-ranking-red.log": {
+      "sha256": "4c280d1a2acd7a12f9303a11bcc035064df53eb78fb294a729ba44a5a4336b1e"
+    },
+    "data/qa-runtime/financial-context-ranking-final.log": {
+      "sha256": "de862e4b5ae24e1302abfbbb18a187243017943ab016558a829ba4ac56dfd5fb"
+    },
+    "data/qa-runtime/financial-context-isolated-ci-parser.log": {
+      "sha256": "04334f0563d54e6ad8723cb04ddea7cfc702de99e9a7931a89c047e58b48c6e9"
+    },
+    "data/qa-runtime/financial-context-isolated-ci-final.log": {
+      "sha256": "c24ef2e3ae0dc1ada0a8bc329633338d3609942c00c7a663fa947f723e0c3f0f"
+    },
+    "data/qa-runtime/financial-context-live-preview-final.json": {
+      "sha256": "16370eb20259a8ac4df4f996b3f593234435537f9c22c341609971a503027a4c"
+    }
+  }
+}

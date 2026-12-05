@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-11-28T02:17:01.712449+00:00",
+  "source_commit": "17752a6cc1ebcf669d74df6be502be5278b2964f",
+  "scope": "Standalone S3 original-byte port and conditional-write capability gate; not production intake",
+  "provider_originals_acceptance_passed": false,
+  "safe_rejection_verified": true,
+  "provider": {
+    "image": "dxflrs/garage:v2.3.0",
+    "endpoint": "loopback dynamically mapped test port; credential values omitted",
+    "memory_limit_mib": 256,
+    "tmpfs_limit_mib": 128,
+    "single_node_test_only": true
+  },
+  "initial_before_gate": {
+    "observed_roundtrip": true,
+    "identical_retry": true,
+    "conflicting_write_refused": false,
+    "synthetic_original_replaced": true,
+    "subsequent_original_hash_check": "ObjectIntegrityError",
+    "real_user_data_used": false
+  },
+  "after_gate": {
+    "passed": false,
+    "compatible": false,
+    "safe_rejection": true,
+    "original_keys_not_created": true,
+    "error_type": "ObjectStoreUnsupportedError",
+    "scope": "incompatible_provider_not_accepted_for_originals"
+  },
+  "gate": {
+    "automatic_before_original_put": true,
+    "random_synthetic_probe_under_configured_prefix": true,
+    "requires_http_412_and_preserved_bytes": true,
+    "successful_verification_requires_cleanup": true,
+    "failures_cached_no_original_put": true,
+    "owned_sdk_connections_closed_on_failure": true,
+    "arbitrary_network_fault_correctness_proof": false
+  },
+  "local": {
+    "s3_port_tests": 63,
+    "conditional_gate_tests": 21,
+    "test_files_after_split_lines": [
+      733,
+      338
+    ],
+    "dependency_boto3_botocore": "1.44.12",
+    "upstream_filelock_pin_aligned": "4.2.11",
+    "no_models_downloaded": true
+  },
+  "verifier": {
+    "path": "scripts/verify_object_storage.py",
+    "sha256": "7b655f14588166a3c3ed6e73b4db048ee7c30dc7688c930ddbc361595d72f426",
+    "stdin_credentials": true,
+    "exit_for_incompatible_provider": 1
+  },
+  "resources": {
+    "test_container_removed": "nex-originals-garage-acceptance",
+    "images_pulled_or_built": 0,
+    "existing_services_modified": false
+  },
+  "remaining": [
+    "No verified compatible real S3 service accepted yet",
+    "Remote object reference/reservation/intake commit/recovery integration not implemented",
+    "Orphan collection and retention policies not implemented",
+    "No remote deployment configuration enabled in API or worker"
+  ],
+  "configuration_reference": "https://github.com/deuxfleurs-org/garage/blob/main-v2/doc/book/quick-start/_index.md"
+}

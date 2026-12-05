@@ -1,0 +1,72 @@
+.primaryTrack,
+.tabTrack {
+  position: relative;
+  isolation: isolate;
+}
+
+.primaryTrack {
+  display: grid;
+  gap: 3px;
+}
+
+.primaryIndicator,
+.tabIndicator {
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 10px;
+  background: var(--nex-surface);
+  box-shadow: 0 3px 12px rgb(24 38 63 / 7%);
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.primaryLink[data-active='true'] {
+  background: transparent;
+  box-shadow: none;
+}
+
+.workspaceIndicator {
+  background: var(--nex-accent-soft);
+  box-shadow: none;
+  border-radius: 9px;
+}
+
+.workspaceLink {
+  position: relative;
+}
+
+.workspaceLink[data-active='true'] {
+  background: transparent;
+}
+
+.searchTrigger {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 9px;
+  padding: 10px 11px;
+  margin-bottom: 14px;
+  color: var(--nex-muted);
+  background: color-mix(in srgb, var(--nex-surface) 80%, transparent);
+  border: 1px solid var(--nex-border);
+  border-radius: 10px;
+  font-size: 12px;
+  transition:
+    background 140ms,
+    border-color 140ms;
+}
+
+.searchTrigger > span {
+  flex: 1;
+  text-align: left;
+}
+
+.searchTrigger:hover {
+  background: var(--nex-surface);
+  border-color: var(--nex-accent);
+}
+
+.tabTrack {
+  display: flex;
+  gap: 2px;
+  flex-wrap: nowrap;
+}

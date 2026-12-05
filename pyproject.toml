@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nex-rag-backend"
+version = "0.1.0"
+description = "NEX backend for agentic retrieval and business workflows"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "docs/licenses/*"]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "httpx>=0.27",
+    "uvicorn>=0.34",
+    "fast-agent-mcp==0.10.66",
+    "finrobot @ git+https://github.com/AI4Finance-Foundation/FinRobot.git@6950e9a712ec76f382b7bc34c017077a742b6fad#subdirectory=finrobot_desktop",
+    "edgartools==5.31.5",
+    "psycopg[binary]>=3.2,<4",
+    "cryptography>=44",
+    "redis>=5,<7",
+    "pypdf>=7.2,<8",
+    "filelock>=4.2.11,<5",
+    "boto3>=1.40,<2",
+    "python-docx>=1.2,<2",
+    "openpyxl>=3.1.5,<4",
+    "defusedxml>=0.7.1,<1",
+    "tzdata>=2025.1; platform_system == 'Windows'",
+]
+
+[project.scripts]
+nex-rag-api = "agentic_rag.api.__main__:main"
+agentic-rag-api = "agentic_rag.api.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"

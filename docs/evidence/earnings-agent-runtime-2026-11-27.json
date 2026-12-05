@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-27",
+  "candidate": "32ea5066a0bcf1488bd9e4d27c1900615cd61a50",
+  "scope": "Normal configured native runtime, authenticated ASGI capability and real Fast Agent, plus current source/wheel build checks",
+  "verifier": "scripts/verify_earnings_agent.py",
+  "verifier_sha256": "b529dbe06b033235946bc46da3fa49c9222ba242a61117d02673a0a6e1f5a4dd",
+  "live_probe": {
+    "scope": "live_authenticated_earnings_runtime_and_agent",
+    "passed": true,
+    "checks": {
+      "observed_eps": true,
+      "source_methodology": true,
+      "revenue_missing": true,
+      "capability_partial_trace": true,
+      "snapshot_preserves_coverage": true,
+      "agent_called_earnings": true,
+      "agent_partial_trace": true,
+      "valid_citations": true,
+      "answer_mentions_revenue_gap": true,
+      "answer_mentions_methodology": true
+    },
+    "capability_run_id": "run_9daaf141be814aef9ab8a4f4c526b6c6",
+    "agent_run_id": "run_aa21726cb5114ff3add6bf75a38f3448",
+    "status": "partial",
+    "observed_periods": 4,
+    "api_evidence_count": 1,
+    "agent_evidence_count": 1,
+    "tool_names": [
+      "earnings_analysis"
+    ],
+    "prompt_tokens": 8923,
+    "completion_tokens": 1021,
+    "answer_review": "machine_contract_checks_only"
+  },
+  "build": {
+    "command": "uv build --out-dir data/validation/business-build-current",
+    "exit_code": 0,
+    "artifacts": {
+      "agentic_rag_backend-0.1.0-py3-none-any.whl": {
+        "sha256": "e913d4efc6c9ace51e5517e09e2bb9759aa063534be1b1b5172b5511fa276951",
+        "bytes": 106866
+      },
+      "agentic_rag_backend-0.1.0.tar.gz": {
+        "sha256": "6cc74a6ba6efa1fcd55286aed61d0a4725bd5a44cc2c4dcb77489504c9f0376c",
+        "bytes": 117502
+      }
+    },
+    "checks": {
+      "eps_provider_packaged": true,
+      "peer_validation_packaged": true,
+      "no_private_paths": true,
+      "sdist_no_private_paths": true
+    },
+    "wheel_tests_passed": 129,
+    "wheel_install": "--no-deps target installation, using existing Fast Agent environment dependencies"
+  },
+  "integration_checks_passed": true,
+  "limitations": [
+    "Passing verifies the EPS-only partial contract; full earnings coverage remains incomplete",
+    "The answer has machine contract checks, not independent content review",
+    "ASGI is not deployed network acceptance",
+    "Wheel validation reused installed dependencies; it is not a clean dependency installation"
+  ]
+}

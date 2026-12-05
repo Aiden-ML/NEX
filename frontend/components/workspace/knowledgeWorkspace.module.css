@@ -1,0 +1,47 @@
+.personalSpace {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--foreground);
+  cursor: pointer;
+  text-align: left;
+}
+
+.personalSpace:hover {
+  background: var(--muted);
+}
+
+.personalSpace:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+.personalSpace > span {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+  min-width: 0;
+}
+
+.personalSpace strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.personalSpace small {
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+
+.libraryName {
+  max-width: 100%;
+  color: var(--foreground);
+  text-align: left;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

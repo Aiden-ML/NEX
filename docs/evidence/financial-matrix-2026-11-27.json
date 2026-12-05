@@ -1,0 +1,171 @@
+{
+  "event": "matrix_finished",
+  "passed": false,
+  "reports": [
+    {
+      "pipeline_returned": true,
+      "capability": "equity_research_report",
+      "status": "partial",
+      "structured_keys": [
+        "catalyst_analysis",
+        "data_collection",
+        "financial_modeling",
+        "historical_metrics",
+        "ownership_governance_analysis",
+        "price_fx_to_usd",
+        "price_session",
+        "sec_filings",
+        "technical_analysis",
+        "thesis",
+        "valuation_synthesis",
+        "xbrl_facts_raw",
+        "xbrl_facts_snapshot"
+      ],
+      "output_contract_checks": {
+        "financial_snapshot": true,
+        "investment_thesis": true
+      },
+      "warnings": [
+        "Step peer_analysis degraded (validation failed): executor error (non-recoverable, degrading and continuing): ValueError: peer candidates unavailable for KO: Data unavailable (KO / peer_candidates): all data sources failed and no cache is available.",
+        "Data unavailable (KO / filings_10k): all data sources failed and no cache is available.",
+        "Data unavailable (KO / filings_10q): all data sources failed and no cache is available.",
+        "Data unavailable (KO / filings_8k): all data sources failed and no cache is available.",
+        "Data unavailable (KO / xbrl_facts): all data sources failed and no cache is available.",
+        "Data unavailable (KO / insider_trades): all data sources failed and no cache is available.",
+        "Data unavailable (KO / institutional_holdings): all data sources failed and no cache is available.",
+        "Data unavailable (KO / proxy_statement): all data sources failed and no cache is available.",
+        "Data unavailable (KO / schedule_13): all data sources failed and no cache is available.",
+        "Data unavailable (KO / ceo_certification): all data sources failed and no cache is available.",
+        "shares_outstanding unavailable — historical bands cannot be computed"
+      ],
+      "summary_length": 25137,
+      "financial_acceptance": "output_contract_only"
+    },
+    {
+      "pipeline_returned": true,
+      "capability": "valuation_analysis",
+      "status": "success",
+      "structured_keys": [
+        "dcf_calc",
+        "historical_data",
+        "historical_metrics",
+        "price_session"
+      ],
+      "output_contract_checks": {
+        "dcf_calc.wacc": true,
+        "dcf_calc.implied_price": true,
+        "dcf_calc.enterprise_value": true,
+        "dcf_calc.equity_value": true
+      },
+      "warnings": [],
+      "summary_length": 24606,
+      "financial_acceptance": "output_contract_only",
+      "data_source": "yfinance"
+    },
+    {
+      "pipeline_returned": true,
+      "capability": "peer_comparison",
+      "status": "partial",
+      "structured_keys": [
+        "historical_metrics",
+        "price_session",
+        "target_data"
+      ],
+      "output_contract_checks": {
+        "observed_peers": false
+      },
+      "warnings": [
+        "Step statistical_bench degraded (validation failed): executor error (non-recoverable, degrading and continuing): ValueError: peer candidates unavailable for KO: Data unavailable (KO / peer_candidates): all data sources failed and no cache is available.",
+        "Required financial output is unavailable: statistical_bench."
+      ],
+      "summary_length": 15192,
+      "financial_acceptance": "not_assessed"
+    },
+    {
+      "pipeline_returned": true,
+      "capability": "earnings_analysis",
+      "status": "partial",
+      "structured_keys": [
+        "earnings_data"
+      ],
+      "output_contract_checks": {
+        "observed_earnings_quarters": false
+      },
+      "warnings": [
+        "Earnings history has no observed quarters; default zero aggregates are not measured rates."
+      ],
+      "summary_length": 18653,
+      "financial_acceptance": "not_assessed"
+    },
+    {
+      "pipeline_returned": true,
+      "capability": "investment_committee_memo",
+      "status": "success",
+      "structured_keys": [
+        "financial_analysis"
+      ],
+      "output_contract_checks": {
+        "financial_data": true,
+        "dcf_result": true,
+        "lbo_result": true
+      },
+      "warnings": [],
+      "summary_length": 38256,
+      "financial_acceptance": "output_contract_only"
+    },
+    {
+      "pipeline_returned": true,
+      "capability": "buyout_analysis",
+      "status": "success",
+      "structured_keys": [
+        "data_collection",
+        "historical_metrics",
+        "lbo_calculation",
+        "lbo_parameters",
+        "price_session"
+      ],
+      "output_contract_checks": {
+        "lbo_calculation.irr": true,
+        "lbo_calculation.moic": true,
+        "lbo_calculation.entry_ev": true,
+        "lbo_calculation.exit_ev": true
+      },
+      "warnings": [],
+      "summary_length": 17597,
+      "financial_acceptance": "output_contract_only"
+    },
+    {
+      "pipeline_returned": true,
+      "capability": "dividend_valuation",
+      "status": "success",
+      "structured_keys": [
+        "ddm_calc",
+        "ddm_params",
+        "ddm_sensitivity",
+        "historical_data",
+        "historical_metrics",
+        "price_session"
+      ],
+      "output_contract_checks": {
+        "ddm_calc.cost_of_equity": true,
+        "ddm_calc.equity_value_per_share": true,
+        "ddm_calc.pv_dividends_total": true
+      },
+      "warnings": [],
+      "summary_length": 15037,
+      "financial_acceptance": "output_contract_only",
+      "data_source": "yfinance"
+    }
+  ],
+  "date": "2026-11-27",
+  "ticker": "KO",
+  "source_candidate": "7ba02c6",
+  "model": "deepseek-flash",
+  "extra_body": {
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "scope": "native_pipeline_output_contracts",
+  "independent_financial_correctness": "not_assessed"
+}

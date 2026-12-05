@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-27",
+  "candidate": "01295d2e3ef7ac8a3a79cb2fd4635a5273dc07b4",
+  "scope": "Normal build_business_runtime composition with real PipesHub retrieval and China financial APIs, remote model and authenticated ASGI Agent",
+  "source_sha256": {
+    "scripts/verify_runtime_composition.py": "d7b517680ac588ddb774b61395c9d1fa48ad5179ce265dc662f4bff06d72dd63",
+    "src/agentic_rag/runtime/business.py": "9859e176c08c8311212267e766e0f88181910cbc7b73d7a577de9e65b773ec85",
+    "src/agentic_rag/agent/service.py": "ace64a5f16662691a905edf82e8153c65d0d04bfcff2081c3a062aab6674a928",
+    "src/agentic_rag/tools/business.py": "aca1afb7e70b0c568673f3c5374b3a693711ef3a823f53efb8b24abeff761018"
+  },
+  "live_probe": {
+    "scope": "configured_runtime_live_retrieval_finance_composition",
+    "passed": true,
+    "checks": {
+      "runtime_catalog": true,
+      "both_capabilities_called": true,
+      "finance_inputs_match": true,
+      "tools_completed": true,
+      "private_source_positive_control": true,
+      "private_fact_answered": true,
+      "each_tool_cited": true,
+      "shared_run_id": true,
+      "completed": true
+    },
+    "run_id": "run_aa9c5938919741bfa8e126e0114622e2",
+    "tool_names": [
+      "financial_analysis",
+      "rag_search"
+    ],
+    "evidence_count": 9,
+    "catalog_count": 7,
+    "prompt_tokens": 14132,
+    "completion_tokens": 434,
+    "answer_review": "not_independently_reviewed"
+  },
+  "configuration": {
+    "model": "deepseek-flash",
+    "local_model_started": false,
+    "native_us_finrobot_enabled": false,
+    "tenant_user_binding": "server_owned_credentials_file",
+    "retrieval_data": "previously_indexed_synthetic_private_document",
+    "finance_data": "real_600519.SH_2024-12-31_statements"
+  },
+  "checks": {
+    "unit_tests_passed": 111,
+    "new_script_lint": "passed",
+    "new_script_format": "passed",
+    "repository_lint": {
+      "status": "failed",
+      "findings": 39,
+      "files": 28
+    },
+    "repository_format": {
+      "status": "failed",
+      "files_requiring_format": 28
+    }
+  },
+  "cleanup": {
+    "temporary_aktools_stopped": true,
+    "seven_started_acceptance_containers_stopped": true,
+    "volumes_preserved": true
+  },
+  "limitations": [
+    "Authenticated ASGI verification does not cover deployed network acceptance",
+    "The private document is synthetic; issuer data and answer content were not independently audited",
+    "No native US financial pipeline was executed in this particular mixed-runtime probe",
+    "Repository-wide pre-existing lint and formatting failures remain"
+  ]
+}

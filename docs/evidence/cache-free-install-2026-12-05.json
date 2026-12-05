@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-05",
+  "commit": "7617deb092b8f445a6561d10386ddd9b2e048479",
+  "source_archive_sha256": "08fc84c3b94bc482553e1db7e17504838ed7e4c1c298c137de986ad33e82be5c",
+  "environment": {
+    "platform": "Windows",
+    "python": "3.12.13",
+    "uv": "0.11.15",
+    "node": "24.20.0",
+    "pnpm": "12.23.0",
+    "started_from_extracted_source": true,
+    "dependency_caches_empty_at_start": true
+  },
+  "backend": {
+    "install_options": ["--locked", "--no-dev", "--no-editable"],
+    "index": "https://pypi.org/simple",
+    "finrobot_revision": "6950e9a712ec76f382b7bc34c017077a742b6fad",
+    "installed_packages": 200,
+    "install_seconds": 213.9,
+    "dependency_check": "passed",
+    "cli_help": "passed",
+    "wheel_and_source_distribution": "passed"
+  },
+  "frontend": {
+    "install_options": ["--frozen-lockfile"],
+    "registry": "https://registry.npmjs.org/",
+    "downloaded_packages": 1144,
+    "reused_packages": 0,
+    "install_seconds": 148.6,
+    "production_build": "passed",
+    "font_distribution": "passed",
+    "offline_preview_browser": "passed"
+  },
+  "installed_app": {
+    "storage": "disposable SQLite",
+    "password_sign_in": 200,
+    "first_authenticated_business_request": 200,
+    "text_intake_anonymous": 401,
+    "text_intake_without_source_access": 403,
+    "text_intake_with_source_access": 202,
+    "equal_time_channel_messages_preserved": 54,
+    "expired_session_returned_to_sign_in": true,
+    "knowledge_roundtrip": "passed",
+    "model_calls": 0
+  },
+  "known_advisories": {
+    "checked_at": "2026-12-05",
+    "python": {
+      "tool": "pip-audit 2.10.1",
+      "locked_pypi_packages_checked": 198,
+      "affected_packages": 0,
+      "outside_query_scope": ["FinRobot from Git", "NEX from the source archive"]
+    },
+    "frontend": {
+      "tool": "pnpm audit --prod",
+      "registry_reported_dependency_count": 433,
+      "known_advisories": 0
+    }
+  }
+}

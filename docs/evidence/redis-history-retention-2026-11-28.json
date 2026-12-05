@@ -1,0 +1,79 @@
+{
+  "recorded_at": "2026-11-28T07:37:04.5838610Z",
+  "scope": "Opt-in atomic ACK and deletion on real Redis 7.4, including shared groups and stale consumers; actual API and Worker use the enabled production configuration",
+  "passed": true,
+  "redis": {
+    "new_images": 0,
+    "passed": true,
+    "intake": {
+      "scope": "real_postgresql_and_redis_intake_reliability",
+      "database": {
+        "passed": true,
+        "checks": {
+          "four_actual_connections": true,
+          "concurrent_versions_contiguous": true,
+          "no_revision_lost": true,
+          "one_job_and_lineage_per_revision": true,
+          "actual_db_error_rolled_back_all_tables": true,
+          "nested_intake_rejected_before_dispatch": true,
+          "failed_intake_did_not_consume_revision": true,
+          "revision_conflict_keeps_original": true
+        },
+        "allocated_revisions": 33
+      },
+      "queue": {
+        "passed": true,
+        "checks": {
+          "active_oldest_does_not_hide_stale": true,
+          "one_receive_claims_only_one": true,
+          "second_pending_delivered": true,
+          "all_deliveries_acknowledged": true,
+          "empty_poll_returns_without_block_zero": true,
+          "default_ack_retains_stream_history": true,
+          "stale_consumer_cannot_ack_or_delete_reclaimed_delivery": true,
+          "owner_ack_prunes_only_consumed_entry_from_dedicated_stream": true,
+          "additional_group_can_read_entry_after_other_group_ack": true,
+          "opt_in_prunes_all_128_acknowledged_messages": true
+        },
+        "empty_poll_seconds": 0.0011
+      },
+      "recovery": {
+        "passed": true,
+        "checks": {
+          "readiness_before_disconnect": true,
+          "readiness_surfaces_the_first_session_loss": true,
+          "same_api_recovers_with_new_backend_pid": true,
+          "transaction_loss_surfaces_and_reopens_between_operations": true,
+          "guard_loss_surfaces_and_reopens_between_operations": true,
+          "uncommitted_and_unpinned_writes_absent": true
+        }
+      },
+      "passed": true
+    },
+    "containers_removed": true
+  },
+  "worker": {
+    "checks": {
+      "real_worker_consumes_pg_redis_job": true,
+      "production_worker_prunes_acked_task_when_enabled": true,
+      "valid_resident_memory_for_both_children": true,
+      "api_child_reaped": true,
+      "worker_child_reaped": true,
+      "cleanup_completed": true
+    },
+    "passed": true,
+    "scope": "Real production API and worker with PostgreSQL and Redis fixture and SQL index. No native RAG load.",
+    "memory": {
+      "api": {
+        "resident_bytes": 145317888,
+        "peak_resident_bytes": 146624512
+      },
+      "worker": {
+        "resident_bytes": 144703488,
+        "peak_resident_bytes": 144703488
+      }
+    }
+  },
+  "source_tests": 809,
+  "installed_wheel_tests": 64
+}

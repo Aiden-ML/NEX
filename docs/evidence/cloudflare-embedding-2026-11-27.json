@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "passed": true,
+  "provider": "cloudflare_workers_ai",
+  "model": "@cf/baai/bge-m3",
+  "dimension": 1024,
+  "input_count": 3,
+  "checks": {
+    "batch_count_and_dimension": true,
+    "finite_values": true,
+    "nonzero_vectors": true,
+    "distinct_inputs_not_identical": true,
+    "repeated_input_consistent": true
+  },
+  "scope": "embedding_api_only",
+  "local_model_loaded": false,
+  "does_not_prove": ["PipesHub indexing", "authorized retrieval", "end-to-end RAG quality", "billing or remaining free quota"]
+}

@@ -1,0 +1,106 @@
+{
+  "new_images": 0,
+  "volumes_deleted": 0,
+  "query_started": false,
+  "indexing_started": false,
+  "health_3010": true,
+  "health_18088": true,
+  "verifier": {
+    "record_detail_fields": {
+      "record": "dict",
+      "knowledgeBase": "dict",
+      "folder": "NoneType",
+      "metadata": "dict",
+      "permissions": "list",
+      "stageStates": "list"
+    },
+    "record_fields": {
+      "id": "str",
+      "orgId": "str",
+      "connectorId": "str",
+      "externalRecordGroupId": "missing",
+      "externalRecordId": "str",
+      "externalRevisionId": "str",
+      "contentRev": "missing",
+      "version": "int",
+      "mimeType": "str",
+      "isDeleted": "bool",
+      "pushOrigin": "missing",
+      "indexingStatus": "str"
+    },
+    "indexing_status": "QUEUED",
+    "checks": {
+      "real_owner_admin_login": true,
+      "real_admin_authorized": true,
+      "real_admin_settings_read": true,
+      "private_grant_matches_native_creator": true,
+      "private_random_kb_created": true,
+      "list_knowledge_bases_page_contract": true,
+      "created_by_detail_matches_listing": true,
+      "list_root_nodes_page_enum_contract": true,
+      "listing_continuations_exhausted": true,
+      "only_test_flags_enabled": true,
+      "unauthenticated_push_denied": true,
+      "version1_textblocks_pages_accepted": true,
+      "same_payload_identity_revision_unchanged": true,
+      "same_version_different_payload_409": true,
+      "version2_same_content_metadata_update": true,
+      "older_version_409": true,
+      "list_child_nodes_page_contract": true,
+      "native_record_external_id_revision_state": true,
+      "pages_in_native_content_revision": true,
+      "native_tombstone_delete_accepted": true,
+      "tombstone_409_no_resurrection": true,
+      "only_new_kb_deleted": true,
+      "original_flags_settings_restored": true,
+      "completed": true,
+      "original_encrypted_settings_restored": true
+    },
+    "passed": true,
+    "query_verified": false,
+    "indexing_verified": false
+  },
+  "verifier_exit": 0,
+  "container_states": {
+    "connectors": {
+      "oom_killed": false,
+      "restart_count": 0,
+      "memory_limit": 1610612736,
+      "running": true
+    },
+    "api": {
+      "oom_killed": false,
+      "restart_count": 0,
+      "memory_limit": 402653184,
+      "running": true
+    },
+    "qdrant": {
+      "oom_killed": false,
+      "restart_count": 0,
+      "memory_limit": 134217728,
+      "running": true
+    },
+    "neo4j": {
+      "oom_killed": false,
+      "restart_count": 0,
+      "memory_limit": 805306368,
+      "running": true
+    },
+    "redis": {
+      "oom_killed": false,
+      "restart_count": 0,
+      "memory_limit": 100663296,
+      "running": true
+    },
+    "mongo": {
+      "oom_killed": false,
+      "restart_count": 0,
+      "memory_limit": 402653184,
+      "running": true
+    }
+  },
+  "containers_removed": 6,
+  "all_created_containers_removed": true,
+  "unrelated_container_states_preserved": true,
+  "passed": true
+}

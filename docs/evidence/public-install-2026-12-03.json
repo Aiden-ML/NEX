@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-03",
+  "candidate": {
+    "base_head": "c3c90dfbfc3842eaa10002e76d3291cc9fcc6bf7",
+    "includes_uncommitted_changes": true,
+    "source_digest_scope": [
+      "src/** excluding caches and generated egg-info",
+      "pyproject.toml",
+      "uv.lock"
+    ],
+    "source_file_count": 205,
+    "source_manifest_sha256": "6d803ffd7cd3f07f1c5c4651e3b00eb3205a5b7d9717570b492fd94dcd181a2e",
+    "uv_lock_sha256": "ffb1b74a8bc7920523cee2a1a2200f6ecc34fac96e4bac4f29fd36b010bef3e0",
+    "wheel_filename": "nex_rag_backend-0.1.0-py3-none-any.whl",
+    "wheel_sha256": "00776e6f7cc11be65c8c3ba6c823570f513ce3db263a27525ea1b66c2f5b6bf1"
+  },
+  "environment": {
+    "os": "Windows",
+    "python": "3.12.13",
+    "uv": "0.11.15",
+    "fresh_virtual_environment": true,
+    "shared_environment_modified": false,
+    "pythonpath_unset": true,
+    "application_import_location": "isolated .venv site-packages",
+    "installed_packages": 200
+  },
+  "public_dependencies": {
+    "fast-agent-mcp": "0.10.66",
+    "finrobot": {
+      "version": "2.0.0",
+      "repository": "https://github.com/AI4Finance-Foundation/FinRobot.git",
+      "revision": "6950e9a712ec76f382b7bc34c017077a742b6fad",
+      "subdirectory": "finrobot_desktop"
+    },
+    "edgartools": "5.31.5",
+    "pydantic-ai": "2.66.0",
+    "fastapi": "0.165.0"
+  },
+  "checks": {
+    "uv_sync_locked_noneditable": "passed",
+    "uv_pip_check": "200 packages compatible",
+    "application_import": "passed from isolated site-packages",
+    "fast_agent_endpoint_and_finrobot_pipeline_imports": "passed",
+    "cli_help": "passed",
+    "tcp_cold_start": {
+      "readiness": 200,
+      "anonymous_session": 401,
+      "organization_registration": 201,
+      "password_login": 200,
+      "admin_session_readback": 200,
+      "role": "admin",
+      "agent_available": false,
+      "model_calls": 0,
+      "server_stopped": true
+    },
+    "unittest": {
+      "discovered": 1051,
+      "passed": 1037,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 14,
+      "seconds": 209.149,
+      "skip_reason": "Independent PostgreSQL or PostgreSQL/Redis configuration is not supplied"
+    },
+    "ruff": {
+      "version": "0.17.6",
+      "check": "passed",
+      "format_check": "passed",
+      "files_already_formatted": 357
+    },
+    "wheel": {
+      "build": "passed",
+      "license_expression": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "NOTICE",
+        "THIRD_PARTY_NOTICES.md",
+        "docs/licenses/fast-agent.LICENSE",
+        "docs/licenses/fast-agent.NOTICE",
+        "docs/licenses/finrobot.LICENSE",
+        "docs/licenses/finrobot.NOTICE"
+      ],
+      "bundled_notices_match_current_source": true
+    },
+    "dependency_audit": {
+      "tool": "pip-audit",
+      "service": "PyPI public advisory data",
+      "installed_records": 200,
+      "audited_records": 198,
+      "known_vulnerabilities": 0,
+      "skipped": [
+        {
+          "package": "finrobot",
+          "reason": "Dependency not found on PyPI and could not be audited: finrobot (2.0.0)"
+        },
+        {
+          "package": "nex-rag-backend",
+          "reason": "Dependency not found on PyPI and could not be audited: nex-rag-backend (0.1.0)"
+        }
+      ],
+      "fixes_applied": false
+    }
+  },
+  "commands": [
+    "uv lock --default-index https://pypi.org/simple",
+    "uv venv data/open-source-install-1203/.venv --python 3.12",
+    "UV_PROJECT_ENVIRONMENT=<isolated environment> uv sync --locked --no-dev --no-editable",
+    "uv pip check --python <isolated Python>",
+    "<isolated Python> -m unittest discover -s tests -v",
+    "uv tool run --from ruff==0.17.6 ruff check src tests scripts",
+    "uv tool run --from ruff==0.17.6 ruff format --check src tests scripts",
+    "uv build --wheel --out-dir <ignored evidence directory>",
+    "uv tool run --from pip-audit pip-audit --path <isolated site-packages> --format json"
+  ],
+  "raw_evidence_directory": "data/open-source-install-1203/ (gitignored)",
+  "not_verified": [
+    "Linux container image build or run",
+    "Remote GitHub Actions run",
+    "External PostgreSQL, Redis, taskboard or managed services",
+    "Model inference quality",
+    "Git FinRobot and local project vulnerabilities not represented by PyPI records"
+  ],
+  "notes": [
+    "Public package bytes may be reused from uv cache; the new environment does not use sibling source directories or their virtual environments.",
+    "Full regression used the noneditable installed application; final rebuild changed only bundled documentation and notices."
+  ]
+}

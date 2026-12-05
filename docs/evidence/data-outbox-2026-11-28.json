@@ -1,0 +1,133 @@
+{
+  "recorded_at": "2026-11-27T17:34:47.510494+00:00",
+  "source_commit": "01c87e8e03d34fa8ccc23bd4d705a283aab64dd5",
+  "scope": "Transactional outbox, pending replay, tenant delivery inspection, and in-process Redis network recovery",
+  "local": {
+    "source_tests": 282,
+    "installed_wheel_tests": 282,
+    "added_tests_since_lifecycle_batch": 63,
+    "ruff_check": "passed",
+    "ruff_formatted_files": 124,
+    "sdist_and_wheel_build": "passed",
+    "compose_render_with_synthetic_configuration": "passed",
+    "configured_credentials_scan": "passed",
+    "wheel_contains_outbox_modules": true,
+    "wheel_excludes_private_paths": true
+  },
+  "native": {
+    "passed": true,
+    "checks": {
+      "requires_isolated_disposable_database": true,
+      "v2_to_v3_preserves_job_and_lease": true,
+      "kill_after_commit_before_enqueue": true,
+      "crash_worker_replays_and_acks": true,
+      "native_enqueue_marker_rollback": true,
+      "duplicate_once_and_acked": true,
+      "two_pg_connections_one_dispatch": true,
+      "parallel_dispatch_processed_and_acked": true,
+      "controlled_queue_fault_backoff": true,
+      "backoff_skips_probe_without_job_retry": true,
+      "real_redis_restored_worker_replays": true,
+      "same_worker_recovers_after_native_redis_pause": true,
+      "outbox_database_error_rolls_back_entire_intake": true,
+      "cleanup_completed": true
+    },
+    "counts_before_cleanup": {
+      "parallel_dispatches": 1,
+      "redis_loop_network_errors": 11,
+      "processing_outbox": 5,
+      "processing_leases": 1,
+      "index_records": 5,
+      "chunks": 5,
+      "lineage_events": 10,
+      "processing_jobs": 6,
+      "document_versions": 5,
+      "raw_objects": 5,
+      "data_sources": 1
+    }
+  },
+  "intake_and_queue_regression": {
+    "scope": "real_postgresql_and_redis_intake_reliability",
+    "database": {
+      "passed": true,
+      "checks": {
+        "four_actual_connections": true,
+        "concurrent_versions_contiguous": true,
+        "no_revision_lost": true,
+        "one_job_and_lineage_per_revision": true,
+        "actual_db_error_rolled_back_all_tables": true,
+        "nested_intake_rejected_before_dispatch": true,
+        "failed_intake_did_not_consume_revision": true,
+        "revision_conflict_keeps_original": true
+      },
+      "allocated_revisions": 33
+    },
+    "queue": {
+      "passed": true,
+      "checks": {
+        "active_oldest_does_not_hide_stale": true,
+        "one_receive_claims_only_one": true,
+        "second_pending_delivered": true,
+        "all_deliveries_acknowledged": true,
+        "empty_poll_returns_without_block_zero": true
+      },
+      "empty_poll_seconds": 0.0011
+    },
+    "passed": true
+  },
+  "native_fault_boundaries": {
+    "commit_before_enqueue": "Actual child killed at post-commit dispatch barrier, recovered by a new database connection and normal worker",
+    "enqueue_before_marker_commit": "Actual Redis accepts message; actual PostgreSQL CHECK violation rolls back marker; duplicate consumed once",
+    "queue_outage_backoff": "Controlled enqueue exception; labels do not imply an actual Redis outage",
+    "worker_network_recovery": "Actual isolated Redis CLIENT PAUSE 500 ms, injected real client socket deadline 100 ms, same worker instance recovers without restart",
+    "index": "Actual PostgreSQL index_records adapter, no vector store or model API used"
+  },
+  "resources": {
+    "postgresql_image": "postgres:16-alpine",
+    "postgresql_memory_mib": 256,
+    "redis_image": "redis:7.4-bookworm",
+    "redis_memory_mib": 64,
+    "images_created": 0,
+    "images_pulled": 0,
+    "temporary_containers_removed": [
+      "nex-data-intake-postgres",
+      "nex-data-intake-redis"
+    ],
+    "unrelated_services_modified": false,
+    "laptop_capacity_acceptance": false
+  },
+  "verifier": {
+    "path": "scripts/verify_data_outbox.py",
+    "sha256": "f90220a91005fbd68c2a37690d7e2d0a21fc258e10adb4ef2ea5019b21688904",
+    "requires_empty_disposable_postgresql_and_isolated_disposable_redis": true,
+    "pauses_entire_test_redis_server": true,
+    "sends_no_credentials_on_argv_or_output": true
+  },
+  "review": {
+    "subagent_scope": "Read-only review of new outbox/worker/storage paths and crash/ACK/delete invariants",
+    "outcome": "No newly introduced loss/ACK/delete defect identified; existing worker exit on Redis network failure identified and repaired with unit and native verification",
+    "independent_production_audit": false
+  },
+  "artifacts": {
+    "agentic_rag_backend-0.1.0-py3-none-any.whl": {
+      "sha256": "3a94affddef9712a77b6811b29b3922991009ec1bc9d1fb796b91957c671516b",
+      "bytes": 131792
+    },
+    "agentic_rag_backend-0.1.0.tar.gz": {
+      "sha256": "8a0dfbb21b5f01bc4ef61431e96e8d6b28feae03b867799a77ff49fa1f46bc7a",
+      "bytes": 166930
+    }
+  },
+  "remaining_boundaries": [
+    "No automatic reconstruction of pre-outbox historical delivery intent",
+    "No recovery of permanently lost Redis acknowledged data; persistence and backups remain operational requirements",
+    "No cross-store transaction or network-partition fencing for remote index writes",
+    "No resource-level ACL beyond tenant isolation",
+    "No remote original-object storage",
+    "No PipesHub ingestion-to-rag_search synchronization",
+    "No Word/Excel/remote OCR/enterprise connector integration",
+    "No Data-Juicer operator service integration",
+    "No backlog retention/alerting or sustained laptop capacity acceptance",
+    "Not whole-platform enterprise acceptance"
+  ]
+}

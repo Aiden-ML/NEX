@@ -1,0 +1,18 @@
+# Only the backend build inputs enter the container context.
+**
+!Dockerfile
+!.dockerignore
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!NOTICE
+!THIRD_PARTY_NOTICES.md
+!docs/
+!docs/licenses/
+!docs/licenses/**
+!src/
+!src/**
+**/__pycache__/
+**/*.py[cod]
+**/*.egg-info/

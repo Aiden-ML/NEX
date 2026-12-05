@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-27",
+  "candidate_base": "8e86eeea3bc9bf2df7f88ae6275b4fd9ed285764",
+  "scope": "Live A-share consolidated statement analysis through authenticated ASGI API and real model Agent; not independent issuer-data or investment-content review",
+  "sha256": {
+    "src/agentic_rag/capabilities/china_finance.py": "d998b7b081370d2a37a9c854615e74bf10575fd7102d2a73447664869a8cea4b",
+    "src/agentic_rag/capabilities/finance.py": "87d55c8e766e11ac15fa6d6764c0fd819f0b93950fac0be3a263c22a1214e6ad",
+    "src/agentic_rag/financial_data/china.py": "20b2b4931f217b0ae261becd116bbd0e0eadef3fc386b0c0c5b88bfb038bdbfb",
+    "src/agentic_rag/financial_data/china_analysis.py": "62a4d5a82b67d51160505f337baaa7f0c30255f24f7f1e1919fee9ce20c62904",
+    "src/agentic_rag/runtime/business.py": "62da48fe1d9b908952985abdf702c30814bd947f95d74678aae2152b121885ed",
+    "scripts/verify_china_financial_business.py": "812c00ed03646bfaf99164bdc2e9b001f563f25237fb97e9123a845071c0fe70"
+  },
+  "upstream_versions": {
+    "akshare": "1.20.70",
+    "aktools": "0.1.13"
+  },
+  "live_probe": {
+    "scope": "live_chinese_financial_business_api",
+    "checks": {
+      "exact_period": true,
+      "cny_mainland_security": true,
+      "three_original_sources": true,
+      "finite_computed_values": true,
+      "liabilities_ratio_matches_source": true,
+      "source_trace_correlation": true,
+      "complete_output": true,
+      "real_agent": true
+    },
+    "capability_run_id": "run_ed5b42df62ed4dc981e48d396195bdfb",
+    "report_date": "2024-12-31",
+    "ticker": "600519.SH",
+    "currency": "CNY",
+    "source_evidence_count": 3,
+    "fmp_or_sec_used": false,
+    "agent": {
+      "passed": true,
+      "checks": {
+        "financial_tool_called": true,
+        "all_tools_succeeded": true,
+        "valid_source_citations": true,
+        "shared_run_id": true,
+        "completed": true
+      },
+      "run_id": "run_379e238bad714b6881d021544d536904",
+      "tool_calls": 1,
+      "evidence_count": 4,
+      "answer_review": "unreviewed_acceptance_artifact",
+      "prompt_tokens": 3906,
+      "completion_tokens": 1217,
+      "answer_sha256": "3b1737cd25cfebf6ab0842fee449da44bbb9f368dbbabe897de8f545104fa866"
+    },
+    "passed": true
+  },
+  "tests": {
+    "passed": 88,
+    "command": "python -m unittest discover -s tests -q",
+    "ruff_check": "passed"
+  },
+  "local_model_loaded": false,
+  "limitations": [
+    "A-share DCF, LBO, DDM, peer valuation and full equity research are not adapted",
+    "Original issuer annual-report financial amounts have not been independently audited",
+    "ASGI transport was used; deployed platform HTTP network is not covered",
+    "This does not establish completion of all platform business capabilities"
+  ]
+}

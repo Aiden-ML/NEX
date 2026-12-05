@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-03",
+  "candidate": {
+    "base_head": "c3c90dfbfc3842eaa10002e76d3291cc9fcc6bf7",
+    "includes_uncommitted_changes": true,
+    "backend_source_manifest_sha256": "aa9dae25f3844cd828249c94e7ffdd304971f9cef2fd83d8508e73437b614b55",
+    "fingerprint_method": "sha256 of compact sorted JSON mapping source path to byte sha256; src files excluding caches/egg-info plus pyproject.toml and uv.lock"
+  },
+  "environment": {
+    "application": "noneditable package from public-dependency isolated environment",
+    "pythonpath_unset": true,
+    "backend_restarted_before_chat": true,
+    "model": "nex-qa-qwen35-4b-context16k:1203",
+    "model_digest": "a5de84fffe57d8e4919aa756c290240fcfb05a3120f090408a92d84619ccdf12",
+    "paid_calls": 0,
+    "wsl_started": false
+  },
+  "material": {
+    "source_id": "source_753122e218254aeaad26a1b05c5793c9",
+    "document_version_id": "docver_785c6e766fe74514b16dc5c0d7038f8b",
+    "version": 2,
+    "source_url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q4/income-statements",
+    "ingestion": "pre-existing normally authenticated API import; no new UI upload in this run",
+    "retrieval": "published local BM25"
+  },
+  "chat": {
+    "chat_id": "4bd877aec8214adeb410a8e2593f521a",
+    "workspace_run_id": "b0ba65dfe7ec4210ae100194e15848c6",
+    "agent_run_id": "run_99760f542a054947990f373df7e39009",
+    "status": "succeeded",
+    "actual_tool_names": ["rag_search", "model_generation"],
+    "cited_evidence_ids": [
+      "chunk_164eadf31c63512a94da905ee1edda1c",
+      "chunk_cc48b28b52955f76b6eb82949225641f"
+    ],
+    "values_checked": {
+      "fiscal_year": 2025,
+      "year_ended": "2025-06-30",
+      "unit": "USD millions",
+      "total_revenue": "281724",
+      "net_income": "101832"
+    },
+    "citation_previews_opened_in_real_browser": true,
+    "independent_human_review": false
+  },
+  "evaluation": {
+    "dataset_id": "evalset_e71bf85bd4cb4e25a1e1dddbdaccc9cd",
+    "case_id": "evalcase_0431ec253e554c209f63321ffcbdecf7",
+    "run_id": "evalrun_bc3b1d3d460c4561a317155dc5b0148a",
+    "trace_id": "trace_6ac0f392b3cf42178e8292218e264f40",
+    "created_and_executed_in_real_browser": true,
+    "status": "success",
+    "reference_answer_kept_out_of_prompt": true,
+    "distinct_from_chat_execution": true,
+    "gate_configured": false,
+    "gate_passed": null,
+    "steps": [
+      {
+        "kind": "retrieval",
+        "name": "rag_search",
+        "status": "success"
+      },
+      {
+        "kind": "generation",
+        "name": "model_generation",
+        "status": "success"
+      }
+    ],
+    "metrics": {
+      "case_coverage": {
+        "value": 1.0,
+        "method": "recorded_cases"
+      },
+      "answer_relevance": {
+        "value": 0.5714285714285714,
+        "method": "deterministic_token_overlap_proxy"
+      },
+      "citation_precision": {
+        "value": 1.0,
+        "method": "deterministic_citation_support"
+      },
+      "citation_recall": {
+        "value": 1.0,
+        "method": "deterministic_citation_support"
+      },
+      "completion_tokens": {
+        "value": 243.0,
+        "method": "observed_trace"
+      },
+      "context_relevance": {
+        "value": 0.4,
+        "method": "deterministic_evidence_overlap_proxy"
+      },
+      "correctness": {
+        "value": 0.5151515151515151,
+        "method": "deterministic_signed_numbers_and_token_f1"
+      },
+      "groundedness": {
+        "value": 1.0,
+        "method": "citation_support_proxy"
+      },
+      "latency_ms": {
+        "value": 17235.69289999432,
+        "method": "observed_trace"
+      },
+      "precision_at_k": {
+        "value": 0.4,
+        "method": "deterministic_evidence_overlap"
+      },
+      "prompt_tokens": {
+        "value": 10425.0,
+        "method": "observed_trace"
+      },
+      "recall_at_k": {
+        "value": 1.0,
+        "method": "deterministic_evidence_overlap"
+      }
+    },
+    "cost_usd": null,
+    "independent_human_review": false
+  },
+  "access": {
+    "member_created_in_real_browser": true,
+    "grant_and_revoke_in_real_browser": true,
+    "raw_checks": {
+      "before": {
+        "phase": "before",
+        "identity_role": "member",
+        "preview_status": 403,
+        "version_status": 403,
+        "resource_role": null,
+        "search_status": 200,
+        "tool_status": "partial",
+        "evidence_ids": [],
+        "document_version_ids": []
+      },
+      "granted": {
+        "phase": "granted",
+        "identity_role": "member",
+        "preview_status": 200,
+        "version_status": 200,
+        "resource_role": "reader",
+        "search_status": 200,
+        "tool_status": "success",
+        "evidence_ids": [
+          "chunk_021bf926a76451dfb55d61dccd970835",
+          "chunk_164eadf31c63512a94da905ee1edda1c",
+          "chunk_f8d95972474558548ce563a98c336336",
+          "chunk_90b9e94d137859c88c6faa4186d13d3d",
+          "chunk_cc48b28b52955f76b6eb82949225641f",
+          "chunk_1f72fbdef3385b8db912d645bd6d10ad",
+          "chunk_c171d2e752eb529b80db65fb18c3861b",
+          "chunk_caa2c3cdb8255509824efd2e253ebc25",
+          "chunk_a7f1dc30f11053ee9de510ab3fbea10d",
+          "chunk_1c37d6f9d84e55b9894aef0591165390"
+        ],
+        "document_version_ids": ["docver_785c6e766fe74514b16dc5c0d7038f8b"]
+      },
+      "revoked": {
+        "phase": "revoked",
+        "identity_role": "member",
+        "preview_status": 403,
+        "version_status": 403,
+        "resource_role": null,
+        "search_status": 200,
+        "tool_status": "partial",
+        "evidence_ids": [],
+        "document_version_ids": []
+      }
+    },
+    "granted_member_preview_in_real_browser": true,
+    "upload_control_disabled_for_reader": true,
+    "revoked_member_new_preview_denied_in_real_browser": true,
+    "not_enterprise_publication_or_approval_workflow": true
+  },
+  "publication_guards": {
+    "missing_citation": {
+      "chat_id": "569d891892ef46588e47c7f15a1cdf7d",
+      "run_id": "25d5209951d449f393d4ad36736bf021",
+      "status": "partial",
+      "publication_code": "missing_citation",
+      "returned_evidence_count": 4,
+      "real_browser_verified": true
+    },
+    "missing_evidence": {
+      "chat_id": "08eac420a7fe4da6af763faae2363b9c",
+      "run_id": "ad9862e0b4994c1fac3161a805996073",
+      "status": "partial",
+      "publication_code": "missing_evidence",
+      "returned_evidence_count": 0,
+      "actor": "ordinary member after revocation",
+      "real_browser_verified": true
+    },
+    "invalid_citation": "mock regression only; not generated deliberately by a live model",
+    "limitation": "Citation identity is not semantic fact verification. Withheld raw model output remains diagnostic metadata."
+  },
+  "local_checks": {
+    "backend": {
+      "total": 1055,
+      "passed": 1041,
+      "skipped": 14,
+      "failed": 0,
+      "seconds": 221.871,
+      "environment": "noneditable isolated installed package"
+    },
+    "ruff_check": "passed",
+    "ruff_formatted_files": 359,
+    "frontend": {
+      "suites": 64,
+      "tests": 213,
+      "failed": 0,
+      "checks": ["format", "lint", "typecheck", "knip", "jest"],
+      "production_build": "passed"
+    }
+  },
+  "raw_artifacts": {
+    "data/qa-runtime/financial-demo-1203/before-acl.json": "15786bf0530b8181481b4eeb47d26095b45e747b4f8c8e608ad926e7529f5d39",
+    "data/qa-runtime/financial-demo-1203/chat.json": "2aaa7191e680c9e7824ad2a05f9655f69c05757ff1a6e02f852ab0686466968f",
+    "data/qa-runtime/financial-demo-1203/granted-acl.json": "e4303f92e03c0251cc33f91dbeeb241952d641b6f8c1dc40ef18cabb199273a7",
+    "data/qa-runtime/financial-demo-1203/guard-chat.json": "45a2a44eb5ae7a65f54d31193e11c64677c2b048c2855dd4900884d875826579",
+    "data/qa-runtime/financial-demo-1203/member-revoked-chat.json": "1dec99c34a7225e500ed767649b647674e1856c08d1e533032fce6838a04cece",
+    "data/qa-runtime/financial-demo-1203/old-chat.json": "7a53ad1c347b76e1e8cdd0a8e722e0a864e123f79e92b11851a7cff27dc05990",
+    "data/qa-runtime/financial-demo-1203/revoked-acl.json": "263bf04c0ed03320da996d8bffc53a938321e988469edf9f360ec173ef9a7149",
+    "data/qa-runtime/financial-demo-1203/runs.json": "d84222890dc2b1f39f3f78ba7b423d82623e56aca6647b00970e00fa83f05302",
+    "data/qa-runtime/financial-demo-1203/trace.json": "0e194c957f5297c29147e68e787e7ccc8007b257e3f53ad5f18bb38ba2213b9c"
+  },
+  "not_verified": [
+    "continuous timed ten-minute run",
+    "fresh UI upload of this document",
+    "ordinary member successful model answer while granted; only preview and direct real retrieval checked",
+    "enterprise listing or request/approval of this personal source",
+    "independent held-out generation evaluation",
+    "full annual/quarterly financial reliability",
+    "production services or capacity",
+    "container build",
+    "full gstack sealed ship review receipt"
+  ]
+}

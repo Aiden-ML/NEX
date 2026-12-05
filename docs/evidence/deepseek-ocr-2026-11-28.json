@@ -1,0 +1,39 @@
+{
+  "recorded_date": "2026-11-28",
+  "provider": "deepseek",
+  "endpoint": "https://api.deepseek.com/v1/tools/ocr",
+  "runner": "scripts/verify_remote_ocr.py",
+  "scope": "Real HTTPS OCR through authenticated file intake, cleaning, durable source locations and publication to a disposable local SQL index. All input files are synthetic.",
+  "formats": {
+    "scanned_pdf": {
+      "original_bytes_preserved": true,
+      "published": true,
+      "recognized_and_cited_at_expected_location": true,
+      "original_email_absent_from_chunks": true,
+      "ocr_recorded_in_parser_provenance": true,
+      "both_physical_pages_preserved": true
+    },
+    "standalone_png": {
+      "original_bytes_preserved": true,
+      "published": true,
+      "recognized_and_cited_at_expected_location": true,
+      "original_email_absent_from_chunks": true,
+      "ocr_recorded_in_parser_provenance": true
+    },
+    "word_picture": {
+      "original_bytes_preserved": true,
+      "published": true,
+      "recognized_and_cited_at_expected_location": true,
+      "original_email_absent_from_chunks": true,
+      "ocr_recorded_in_parser_provenance": true
+    },
+    "excel_picture": {
+      "original_bytes_preserved": true,
+      "published": true,
+      "recognized_and_cited_at_expected_location": true,
+      "original_email_absent_from_chunks": true,
+      "ocr_recorded_in_parser_provenance": true
+    }
+  },
+  "passed": true
+}

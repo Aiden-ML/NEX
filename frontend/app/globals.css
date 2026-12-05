@@ -1,0 +1,100 @@
+:root {
+  --nex-topbar-height: 38px;
+  --nex-temporary-chat-width: 440px;
+  --nex-surface: var(--background);
+  --nex-sidebar: var(--sidebar);
+  --nex-subtle: var(--muted);
+  --nex-text: var(--foreground);
+  --nex-muted: var(--muted-foreground);
+  --nex-border: var(--border);
+  --nex-accent: var(--accent-foreground);
+  --nex-accent-soft: var(--accent);
+  --nex-control-radius: 8px;
+  --nex-panel-radius: 14px;
+  --nex-page-gutter: clamp(18px, 3vw, 36px);
+  --nex-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --nex-glass-bg: color-mix(in srgb, var(--background) 78%, transparent);
+  --nex-glass-rail: color-mix(in srgb, var(--sidebar) 84%, transparent);
+  --nex-glass-border: color-mix(in srgb, var(--foreground) 8%, var(--border));
+  --nex-glass-highlight: inset 0 1px 0 color-mix(in srgb, #fff 55%, transparent);
+}
+
+.dark {
+  --nex-glass-bg: color-mix(in srgb, var(--background) 76%, transparent);
+  --nex-glass-rail: color-mix(in srgb, var(--sidebar) 84%, transparent);
+  --nex-glass-border: color-mix(in srgb, #fff 10%, var(--border));
+  --nex-glass-highlight: inset 0 1px 0 rgb(255 255 255 / 6%);
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Text', 'Segoe UI',
+    'PingFang SC', 'Microsoft YaHei UI', 'Noto Sans SC Variable', sans-serif;
+  line-height: 1.55;
+  color: var(--nex-text);
+  background: var(--nex-surface);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body[data-pane-resizing='true'] iframe {
+  pointer-events: none;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-color: color-mix(in srgb, var(--nex-muted) 28%, transparent) transparent;
+  scrollbar-width: thin;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+  caret-color: var(--nex-accent);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--nex-accent) 20%, transparent);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:is(button, a, select, summary):focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.cm-editor {
+  font-size: 13px;
+  border: 1px solid var(--nex-border);
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.cm-editor.cm-focused {
+  outline: 2px solid color-mix(in srgb, var(--nex-accent) 40%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
+  }
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

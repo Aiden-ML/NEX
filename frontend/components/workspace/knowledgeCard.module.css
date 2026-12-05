@@ -1,0 +1,95 @@
+.card {
+  position: relative;
+  height: 100%;
+  border-color: var(--nex-border);
+  background: var(--nex-surface);
+  transition:
+    border-color 180ms,
+    box-shadow 220ms var(--nex-ease);
+}
+
+.card:hover {
+  border-color: color-mix(in srgb, var(--nex-accent) 22%, var(--nex-border));
+  box-shadow: 0 12px 30px rgb(29 48 88 / 8%);
+}
+
+.cover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  min-height: 105px;
+  padding: 22px;
+  overflow: hidden;
+  background: var(--nex-accent-soft);
+  perspective: 700px;
+}
+
+.cover[data-enterprise='true'] {
+  background: var(--nex-subtle);
+}
+
+.cover > :global([data-slot='badge']) {
+  align-self: flex-start;
+  margin-left: auto;
+}
+
+.coverLight {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 20% 0%, rgb(255 255 255 / 65%), transparent 75%);
+  pointer-events: none;
+}
+
+.documentStack {
+  position: absolute;
+  left: 40%;
+  top: 31px;
+  display: flex;
+  transform: rotateX(12deg) rotateY(-16deg) rotateZ(6deg);
+  transform-style: preserve-3d;
+  transition: transform 320ms var(--nex-ease);
+}
+
+.documentStack > span {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: 44px;
+  height: 65px;
+  padding: 10px;
+  border-radius: 7px;
+  background: var(--nex-surface);
+  color: var(--nex-accent);
+  box-shadow: -4px 8px 13px rgb(40 58 99 / 10%);
+  margin-left: -19px;
+  transform: translateZ(8px);
+}
+
+.documentStack small {
+  font-size: 8px;
+  color: var(--nex-muted);
+}
+
+.card:hover .documentStack,
+.card:focus-within .documentStack {
+  transform: rotateX(5deg) rotateY(-5deg) rotateZ(0);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: color-mix(in srgb, var(--nex-subtle) 50%, var(--nex-surface));
+}
+
+.openAction {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .documentStack {
+    transform: none;
+  }
+}

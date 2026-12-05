@@ -1,0 +1,41 @@
+{
+  "recorded_at": "2026-11-28T06:42:56.6438020Z",
+  "scope": "Actual SeaweedFS TCP disconnect during file upload with real PostgreSQL and Redis",
+  "passed": true,
+  "new_images": 0,
+  "temporary_containers_removed": true,
+  "evidence": {
+    "passed": true,
+    "checks": {
+      "native_app_startup_gate": true,
+      "http_202_committed_remote_bytes_empty_pg_content": true,
+      "manager_only_upload_status_no_object_key": true,
+      "first_worker_parsed_cleaned_sql_indexed": true,
+      "first_worker_read_real_s3_and_acknowledged": true,
+      "restarted_worker_parsed_cleaned_sql_indexed": true,
+      "restart_rebuild_same_raw_zero_real_puts": true,
+      "soft_delete_retains_committed_original": true,
+      "native_pg_check_failure_after_put": true,
+      "spawned_put_crash_durable_pending": true,
+      "pending_orphans_retired_and_really_deleted": true,
+      "late_put_repeated_recheck_really_deletes": true,
+      "real_stream_drained_after_restart": true,
+      "s3_partition_retains_failed_reservation_without_new_job": true,
+      "same_api_recovers_s3_and_preserves_original": true,
+      "redis_after_s3_partition_parsed_cleaned_sql_indexed": true,
+      "s3_prefix_cleaned": true,
+      "stream_cleaned": true,
+      "schema_cleaned": true,
+      "completed": true
+    },
+    "counts": {
+      "http_assertions": 18,
+      "worker_messages": 3,
+      "sql_index_chunks": 3,
+      "native_check_violations": 1,
+      "spawned_post_put_crashes": 1,
+      "orphan_deletion_attempts": 4,
+      "cleanup_s3_objects": 2
+    }
+  }
+}

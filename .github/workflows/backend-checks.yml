@@ -1,0 +1,161 @@
+name: Backend checks
+
+on:
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'examples/**'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - 'Dockerfile'
+      - '.dockerignore'
+      - 'LICENSE'
+      - 'NOTICE'
+      - 'THIRD_PARTY_NOTICES.md'
+      - 'docs/licenses/**'
+      - 'docs/api-endpoints.csv'
+      - 'docs/api.md'
+      - 'deploy/nginx/nginx.conf'
+      - '.github/workflows/backend-checks.yml'
+  push:
+    branches: [dev, 'feat/-platform-integration']
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - 'scripts/**'
+      - 'examples/**'
+      - 'pyproject.toml'
+      - 'uv.lock'
+      - 'Dockerfile'
+      - '.dockerignore'
+      - 'LICENSE'
+      - 'NOTICE'
+      - 'THIRD_PARTY_NOTICES.md'
+      - 'docs/licenses/**'
+      - 'docs/api-endpoints.csv'
+      - 'docs/api.md'
+      - 'deploy/nginx/nginx.conf'
+      - '.github/workflows/backend-checks.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: nex_test
+          POSTGRES_USER: nex_test
+          POSTGRES_PASSWORD: nex-ci-fixture-only
+        ports:
+          - '127.0.0.1:5432:5432'
+        options: >-
+          --health-cmd "pg_isready -U nex_test -d nex_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+      redis:
+        image: redis:7.4-alpine
+        ports:
+          - '127.0.0.1:6379:6379'
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Verify Nginx TLS ingress routing
+        timeout-minutes: 3
+        run: bash tests/test_nginx_ingress.sh
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Install package manager
+        run: python -m pip install 'uv==0.11.15'
+      - name: Install locked public dependencies and package
+        run: uv sync --locked --no-editable
+      - name: Check installed command
+        run: uv run --no-sync nex-rag-api --help
+      - name: Check Python style
+        run: |
+          uv tool run --from ruff==0.17.6 ruff check src tests scripts examples
+          uv tool run --from ruff==0.17.6 ruff format --check src tests scripts examples
+      - name: Run backend regression suite
+        timeout-minutes: 10
+        env:
+          NEX_DATABASE_TEST_DSN: postgresql://nex_test:nex-ci-fixture-only@127.0.0.1:5432/nex_test
+          TEST_COLLECTION_SCHEDULE_REDIS_URL: redis://127.0.0.1:6379/0
+        run: |
+          export TEST_COLLECTION_SCHEDULE_POSTGRES_DSN="$NEX_DATABASE_TEST_DSN"
+          export TEST_HTTP_COLLECTION_POSTGRES_DSN="$NEX_DATABASE_TEST_DSN"
+          export TEST_OUTBOX_RETENTION_POSTGRES_DSN="$NEX_DATABASE_TEST_DSN"
+          export TEST_OUTBOX_AUDIT_POSTGRES_DSN="$NEX_DATABASE_TEST_DSN"
+          export TEST_PAGINATED_COLLECTION_POSTGRES_DSN="$NEX_DATABASE_TEST_DSN"
+          # Spawned test processes need an entry point that does not reload stdin.
+          uv run --no-sync python -u -c '
+          import faulthandler
+          import unittest
+
+          faulthandler.dump_traceback_later(240, repeat=True)
+          try:
+              unittest.main(module=None)
+          finally:
+              faulthandler.cancel_dump_traceback_later()
+          ' discover -s tests -v
+      - name: Check API inventory freshness
+        run: uv run --no-sync python scripts/export_api_inventory.py --check
+
+  source-install:
+    name: Installed source smoke (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - name: Install package manager
+        run: python -m pip install 'uv==0.11.15'
+      - name: Install and run the extracted source
+        shell: bash
+        run: |
+          source_dir=$(mktemp -d)
+          git archive --format=tar HEAD | tar -xf - -C "$source_dir"
+          cd "$source_dir"
+          uv sync --locked --no-dev --no-editable
+          uv pip check
+
+          export AGENTIC_RAG_ENV=development
+          export AGENTIC_RAG_AUTH_MODE=bearer
+          export AGENTIC_RAG_DATABASE_PATH="$source_dir/knowledge.db"
+          AGENTIC_RAG_AUTH_SECRET=$(uv run --no-sync python -c 'import secrets; print(secrets.token_hex(32))')
+          export AGENTIC_RAG_AUTH_SECRET
+          .venv/bin/nex-rag-api --host 127.0.0.1 --port 38129 > "$source_dir/server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true; wait "$server_pid" 2>/dev/null || true' EXIT
+
+          api=http://127.0.0.1:38129
+          if ! curl --silent --show-error --fail --retry 25 --retry-connrefused --retry-delay 1 --max-time 2 "$api/health/ready"; then
+            cat "$source_dir/server.log" >&2
+            exit 1
+          fi
+          uv run --no-sync python examples/knowledge_roundtrip.py --base-url "$api"

@@ -1,0 +1,92 @@
+.landing {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 28px;
+  min-height: calc(100dvh - var(--nex-topbar-height) - 1px);
+  width: min(100%, clamp(560px, 52vw, 820px));
+  padding: 40px 24px clamp(80px, 16dvh, 144px);
+  margin: 0 auto;
+}
+
+.greeting {
+  margin: 0;
+  color: var(--nex-text);
+  font-size: clamp(24px, 2.5vw, 32px);
+  font-weight: 550;
+  line-height: 1.45;
+  letter-spacing: -0.025em;
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.composerStage {
+  position: relative;
+  min-width: 0;
+}
+
+.connectedLanding,
+.thread {
+  width: min(100%, 880px);
+  min-width: 0;
+  margin-inline: auto;
+  padding: 32px var(--nex-page-gutter) 48px;
+}
+
+.connectedLanding {
+  display: grid;
+  align-items: center;
+  min-height: calc(100dvh - var(--nex-topbar-height));
+  padding-block-end: clamp(48px, 15vh, 140px);
+}
+
+.threadHeader {
+  min-height: 36px;
+}
+
+.turn {
+  display: grid;
+  gap: 20px;
+  padding-block: 6px 16px;
+}
+
+.userMessage {
+  justify-self: end;
+  max-width: min(78%, 600px);
+  padding: 10px 16px;
+  border-radius: 16px;
+  background: var(--accent);
+}
+
+.userMessage,
+.reply {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.agentMessage {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+}
+
+@media (width <= 1000px) {
+  .landing {
+    padding-inline: 28px;
+  }
+}
+
+@media (width <= 650px) {
+  .landing {
+    padding-inline: 20px;
+    gap: 28px;
+  }
+}
+
+@media (height <= 560px) {
+  .landing {
+    padding-block: 28px 48px;
+  }
+}

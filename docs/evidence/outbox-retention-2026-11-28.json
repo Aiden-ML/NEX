@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-28",
+  "scope": "Operator archive and export commands against SQLite and isolated PostgreSQL 16.16. The Redis outbox regression ran on disposable PostgreSQL and Redis services.",
+  "checks": {
+    "preview_does_not_move_records": true,
+    "cutoff_is_exclusive_and_requires_an_explicit_timezone": true,
+    "latest_pending_cancelled_retriable_leased_and_foreign_deliveries_remain_online": true,
+    "error_between_copy_and_removal_rolls_back_both_changes": true,
+    "concurrent_operator_processes_move_each_eligible_record_once": true,
+    "archived_identity_is_readable_and_cannot_be_reused": true,
+    "archive_and_live_records_are_exported_in_one_tenant_snapshot": true,
+    "migration_errors_roll_back_the_schema_marker_and_tables": true,
+    "redis_relay_and_recovery_regression_passed": true,
+    "test_schemas_roles_and_containers_removed": true
+  },
+  "verification": {
+    "installed_wheel_tests_passed": 72,
+    "postgres_redis_relay_checks_passed": 24,
+    "new_docker_images": 0
+  },
+  "repeat": {
+    "suite": "python -m unittest discover -s tests -p test_outbox_archive*.py -v",
+    "postgres_environment": "TEST_OUTBOX_RETENTION_POSTGRES_DSN",
+    "requirements": "Use a disposable PostgreSQL instance with permission to create a test schema."
+  },
+  "passed": true
+}

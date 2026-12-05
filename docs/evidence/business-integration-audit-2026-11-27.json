@@ -1,0 +1,202 @@
+{
+  "date": "2026-11-27",
+  "candidate": "7f72547a187925b1a02bd20fbba350e2b37e0768",
+  "objective": "The original modular business capability integration goal; no data/evaluation middleware expansion or deployment tuning",
+  "audit_method": "Read implementation, callers and tests; inspect requirement-specific real provider reports, their candidates and subsequent fixes; verify latest runtime source/tests equal packaged 32ea506; retain failed and partial historical evidence",
+  "requirements": [
+    {
+      "requirement": "Modular contracts, registry and execution shared by API and Fast Agent",
+      "implementation": [
+        "src/agentic_rag/capabilities/contracts.py",
+        "src/agentic_rag/capabilities/executor.py",
+        "src/agentic_rag/runtime/business.py",
+        "src/agentic_rag/tools/business.py",
+        "src/agentic_rag/api/business.py"
+      ],
+      "evidence": [
+        "runtime-composition-2026-11-27.json#live_probe",
+        "earnings-agent-runtime-2026-11-27.json#live_probe"
+      ],
+      "tests": [
+        "test_capability_executor.py",
+        "test_business_api.py",
+        "test_agent_service.py"
+      ],
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Enterprise retrieval, native deep search, generic and industry research, broad competitor analysis",
+      "implementation": [
+        "src/agentic_rag/capabilities/search.py",
+        "src/agentic_rag/capabilities/research.py",
+        "src/agentic_rag/providers/pipeshub.py",
+        "src/agentic_rag/providers/pipeshub_gateway.py"
+      ],
+      "evidence": [
+        "pipeshub-business-2026-11-27.json#capabilities",
+        "pipeshub-web-dns-2026-11-27.json",
+        "pipeshub-web-failure-diagnosis-2026-11-27.json"
+      ],
+      "tests": [
+        "test_research_capabilities.py"
+      ],
+      "boundary": "Private test documents are synthetic but parsing, indexing, providers and models were real. Public fetch failure remains partial.",
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Annual-report analysis with bounded source selection and real citations",
+      "implementation": [
+        "src/agentic_rag/capabilities/research.py",
+        "src/agentic_rag/providers/pipeshub.py"
+      ],
+      "evidence": [
+        "china-annual-report-2026-11-27.json#final_live_probe",
+        "china-source-spotcheck-2026-11-27.json"
+      ],
+      "tests": [
+        "test_research_capabilities.py"
+      ],
+      "boundary": "The successful probe used extracted real PDF text. Native low-memory PDF parsing and independent content review are not passed.",
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Financial capability using actual native pipelines and China market adapter",
+      "implementation": [
+        "src/agentic_rag/capabilities/finance.py",
+        "src/agentic_rag/capabilities/finrobot.py",
+        "src/agentic_rag/providers/finrobot.py",
+        "src/agentic_rag/providers/earnings.py",
+        "src/agentic_rag/capabilities/china_finance.py",
+        "src/agentic_rag/capabilities/china_peers.py"
+      ],
+      "evidence": [
+        "financial-matrix-2026-11-27.json",
+        "native-explicit-peers-2026-11-27.json",
+        "native-earnings-2026-11-27.json",
+        "china-financial-comparisons-2026-11-27.json",
+        "china-market-business-2026-11-27.json",
+        "china-peer-comparison-2026-11-27.json",
+        "earnings-agent-runtime-2026-11-27.json"
+      ],
+      "tests": [
+        "test_financial_execution.py",
+        "test_native_peer_comparison.py",
+        "test_earnings_provider.py",
+        "test_china_financial_execution.py"
+      ],
+      "boundary": "All seven native pipelines were actually executed; historical matrix has four success and three partial. Subsequent explicit peers and observed EPS supersede empty-result gaps without claiming full data coverage. No A-share DCF/LBO/DDM/full research adaptation is claimed.",
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Trusted caller identity and upstream permissions, no model-supplied credentials",
+      "implementation": [
+        "src/agentic_rag/runtime/auth.py",
+        "src/agentic_rag/providers/pipeshub_gateway.py",
+        "src/agentic_rag/tools/business.py"
+      ],
+      "evidence": [
+        "pipeshub-business-2026-11-27.json#acl_and_agent"
+      ],
+      "tests": [
+        "test_business_api.py",
+        "test_capability_executor.py",
+        "test_agent_service.py"
+      ],
+      "boundary": "Real two-user private-document isolation is verified; exhaustive organization/sharing/revocation scenarios are not claimed.",
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Evidence, citations, incomplete states, errors, execution Trace and composition",
+      "implementation": [
+        "src/agentic_rag/capabilities/executor.py",
+        "src/agentic_rag/agent/service.py",
+        "src/agentic_rag/capabilities/financial_evidence.py"
+      ],
+      "evidence": [
+        "pipeshub-business-2026-11-27.json#acl_and_agent",
+        "financial-composition-2026-11-27.json",
+        "runtime-composition-2026-11-27.json",
+        "earnings-agent-runtime-2026-11-27.json"
+      ],
+      "tests": [
+        "test_capability_executor.py",
+        "test_agent_service.py",
+        "test_business_limits.py",
+        "test_financial_evidence.py"
+      ],
+      "boundary": "Undefined costs and nested inference usage remain unknown, not fabricated. Trace response is not automatically written to evaluation storage.",
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Models and provider adapters configurable through external/internal APIs",
+      "implementation": [
+        "src/agentic_rag/providers/model.py",
+        "src/agentic_rag/runtime/business.py"
+      ],
+      "evidence": [
+        "cloudflare-embedding-2026-11-27.json",
+        "pipeshub-business-2026-11-27.json",
+        "earnings-agent-runtime-2026-11-27.json"
+      ],
+      "tests": [
+        "test_financial_execution.py",
+        "test_agent_service.py"
+      ],
+      "boundary": "No local model inference is used. Cube integration was optional and not needed for these provider paths.",
+      "integration_requirement_covered": true
+    },
+    {
+      "requirement": "Tests, documentation and committed/pushed delivery without expanding middle platforms or deployment tuning",
+      "implementation": [
+        "docs/business-capabilities.md",
+        "docs/china-finance.md"
+      ],
+      "evidence": [
+        "code-quality-2026-11-27.json",
+        "earnings-agent-runtime-2026-11-27.json#build"
+      ],
+      "tests": [
+        "Full 129-test unittest suite on source and current wheel; Ruff lint and format checks"
+      ],
+      "boundary": "The latest runtime source/tests match the last packaged candidate exactly. This audit does not assert clean dependency installation, CI, deployment or merge approval.",
+      "integration_requirement_covered": true
+    }
+  ],
+  "source_sha256": {
+    "src/agentic_rag/agent/service.py": "ace64a5f16662691a905edf82e8153c65d0d04bfcff2081c3a062aab6674a928",
+    "src/agentic_rag/api/business.py": "82019215f02fec2fd5cfa398577ed35875635ca22ce467ed26232458b58ce486",
+    "src/agentic_rag/capabilities/china_finance.py": "9ff1bc017cd0adde3279726be6de71cde06800dab350e8943db97135a12aa223",
+    "src/agentic_rag/capabilities/china_peers.py": "c032bbd5cb40462be537cb64364d2d41881a52847ebf586527ef16f68256f533",
+    "src/agentic_rag/capabilities/contracts.py": "9757b2723000de8dd67a282b8872efe9d72a10d41b90d9c36a0c84162922c071",
+    "src/agentic_rag/capabilities/executor.py": "e6e62ecee51508d55243d8aca73a302a373c447a6d3efe8c7fe91c56480f50d3",
+    "src/agentic_rag/capabilities/finance.py": "81cb6bad2617292e9153e9a6ebd876ea25d6842b5bc10fde43843d5e8bb1b25e",
+    "src/agentic_rag/capabilities/financial_evidence.py": "a0cca9dbab08c2f745d2aae2a7253adf0485aa0a4eaf543b4836f3338e242ced",
+    "src/agentic_rag/capabilities/finrobot.py": "b6ebacaf1ac1ea5223c9e45ea3099f4b6c751d1b5aa95625c87a154943e283f5",
+    "src/agentic_rag/capabilities/research.py": "26a6532540d9171c61e7f34b5eaa97b8b62464d6111ac37a854689c16b6393a7",
+    "src/agentic_rag/capabilities/search.py": "f7ad7dc5647b1c07915ae0585753848d527b883e3c04188894cb282f536f64e3",
+    "src/agentic_rag/providers/earnings.py": "8159dcdb9357fa9e76e65e6c5681150f658385727ee316a4439e54fd0828a1fa",
+    "src/agentic_rag/providers/finrobot.py": "52fe063c102077792acb4a6cd6dd63367a05c073c309f99f20440a60b3535bef",
+    "src/agentic_rag/providers/model.py": "0eaa37e73e2aeeb788c5c98839c3766d4d9547d77553e5bea95c9b28e3bb3cb8",
+    "src/agentic_rag/providers/pipeshub.py": "3443b54684d90839464fd59b566d907c38459ac05a9f30b9fa2250e67fd149f4",
+    "src/agentic_rag/providers/pipeshub_gateway.py": "653dd98dfcce420787487e87e65b05faf2b83b625d0afb6ce91affb573e805cf",
+    "src/agentic_rag/runtime/auth.py": "7db55e317a25113683abef53512e56ffbf0630359919c963e9ea83695b759263",
+    "src/agentic_rag/runtime/business.py": "9859e176c08c8311212267e766e0f88181910cbc7b73d7a577de9e65b773ec85",
+    "src/agentic_rag/tools/business.py": "aca1afb7e70b0c568673f3c5374b3a693711ef3a823f53efb8b24abeff761018"
+  },
+  "local_checks": {
+    "unittest_passed": 129,
+    "wheel_tests_passed": 129,
+    "ruff_lint": "passed",
+    "ruff_format": "passed",
+    "python_files": 102,
+    "installed_package_compatibility": "passed"
+  },
+  "completion_claim": "Modular integration and real-path contract verification are covered; not a claim of all-source completeness, independent domain accuracy or production release",
+  "remaining_quality_or_release_limits": [
+    "Complete native equity research lacks some source data; explicit peers still has an assumed tax-rate warning; EPS lacks historical revenue consensus",
+    "Public website failures are surfaced as partial and normal deployed DNS acceptance remains uncovered",
+    "Real industry/competitor factual accuracy is not independently reviewed",
+    "Native PDF low-memory parsing and model classification remain uncovered/failed outside this goal",
+    "CI, independent review, PR merge and production deployment are not claimed passed"
+  ]
+}

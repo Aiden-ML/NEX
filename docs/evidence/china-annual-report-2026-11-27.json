@@ -1,0 +1,612 @@
+{
+  "date": "2026-11-27",
+  "candidate_base": "8bba924b9e98730ea00a80884565094f2194b969",
+  "scope": "Real CNINFO annual report text, PipesHub private indexing and authenticated ASGI annual-report capability",
+  "source": {
+    "company": "贵州茅台",
+    "year": 2024,
+    "source_url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+    "sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+    "pdf_page_count": 143,
+    "text_sha256": "0bf07ba5e486d747f244b1ab012210dd3ab65174edc009f268bb783f36605016",
+    "text_bytes": 451729,
+    "page_marker": "[[PDF_PAGE:N]]"
+  },
+  "preparation": {
+    "extractor": "pypdf 7.2.0",
+    "raw_pdf_bytes": 3626217,
+    "pdf_text_characters": 167168,
+    "raw_pdf_native_parse": {
+      "passed": false,
+      "observed_oom_limits_mib": [
+        1024,
+        2048
+      ]
+    },
+    "cloudflare_conversion": {
+      "http_status": 200,
+      "usable": false,
+      "reason": "Only metadata and empty page headings returned; not used"
+    },
+    "text_preparation": "Explicit page marker on each nonempty extracted line; no OCR or table structure guarantee",
+    "configured_embedding": "@cf/baai/bge-m3",
+    "embedding_dimension": 1024,
+    "embedding_input_token_ceiling": 512,
+    "embedding_batch_concurrency": 2,
+    "parse_pool_workers": 0,
+    "indexing_limit_mib": 1024
+  },
+  "indexed_record": {
+    "record_id": "fcefbd9a-b95b-4c0b-b363-91e0e49fae3b",
+    "parsing": "COMPLETED",
+    "indexing": "COMPLETED",
+    "stages": [
+      {
+        "stage": "embed",
+        "status": "COMPLETED",
+        "attempt": 0
+      },
+      {
+        "stage": "entities",
+        "status": "SKIPPED",
+        "attempt": 1
+      },
+      {
+        "stage": "classify",
+        "status": "FAILED",
+        "attempt": 3
+      }
+    ]
+  },
+  "live_probe": {
+    "scope": "live_annual_report_integration",
+    "checks": {
+      "known_source_text_retrieved": true,
+      "retrieval_exact_record": true,
+      "business_completed": false,
+      "research_exact_record": true,
+      "page_references_present": true,
+      "shared_trace": true
+    },
+    "run_id": "run_78ebce6ebd7e4768917fe4e2e66177b7",
+    "status": "partial",
+    "evidence_count": 5,
+    "pages": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134
+      ],
+      [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    ],
+    "upstream_tools": [
+      {
+        "tool_name": "knowledgegraph__navigate",
+        "status": "failed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_00_ET_1vUH79TpgF9mQY3bPXsP5306"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_01_ET_8vQBaJ7qTjTQ4J5qKqNC2991"
+      },
+      {
+        "tool_name": "knowledgegraph__fetch_record",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_00_8NvHFZJr8MvSJmAsI0QY7048"
+      },
+      {
+        "tool_name": "knowledgegraph__fetch_record",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_00_KRRGf5rE4JsACR8eQFDq6091"
+      },
+      {
+        "tool_name": "knowledgegraph__fetch_record",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_00_Ctdj14KaYEtWBweKfw0t2830"
+      },
+      {
+        "tool_name": "fetch_tools",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_01_on88VQeRgzywb6151zlT5661"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_00_L5RvnkgWtf743oYmFkk42174"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_01_dhNyHlYXQ7h5a3xi5w1R8062"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_02_XVU66X6SmlGV6zkZa8xr3666"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_03_Fd5I3javnqWX8eY82v7F1178"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_04_83FBvB6KWetcNk5nuKqY5417"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_05_XsAJ38vx3VnzaIOY0LFt1670"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_06_OGExOZxvwVXD0GXu4eZV0907"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "b2d5cfb1-a271-4ad1-9176-cc1380ff93d9",
+        "tool_call_id": "call_07_urHItigLY8TXBFtn967a1669"
+      }
+    ],
+    "answer_review": "not_independently_reviewed",
+    "passed": false
+  },
+  "probe_code_note": "Probe ran at 8bba924 before the additional scoped-file prompt; later file changes are not attributed to this run",
+  "sha256": {
+    "src/agentic_rag/providers/pipeshub.py": "3443b54684d90839464fd59b566d907c38459ac05a9f30b9fa2250e67fd149f4",
+    "src/agentic_rag/capabilities/research.py": "26a6532540d9171c61e7f34b5eaa97b8b62464d6111ac37a854689c16b6393a7",
+    "scripts/verify_pipeshub_annual_report.py": "6b324b72272a1b36f2117a91b4c74657774d598dffa191d0a7102d74e3ab7673"
+  },
+  "local_tests": {
+    "passed": 94,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "limitations": [
+    "Classification model response_format=json_schema remains incompatible",
+    "Content-declared page markers are not independent page validation",
+    "Original native PDF parsing exceeds tested laptop service limits",
+    "Research remains partial when any upstream tool fails",
+    "No independent financial-content accuracy review or deployed HTTP-network acceptance",
+    "Default 120-second budget returned 504 on the earlier run; final passing request used the explicit longer deployment budgets"
+  ],
+  "scoped_file_prompt_probe": {
+    "scope": "live_annual_report_integration",
+    "checks": {
+      "known_source_text_retrieved": true,
+      "retrieval_exact_record": true,
+      "business_http_success": false
+    },
+    "http_status": 504,
+    "passed": false
+  },
+  "native_completion_after_platform_deadline": {
+    "source": "GET existing native conversation after ASGI deadline; normalization of captured final conversation, not a successful new platform API execution",
+    "conversation_id": "6b09140529e6973da86b0283",
+    "normalized_status": "success",
+    "evidence_count": 4,
+    "tool_count": 28,
+    "all_tools_completed": true,
+    "navigate_attempted": false,
+    "summary_characters": 16287,
+    "independent_answer_review": false
+  },
+  "final_live_probe": {
+    "scope": "live_annual_report_integration",
+    "checks": {
+      "known_source_text_retrieved": true,
+      "retrieval_exact_record": true,
+      "business_completed": true,
+      "research_exact_record": true,
+      "page_references_present": true,
+      "shared_trace": true
+    },
+    "capability_timeout_seconds": 300.0,
+    "pipeshub_timeout_seconds": 290.0,
+    "run_id": "run_67a4b6d48a8544b5812a2cb44133ce69",
+    "status": "success",
+    "evidence_count": 4,
+    "pages": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    ],
+    "upstream_tools": [
+      {
+        "tool_name": "fetch_tools",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_ppQQLfNUHW16lBPCmWrG7058"
+      },
+      {
+        "tool_name": "search_tools",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_vhIR522YW9yWbAeoXHUT1137"
+      },
+      {
+        "tool_name": "knowledgegraph__lookup_record",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_GQt77YbnXbdxEHBfXWPg9885"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_SEo35t19wcXSWUVB4VQF5106"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_ZlD5J9MbPvo2zZKqUY789787"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_LhTnZ39hGRddRoJOk5Tz1530"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_TudT7M1JSjgIm5aOCRda5627"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_KnvtBBy2QrDbILxbHEDp4568"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_iMalWJK2McN5TbrCqSfK7599"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_Jxlg82H19MFe7lW3XnqQ0281"
+      },
+      {
+        "tool_name": "fetch_tools",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_E2azok8SuBKW7VSG3WkZ8318"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_6o2a50rT6OB7tYfe1eNI9994"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_1sKVvukFAv2MixImAcLt5160"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_XZ2g7O65aPmqsWKzCdpK6042"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_8mPLlxvwWAXp9Vq0aJL83425"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_02_iL0ftv71oITliMscai843667"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_03_Yj7hrzhdkS1MwkF2MHrQ2661"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_04_u4VVbTrt21T8C4ylxQGb8677"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_05_9viTV9hzk3dmD5ioaFoJ1967"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_06_oaQJ8NSoXP6cD1wMQ7kf3763"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_oc5xFKulqct79dEoI4107931"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_R1huL1oZrIJBCbw6ZnMk4625"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_02_gQYy60WuDNJSraM8xDlm1259"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_03_rQxvpu9t0SGUYqhRAhI45630"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_04_F97UeOuu3wPaZ7ATjDdz0789"
+      },
+      {
+        "tool_name": "knowledgegraph__search",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_4xNkNtjbtTZgBLF0lYyY4109"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_YZYro5WAOKGHoY23UHpq7480"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_quYula9fdL94t2IfVTr32110"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_02_Ygszpwr02kd5knSRCi6o9964"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_00_MNcmqTgko906GjMe1pYn0442"
+      },
+      {
+        "tool_name": "calculator__evaluate_expression",
+        "status": "completed",
+        "run_id": "160ffba6-da96-47c5-8575-86c8d4aa8628",
+        "tool_call_id": "call_01_TAy697rd8VnU3hSQw3dU6181"
+      }
+    ],
+    "answer_review": "not_independently_reviewed",
+    "passed": true
+  },
+  "final_probe_candidate": "9c5da3cac6b6ee102527145d943c4774872edd71",
+  "final_probe_note": "New authenticated ASGI request with real PipesHub and configured remote models; 300-second capability and 290-second HTTP budgets. Not a normalization replay."
+}

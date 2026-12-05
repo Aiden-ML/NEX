@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-27",
+  "base_candidate": "e6445823171354e5d45726aaa5e9aa9366c4060f",
+  "scope": "Repository Python lint, formatting and complete unittest suite after mechanical style cleanup",
+  "python_files_checked": 97,
+  "checked_inputs_sha256": "7e56dcbe25eeb2d509038dcea35c0119852ae5ccd49369a9152b18d24d8d3c86",
+  "digest_algorithm": "Sorted relative POSIX path, NUL, file bytes, NUL for every Python file under src, tests and scripts",
+  "ruff_version": "0.17.6",
+  "checks": {
+    "ruff_check": {
+      "command": "uvx ruff check src tests scripts",
+      "exit_code": 0
+    },
+    "ruff_format": {
+      "command": "uvx ruff format --check src tests scripts",
+      "exit_code": 0,
+      "formatted_files": 97
+    },
+    "unit_tests": {
+      "command": "python -m unittest discover -s tests -q",
+      "python_environment": "../fast-agent/.venv",
+      "pythonpath": "src",
+      "exit_code": 0,
+      "passed": 111
+    }
+  },
+  "change_review": {
+    "production_changes": "Formatting, import organization, unused imports, equivalent UTC aliases and explicit existing processing exports",
+    "test_fixture_change": "FakePipelineResult structured_data is initialized separately per instance",
+    "normalized_ast_review": "34 of 35 changed Python files match after ignoring imports/export declarations, equivalent UTC alias and unused test binding rename; the remaining test fixture change was reviewed separately"
+  },
+  "limitations": [
+    "Local checks do not establish deployed network or independent financial-content acceptance",
+    "No real provider request was repeated for the mechanical formatting changes",
+    "Previously recorded partial public-web and native finance outcomes remain partial"
+  ]
+}

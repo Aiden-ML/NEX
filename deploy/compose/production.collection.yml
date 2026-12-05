@@ -1,0 +1,38 @@
+# Apply with production.yml for source collection through the backend API.
+services:
+  backend:
+    environment:
+      AGENTIC_RAG_SOURCE_COLLECTION_BINDINGS_FILE: /run/secrets/source_collection_bindings
+    secrets:
+      - source_collection_bindings
+
+  collector:
+    profiles: [scheduled-collection]
+    image: ${AGENTIC_RAG_IMAGE:-agentic-rag-backend:validation}
+    restart: unless-stopped
+    command: ["python", "-m", "agentic_rag.runtime.collection_scheduler", "run"]
+    environment:
+      AGENTIC_RAG_DATABASE_URL: ${AGENTIC_RAG_DATABASE_URL:?AGENTIC_RAG_DATABASE_URL is required}
+      AGENTIC_RAG_QUEUE_URL: ${AGENTIC_RAG_QUEUE_URL:?AGENTIC_RAG_QUEUE_URL is required}
+      AGENTIC_RAG_QUEUE_STREAM: ${AGENTIC_RAG_QUEUE_STREAM:-agentic-rag:processing}
+      AGENTIC_RAG_ORIGINAL_S3_ENDPOINT: ${AGENTIC_RAG_ORIGINAL_S3_ENDPOINT:-}
+      AGENTIC_RAG_ORIGINAL_S3_BUCKET: ${AGENTIC_RAG_ORIGINAL_S3_BUCKET:-}
+      AGENTIC_RAG_ORIGINAL_S3_REGION: ${AGENTIC_RAG_ORIGINAL_S3_REGION:-}
+      AGENTIC_RAG_ORIGINAL_S3_ACCESS_KEY_ID: ${AGENTIC_RAG_ORIGINAL_S3_ACCESS_KEY_ID:-}
+      AGENTIC_RAG_ORIGINAL_S3_SECRET_ACCESS_KEY: ${AGENTIC_RAG_ORIGINAL_S3_SECRET_ACCESS_KEY:-}
+      AGENTIC_RAG_ORIGINAL_S3_STORE_ID: ${AGENTIC_RAG_ORIGINAL_S3_STORE_ID:-s3}
+      AGENTIC_RAG_ORIGINAL_S3_PREFIX: ${AGENTIC_RAG_ORIGINAL_S3_PREFIX:-agentic-rag/originals}
+      AGENTIC_RAG_ORIGINAL_GRACE_SECONDS: ${AGENTIC_RAG_ORIGINAL_GRACE_SECONDS:-3600}
+      AGENTIC_RAG_ORIGINAL_RECHECK_SECONDS: ${AGENTIC_RAG_ORIGINAL_RECHECK_SECONDS:-86400}
+      AGENTIC_RAG_SOURCE_COLLECTION_BINDINGS_FILE: /run/secrets/source_collection_bindings
+    secrets:
+      - source_collection_bindings
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - backend
+
+secrets:
+  source_collection_bindings:
+    file: ${AGENTIC_RAG_SOURCE_COLLECTION_BINDINGS_FILE:?Source collection binding host file is required}

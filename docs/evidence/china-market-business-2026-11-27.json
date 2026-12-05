@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-27",
+  "candidate_base": "9d9889ac5d44027be701227ad3326e8926d2f64e",
+  "scope": "Real three-statement and dated China market data through authenticated ASGI API and real Fast Agent",
+  "source_sha256": {
+    "src/agentic_rag/providers/china_finance.py": "5d24c53a17ba3596c3b665a84148e377f77dd6922d92aa392b9d5e2475b896f2",
+    "src/agentic_rag/financial_data/china_market.py": "c32202a04cb24fbcbc423e5e4b2e0fd91193f3bb29a4aaebd8d3b25d754b7484",
+    "src/agentic_rag/capabilities/china_market.py": "a7f930f03c79035b676c225eef3a41f761d31d9228df09aed577c26f7340f2ce",
+    "src/agentic_rag/capabilities/china_finance.py": "9ff1bc017cd0adde3279726be6de71cde06800dab350e8943db97135a12aa223",
+    "src/agentic_rag/capabilities/finance.py": "8b15fae89e557ab293167809c76b8c873088e41067eea1b67e8acfd8eb8361d9",
+    "src/agentic_rag/agent/service.py": "ace64a5f16662691a905edf82e8153c65d0d04bfcff2081c3a062aab6674a928",
+    "scripts/verify_china_financial_business.py": "0c10ab17820a0746a44cdf600d66a66e02683df8d0b3eb3a9b24907bce22c912"
+  },
+  "versions": {
+    "akshare": "1.20.70",
+    "aktools": "0.1.13"
+  },
+  "live_probe": {
+    "scope": "live_chinese_financial_business_api",
+    "checks": {
+      "exact_period": true,
+      "cny_mainland_security": true,
+      "three_original_sources": true,
+      "finite_computed_values": true,
+      "growth_comparison_sources_reproduce_values": true,
+      "liabilities_ratio_matches_source": true,
+      "source_trace_correlation": true,
+      "complete_output": true,
+      "dated_china_market_sources": true,
+      "real_agent": true
+    },
+    "capability_run_id": "run_7b711e6377094af4b7ee486025ea163f",
+    "report_date": "2024-12-31",
+    "ticker": "600519.SH",
+    "currency": "CNY",
+    "source_evidence_count": 8,
+    "comparison_source_evidence_count": 2,
+    "market_source_evidence_count": 3,
+    "growth_metrics": {
+      "revenue_growth_yoy": 0.15711951294790794,
+      "net_profit_growth_yoy": 0.15238682640365275,
+      "revenue_cagr_3y_same_period": 0.17188560107883522
+    },
+    "fmp_or_sec_used": false,
+    "market_context": {
+      "requested_date": "2026-11-27",
+      "currency": "CNY",
+      "quote": {
+        "date": "2026-11-26",
+        "close": 1469.0,
+        "unit": "CNY/share",
+        "adjustment": "unadjusted"
+      },
+      "capital": {
+        "effective_date": "2026-06-30",
+        "announcement_date": "2026-08-15",
+        "shares": 1250081601,
+        "unit": "shares",
+        "source_value_wan_shares": 125008.1601
+      },
+      "treasury": {
+        "date": "2026-11-26",
+        "curve": "中债国债收益率曲线",
+        "tenor_years": 10,
+        "rate": 0.015912,
+        "unit": "decimal",
+        "source_percent": 1.5912
+      },
+      "source_evidence_ids": [
+        "cn-finance:2819a1d2863e44fb8a2330e1fd8766b4:market-quote",
+        "cn-finance:2819a1d2863e44fb8a2330e1fd8766b4:market-capital",
+        "cn-finance:2819a1d2863e44fb8a2330e1fd8766b4:market-treasury"
+      ]
+    },
+    "agent": {
+      "passed": true,
+      "checks": {
+        "financial_tool_called": true,
+        "all_tools_succeeded": true,
+        "valid_source_citations": true,
+        "shared_run_id": true,
+        "completed": true,
+        "market_inputs_and_evidence": true
+      },
+      "run_id": "run_701516a6e4194e7aac84592f5e2217a7",
+      "tool_calls": 1,
+      "evidence_count": 9,
+      "answer_review": "unreviewed_acceptance_artifact",
+      "prompt_tokens": 7267,
+      "completion_tokens": 1550,
+      "answer_sha256": "790c6d5f628356fb13b777ab98abec1ce0e029f77d836a450f6a8b16d386a779"
+    },
+    "passed": true
+  },
+  "verifier_stdout_single_json": true,
+  "tests": {
+    "passed": 105,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "source_selection": {
+    "eastmoney": {
+      "status": 429,
+      "retried": false,
+      "used_in_final_path": false
+    },
+    "xueqiu": {
+      "status": 502,
+      "used_in_final_path": false
+    },
+    "final_sources": [
+      "Tencent unadjusted close",
+      "CNINFO share-capital disclosures",
+      "ChinaBond government treasury curve"
+    ],
+    "cninfo_unit_cross_check": {
+      "raw_2024_capital_wan_shares": 125619.78,
+      "converted_shares": 1256197800,
+      "matches_2024_pdf": true,
+      "pdf_sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30"
+    }
+  },
+  "limitations": [
+    "Market context is dated independently of report_date; not a same-date historical research archive",
+    "Undated capital disclosures are excluded, never assigned a fabricated publication date",
+    "Market data is not WACC or completed valuation; China DCF and other advanced methods remain unadapted",
+    "Independent financial accuracy review and deployed HTTP network acceptance are not covered"
+  ]
+}

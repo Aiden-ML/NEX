@@ -1,0 +1,123 @@
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--nex-muted);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 80ms ease,
+    color 80ms ease;
+}
+
+@media (hover: hover) {
+  .trigger:hover {
+    background: color-mix(in srgb, var(--nex-text) 6%, transparent);
+    color: var(--nex-text);
+  }
+}
+
+.trigger[aria-expanded='true'] {
+  background: color-mix(in srgb, var(--nex-text) 8%, transparent);
+  color: var(--nex-text);
+}
+
+.trigger[data-level='auto_write'] {
+  color: #f59e0b;
+}
+
+.chevron {
+  transition: transform 140ms ease;
+}
+
+.chevron[data-open='true'] {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  max-width: calc(100vw - 28px);
+  border-radius: 12px;
+  border: 1px solid var(--nex-border);
+  background: var(--popover);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 24%);
+}
+
+.heading {
+  padding: 4px 8px 6px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--nex-muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--nex-text);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 80ms ease;
+}
+
+@media (hover: hover) {
+  .option:hover {
+    background: color-mix(in srgb, var(--nex-text) 6%, transparent);
+  }
+}
+
+.option[data-checked='true'] {
+  background: color-mix(in srgb, var(--nex-text) 8%, transparent);
+}
+
+.optionIcon {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--nex-muted);
+}
+
+.option[data-checked='true'] .optionIcon {
+  color: var(--nex-text);
+}
+
+.optionBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.optionTitle {
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--nex-text);
+  line-height: 1.3;
+}
+
+.optionDesc {
+  margin-top: 2px;
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--nex-muted);
+}
+
+.check {
+  flex-shrink: 0;
+  color: #22c55e;
+}

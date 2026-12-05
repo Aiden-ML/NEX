@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-28",
+  "base_candidate": "7b049e21000800ab9d4d2b54091f445791396347",
+  "scope": "Redis message delivery boundary only; not RUNNING task lease recovery",
+  "source_sha256": {
+    "src/agentic_rag/data_platform/queue.py": "4492ff56f546af0ce909fd6a71c2b4b0463c649c650f43183d2bbea46d114fd2",
+    "tests/test_queue.py": "aad63e38dbd2e4199ebc76912d1e8a54e862f81e84a6738f4d6375ec498d3811"
+  },
+  "changes": [
+    "receive reclaims at most one message per delivery; public reclaim_idle retains batching",
+    "Nonpositive receive timeout omits Redis BLOCK instead of using BLOCK 0",
+    "Server-side pending IDLE filtering prevents active oldest task hiding later stale tasks"
+  ],
+  "checks": {
+    "targeted_queue_tests_passed": 12,
+    "full_source_tests_passed": 151,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "python_files": 110
+  },
+  "real_redis_verification": {
+    "status": "not_run",
+    "reason": "Docker Linux Engine unavailable; Docker Desktop reports an error, awaiting exact error text"
+  },
+  "limitations": [
+    "Redis client behavior is tested with a model of pending ownership; real-server verifier is prepared separately",
+    "No business RUNNING lease recovery, ACK durability, transactional outbox or delete/publish fencing claim"
+  ]
+}

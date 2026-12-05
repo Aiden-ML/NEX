@@ -1,0 +1,507 @@
+.root {
+  --layout-p: initial;
+  --layout-p-xs: initial;
+  --layout-p-sm: initial;
+  --layout-p-md: initial;
+  --layout-p-lg: initial;
+  --layout-p-xl: initial;
+  --layout-px: initial;
+  --layout-px-xs: initial;
+  --layout-px-sm: initial;
+  --layout-px-md: initial;
+  --layout-px-lg: initial;
+  --layout-px-xl: initial;
+  --layout-py: initial;
+  --layout-py-xs: initial;
+  --layout-py-sm: initial;
+  --layout-py-md: initial;
+  --layout-py-lg: initial;
+  --layout-py-xl: initial;
+  --layout-pt: initial;
+  --layout-pt-xs: initial;
+  --layout-pt-sm: initial;
+  --layout-pt-md: initial;
+  --layout-pt-lg: initial;
+  --layout-pt-xl: initial;
+  --layout-pb: initial;
+  --layout-pb-xs: initial;
+  --layout-pb-sm: initial;
+  --layout-pb-md: initial;
+  --layout-pb-lg: initial;
+  --layout-pb-xl: initial;
+  --layout-pl: initial;
+  --layout-pl-xs: initial;
+  --layout-pl-sm: initial;
+  --layout-pl-md: initial;
+  --layout-pl-lg: initial;
+  --layout-pl-xl: initial;
+  --layout-pr: initial;
+  --layout-pr-xs: initial;
+  --layout-pr-sm: initial;
+  --layout-pr-md: initial;
+  --layout-pr-lg: initial;
+  --layout-pr-xl: initial;
+  --layout-m: initial;
+  --layout-m-xs: initial;
+  --layout-m-sm: initial;
+  --layout-m-md: initial;
+  --layout-m-lg: initial;
+  --layout-m-xl: initial;
+  --layout-mx: initial;
+  --layout-mx-xs: initial;
+  --layout-mx-sm: initial;
+  --layout-mx-md: initial;
+  --layout-mx-lg: initial;
+  --layout-mx-xl: initial;
+  --layout-my: initial;
+  --layout-my-xs: initial;
+  --layout-my-sm: initial;
+  --layout-my-md: initial;
+  --layout-my-lg: initial;
+  --layout-my-xl: initial;
+  --layout-mt: initial;
+  --layout-mt-xs: initial;
+  --layout-mt-sm: initial;
+  --layout-mt-md: initial;
+  --layout-mt-lg: initial;
+  --layout-mt-xl: initial;
+  --layout-mb: initial;
+  --layout-mb-xs: initial;
+  --layout-mb-sm: initial;
+  --layout-mb-md: initial;
+  --layout-mb-lg: initial;
+  --layout-mb-xl: initial;
+  --layout-ml: initial;
+  --layout-ml-xs: initial;
+  --layout-ml-sm: initial;
+  --layout-ml-md: initial;
+  --layout-ml-lg: initial;
+  --layout-ml-xl: initial;
+  --layout-mr: initial;
+  --layout-mr-xs: initial;
+  --layout-mr-sm: initial;
+  --layout-mr-md: initial;
+  --layout-mr-lg: initial;
+  --layout-mr-xl: initial;
+  --layout-w: initial;
+  --layout-w-xs: initial;
+  --layout-w-sm: initial;
+  --layout-w-md: initial;
+  --layout-w-lg: initial;
+  --layout-w-xl: initial;
+  --layout-h: initial;
+  --layout-h-xs: initial;
+  --layout-h-sm: initial;
+  --layout-h-md: initial;
+  --layout-h-lg: initial;
+  --layout-h-xl: initial;
+  --layout-gap: initial;
+  --layout-gap-xs: initial;
+  --layout-gap-sm: initial;
+  --layout-gap-md: initial;
+  --layout-gap-lg: initial;
+  --layout-gap-xl: initial;
+  --cols: initial;
+  --cols-xs: initial;
+  --cols-sm: initial;
+  --cols-md: initial;
+  --cols-lg: initial;
+  --cols-xl: initial;
+  padding: var(--layout-p);
+  padding-inline: var(--layout-px);
+  padding-block: var(--layout-py);
+  padding-top: var(--layout-pt);
+  padding-bottom: var(--layout-pb);
+  padding-left: var(--layout-pl);
+  padding-right: var(--layout-pr);
+  margin: var(--layout-m);
+  margin-inline: var(--layout-mx);
+  margin-block: var(--layout-my);
+  margin-top: var(--layout-mt);
+  margin-bottom: var(--layout-mb);
+  margin-left: var(--layout-ml);
+  margin-right: var(--layout-mr);
+  width: var(--layout-w);
+  height: var(--layout-h);
+  gap: var(--layout-gap);
+}
+
+.group {
+  display: flex;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.text {
+  margin-block: var(--layout-mt, var(--layout-my, var(--layout-m, 0)))
+    var(--layout-mb, var(--layout-my, var(--layout-m, 0)));
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 1), minmax(0, 1fr));
+}
+
+.unstyled {
+  appearance: none;
+  background: none;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  text-align: inherit;
+  cursor: pointer;
+}
+
+.unstyled:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.visibleResponsive {
+  display: none;
+}
+
+@media (width >= 576px) {
+  .root {
+    padding: var(--layout-p-xs, var(--layout-p));
+    padding-inline: var(--layout-px-xs, var(--layout-px));
+    padding-block: var(--layout-py-xs, var(--layout-py));
+    padding-top: var(--layout-pt-xs, var(--layout-pt));
+    padding-bottom: var(--layout-pb-xs, var(--layout-pb));
+    padding-left: var(--layout-pl-xs, var(--layout-pl));
+    padding-right: var(--layout-pr-xs, var(--layout-pr));
+    margin: var(--layout-m-xs, var(--layout-m));
+    margin-inline: var(--layout-mx-xs, var(--layout-mx));
+    margin-block: var(--layout-my-xs, var(--layout-my));
+    margin-top: var(--layout-mt-xs, var(--layout-mt));
+    margin-bottom: var(--layout-mb-xs, var(--layout-mb));
+    margin-left: var(--layout-ml-xs, var(--layout-ml));
+    margin-right: var(--layout-mr-xs, var(--layout-mr));
+    width: var(--layout-w-xs, var(--layout-w));
+    height: var(--layout-h-xs, var(--layout-h));
+    gap: var(--layout-gap-xs, var(--layout-gap));
+  }
+
+  .grid {
+    grid-template-columns: repeat(var(--cols-xs, var(--cols, 1)), minmax(0, 1fr));
+  }
+
+  .hiddenResponsive[data-hidden-from='xs'] {
+    display: none;
+  }
+
+  .visibleResponsive[data-visible-from='xs'] {
+    display: revert;
+  }
+}
+
+@media (width >= 768px) {
+  .root {
+    padding: var(--layout-p-sm, var(--layout-p-xs, var(--layout-p)));
+    padding-inline: var(--layout-px-sm, var(--layout-px-xs, var(--layout-px)));
+    padding-block: var(--layout-py-sm, var(--layout-py-xs, var(--layout-py)));
+    padding-top: var(--layout-pt-sm, var(--layout-pt-xs, var(--layout-pt)));
+    padding-bottom: var(--layout-pb-sm, var(--layout-pb-xs, var(--layout-pb)));
+    padding-left: var(--layout-pl-sm, var(--layout-pl-xs, var(--layout-pl)));
+    padding-right: var(--layout-pr-sm, var(--layout-pr-xs, var(--layout-pr)));
+    margin: var(--layout-m-sm, var(--layout-m-xs, var(--layout-m)));
+    margin-inline: var(--layout-mx-sm, var(--layout-mx-xs, var(--layout-mx)));
+    margin-block: var(--layout-my-sm, var(--layout-my-xs, var(--layout-my)));
+    margin-top: var(--layout-mt-sm, var(--layout-mt-xs, var(--layout-mt)));
+    margin-bottom: var(--layout-mb-sm, var(--layout-mb-xs, var(--layout-mb)));
+    margin-left: var(--layout-ml-sm, var(--layout-ml-xs, var(--layout-ml)));
+    margin-right: var(--layout-mr-sm, var(--layout-mr-xs, var(--layout-mr)));
+    width: var(--layout-w-sm, var(--layout-w-xs, var(--layout-w)));
+    height: var(--layout-h-sm, var(--layout-h-xs, var(--layout-h)));
+    gap: var(--layout-gap-sm, var(--layout-gap-xs, var(--layout-gap)));
+  }
+
+  .grid {
+    grid-template-columns: repeat(var(--cols-sm, var(--cols-xs, var(--cols, 1))), minmax(0, 1fr));
+  }
+
+  .hiddenResponsive[data-hidden-from='sm'] {
+    display: none;
+  }
+
+  .visibleResponsive[data-visible-from='sm'] {
+    display: revert;
+  }
+}
+
+@media (width >= 992px) {
+  .root {
+    padding: var(--layout-p-md, var(--layout-p-sm, var(--layout-p-xs, var(--layout-p))));
+    padding-inline: var(--layout-px-md, var(--layout-px-sm, var(--layout-px-xs, var(--layout-px))));
+    padding-block: var(--layout-py-md, var(--layout-py-sm, var(--layout-py-xs, var(--layout-py))));
+    padding-top: var(--layout-pt-md, var(--layout-pt-sm, var(--layout-pt-xs, var(--layout-pt))));
+    padding-bottom: var(--layout-pb-md, var(--layout-pb-sm, var(--layout-pb-xs, var(--layout-pb))));
+    padding-left: var(--layout-pl-md, var(--layout-pl-sm, var(--layout-pl-xs, var(--layout-pl))));
+    padding-right: var(--layout-pr-md, var(--layout-pr-sm, var(--layout-pr-xs, var(--layout-pr))));
+    margin: var(--layout-m-md, var(--layout-m-sm, var(--layout-m-xs, var(--layout-m))));
+    margin-inline: var(--layout-mx-md, var(--layout-mx-sm, var(--layout-mx-xs, var(--layout-mx))));
+    margin-block: var(--layout-my-md, var(--layout-my-sm, var(--layout-my-xs, var(--layout-my))));
+    margin-top: var(--layout-mt-md, var(--layout-mt-sm, var(--layout-mt-xs, var(--layout-mt))));
+    margin-bottom: var(--layout-mb-md, var(--layout-mb-sm, var(--layout-mb-xs, var(--layout-mb))));
+    margin-left: var(--layout-ml-md, var(--layout-ml-sm, var(--layout-ml-xs, var(--layout-ml))));
+    margin-right: var(--layout-mr-md, var(--layout-mr-sm, var(--layout-mr-xs, var(--layout-mr))));
+    width: var(--layout-w-md, var(--layout-w-sm, var(--layout-w-xs, var(--layout-w))));
+    height: var(--layout-h-md, var(--layout-h-sm, var(--layout-h-xs, var(--layout-h))));
+    gap: var(--layout-gap-md, var(--layout-gap-sm, var(--layout-gap-xs, var(--layout-gap))));
+  }
+
+  .grid {
+    grid-template-columns: repeat(
+      var(--cols-md, var(--cols-sm, var(--cols-xs, var(--cols, 1)))),
+      minmax(0, 1fr)
+    );
+  }
+
+  .hiddenResponsive[data-hidden-from='md'] {
+    display: none;
+  }
+
+  .visibleResponsive[data-visible-from='md'] {
+    display: revert;
+  }
+}
+
+@media (width >= 1200px) {
+  .root {
+    padding: var(
+      --layout-p-lg,
+      var(--layout-p-md, var(--layout-p-sm, var(--layout-p-xs, var(--layout-p))))
+    );
+    padding-inline: var(
+      --layout-px-lg,
+      var(--layout-px-md, var(--layout-px-sm, var(--layout-px-xs, var(--layout-px))))
+    );
+    padding-block: var(
+      --layout-py-lg,
+      var(--layout-py-md, var(--layout-py-sm, var(--layout-py-xs, var(--layout-py))))
+    );
+    padding-top: var(
+      --layout-pt-lg,
+      var(--layout-pt-md, var(--layout-pt-sm, var(--layout-pt-xs, var(--layout-pt))))
+    );
+    padding-bottom: var(
+      --layout-pb-lg,
+      var(--layout-pb-md, var(--layout-pb-sm, var(--layout-pb-xs, var(--layout-pb))))
+    );
+    padding-left: var(
+      --layout-pl-lg,
+      var(--layout-pl-md, var(--layout-pl-sm, var(--layout-pl-xs, var(--layout-pl))))
+    );
+    padding-right: var(
+      --layout-pr-lg,
+      var(--layout-pr-md, var(--layout-pr-sm, var(--layout-pr-xs, var(--layout-pr))))
+    );
+    margin: var(
+      --layout-m-lg,
+      var(--layout-m-md, var(--layout-m-sm, var(--layout-m-xs, var(--layout-m))))
+    );
+    margin-inline: var(
+      --layout-mx-lg,
+      var(--layout-mx-md, var(--layout-mx-sm, var(--layout-mx-xs, var(--layout-mx))))
+    );
+    margin-block: var(
+      --layout-my-lg,
+      var(--layout-my-md, var(--layout-my-sm, var(--layout-my-xs, var(--layout-my))))
+    );
+    margin-top: var(
+      --layout-mt-lg,
+      var(--layout-mt-md, var(--layout-mt-sm, var(--layout-mt-xs, var(--layout-mt))))
+    );
+    margin-bottom: var(
+      --layout-mb-lg,
+      var(--layout-mb-md, var(--layout-mb-sm, var(--layout-mb-xs, var(--layout-mb))))
+    );
+    margin-left: var(
+      --layout-ml-lg,
+      var(--layout-ml-md, var(--layout-ml-sm, var(--layout-ml-xs, var(--layout-ml))))
+    );
+    margin-right: var(
+      --layout-mr-lg,
+      var(--layout-mr-md, var(--layout-mr-sm, var(--layout-mr-xs, var(--layout-mr))))
+    );
+    width: var(
+      --layout-w-lg,
+      var(--layout-w-md, var(--layout-w-sm, var(--layout-w-xs, var(--layout-w))))
+    );
+    height: var(
+      --layout-h-lg,
+      var(--layout-h-md, var(--layout-h-sm, var(--layout-h-xs, var(--layout-h))))
+    );
+    gap: var(
+      --layout-gap-lg,
+      var(--layout-gap-md, var(--layout-gap-sm, var(--layout-gap-xs, var(--layout-gap))))
+    );
+  }
+
+  .grid {
+    grid-template-columns: repeat(
+      var(--cols-lg, var(--cols-md, var(--cols-sm, var(--cols-xs, var(--cols, 1))))),
+      minmax(0, 1fr)
+    );
+  }
+
+  .hiddenResponsive[data-hidden-from='lg'] {
+    display: none;
+  }
+
+  .visibleResponsive[data-visible-from='lg'] {
+    display: revert;
+  }
+}
+
+@media (width >= 1408px) {
+  .root {
+    padding: var(
+      --layout-p-xl,
+      var(
+        --layout-p-lg,
+        var(--layout-p-md, var(--layout-p-sm, var(--layout-p-xs, var(--layout-p))))
+      )
+    );
+    padding-inline: var(
+      --layout-px-xl,
+      var(
+        --layout-px-lg,
+        var(--layout-px-md, var(--layout-px-sm, var(--layout-px-xs, var(--layout-px))))
+      )
+    );
+    padding-block: var(
+      --layout-py-xl,
+      var(
+        --layout-py-lg,
+        var(--layout-py-md, var(--layout-py-sm, var(--layout-py-xs, var(--layout-py))))
+      )
+    );
+    padding-top: var(
+      --layout-pt-xl,
+      var(
+        --layout-pt-lg,
+        var(--layout-pt-md, var(--layout-pt-sm, var(--layout-pt-xs, var(--layout-pt))))
+      )
+    );
+    padding-bottom: var(
+      --layout-pb-xl,
+      var(
+        --layout-pb-lg,
+        var(--layout-pb-md, var(--layout-pb-sm, var(--layout-pb-xs, var(--layout-pb))))
+      )
+    );
+    padding-left: var(
+      --layout-pl-xl,
+      var(
+        --layout-pl-lg,
+        var(--layout-pl-md, var(--layout-pl-sm, var(--layout-pl-xs, var(--layout-pl))))
+      )
+    );
+    padding-right: var(
+      --layout-pr-xl,
+      var(
+        --layout-pr-lg,
+        var(--layout-pr-md, var(--layout-pr-sm, var(--layout-pr-xs, var(--layout-pr))))
+      )
+    );
+    margin: var(
+      --layout-m-xl,
+      var(
+        --layout-m-lg,
+        var(--layout-m-md, var(--layout-m-sm, var(--layout-m-xs, var(--layout-m))))
+      )
+    );
+    margin-inline: var(
+      --layout-mx-xl,
+      var(
+        --layout-mx-lg,
+        var(--layout-mx-md, var(--layout-mx-sm, var(--layout-mx-xs, var(--layout-mx))))
+      )
+    );
+    margin-block: var(
+      --layout-my-xl,
+      var(
+        --layout-my-lg,
+        var(--layout-my-md, var(--layout-my-sm, var(--layout-my-xs, var(--layout-my))))
+      )
+    );
+    margin-top: var(
+      --layout-mt-xl,
+      var(
+        --layout-mt-lg,
+        var(--layout-mt-md, var(--layout-mt-sm, var(--layout-mt-xs, var(--layout-mt))))
+      )
+    );
+    margin-bottom: var(
+      --layout-mb-xl,
+      var(
+        --layout-mb-lg,
+        var(--layout-mb-md, var(--layout-mb-sm, var(--layout-mb-xs, var(--layout-mb))))
+      )
+    );
+    margin-left: var(
+      --layout-ml-xl,
+      var(
+        --layout-ml-lg,
+        var(--layout-ml-md, var(--layout-ml-sm, var(--layout-ml-xs, var(--layout-ml))))
+      )
+    );
+    margin-right: var(
+      --layout-mr-xl,
+      var(
+        --layout-mr-lg,
+        var(--layout-mr-md, var(--layout-mr-sm, var(--layout-mr-xs, var(--layout-mr))))
+      )
+    );
+    width: var(
+      --layout-w-xl,
+      var(
+        --layout-w-lg,
+        var(--layout-w-md, var(--layout-w-sm, var(--layout-w-xs, var(--layout-w))))
+      )
+    );
+    height: var(
+      --layout-h-xl,
+      var(
+        --layout-h-lg,
+        var(--layout-h-md, var(--layout-h-sm, var(--layout-h-xs, var(--layout-h))))
+      )
+    );
+    gap: var(
+      --layout-gap-xl,
+      var(
+        --layout-gap-lg,
+        var(--layout-gap-md, var(--layout-gap-sm, var(--layout-gap-xs, var(--layout-gap))))
+      )
+    );
+  }
+
+  .grid {
+    grid-template-columns: repeat(
+      var(
+        --cols-xl,
+        var(--cols-lg, var(--cols-md, var(--cols-sm, var(--cols-xs, var(--cols, 1)))))
+      ),
+      minmax(0, 1fr)
+    );
+  }
+
+  .hiddenResponsive[data-hidden-from='xl'] {
+    display: none;
+  }
+
+  .visibleResponsive[data-visible-from='xl'] {
+    display: revert;
+  }
+}

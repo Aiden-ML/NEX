@@ -1,0 +1,20 @@
+{
+  "new_images": 0,
+  "volumes_deleted": 0,
+  "verifier": {
+    "checks": {
+      "read_only_role_snapshot_preserved": true,
+      "duplicate_snapshot_reuses_job": true,
+      "parsed_row_citation_preserved": true,
+      "row_limit_rejected": true,
+      "query_failed_rejected": true,
+      "empty_snapshot_explicit": true,
+      "fixtures_removed": true
+    },
+    "passed": true
+  },
+  "verifier_exit": 0,
+  "oom_killed": false,
+  "test_container_removed": true,
+  "passed": true
+}

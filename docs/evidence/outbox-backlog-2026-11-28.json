@@ -1,0 +1,52 @@
+{
+  "recorded_at": "2026-11-28T07:32:46.1394222Z",
+  "scope": "Authenticated per-source Outbox backlog with PostgreSQL document ACL, due and deferred intent counts, and real Redis worker delivery",
+  "evidence": {
+    "new_images": 0,
+    "passed": true,
+    "outbox": {
+      "passed": true,
+      "checks": {
+        "requires_isolated_disposable_database": true,
+        "v2_to_current_preserves_job_and_lease": true,
+        "kill_after_commit_before_enqueue": true,
+        "crash_worker_replays_and_acks": true,
+        "native_enqueue_marker_rollback": true,
+        "duplicate_once_and_acked": true,
+        "two_pg_connections_one_dispatch": true,
+        "parallel_dispatch_processed_and_acked": true,
+        "controlled_queue_fault_backoff": true,
+        "backoff_skips_probe_without_job_retry": true,
+        "real_redis_restored_worker_replays": true,
+        "same_worker_recovers_after_native_redis_pause": true,
+        "outbox_database_error_rolls_back_entire_intake": true,
+        "historical_queued_job_had_no_intent": true,
+        "reader_cannot_create_historical_intent": true,
+        "authorized_recovery_is_idempotent_before_worker_delivery": true,
+        "authorized_backlog_contains_due_intent_and_timestamps": true,
+        "backlog_distinguishes_future_retry_from_due_intent": true,
+        "source_reader_cannot_read_delivery_monitor": true,
+        "aggregate_hides_private_document_until_explicit_read_grant": true,
+        "worker_publishes_historical_job_without_incrementing_attempt": true,
+        "terminal_job_cannot_create_new_delivery": true,
+        "worker_completion_clears_source_backlog": true,
+        "cleanup_completed": true
+      },
+      "counts_before_cleanup": {
+        "parallel_dispatches": 1,
+        "redis_loop_network_errors": 11,
+        "processing_outbox": 6,
+        "processing_leases": 1,
+        "index_records": 6,
+        "chunks": 6,
+        "lineage_events": 13,
+        "processing_jobs": 7,
+        "document_versions": 6,
+        "raw_objects": 6,
+        "original_uploads": 0,
+        "data_sources": 1
+      }
+    },
+    "containers_removed": true
+  }
+}

@@ -1,0 +1,249 @@
+.composer {
+  border: 1px solid var(--nex-glass-border);
+  background: var(--nex-glass-bg);
+  backdrop-filter: blur(18px) saturate(135%);
+  border-radius: 18px;
+  box-shadow:
+    var(--nex-glass-highlight),
+    0 4px 18px rgb(15 23 42 / 5%);
+  transition:
+    border-color var(--motion-hover) var(--motion-ease),
+    box-shadow var(--motion-hover) var(--motion-ease);
+  padding: 14px 14px 10px;
+}
+
+.composer:focus-within {
+  border-color: color-mix(in srgb, var(--ring) 55%, var(--input));
+  box-shadow:
+    var(--nex-glass-highlight),
+    0 0 0 3px color-mix(in srgb, var(--ring) 14%, transparent),
+    0 6px 22px rgb(15 23 42 / 7%);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .composer {
+    background: var(--card);
+    backdrop-filter: none;
+  }
+}
+
+.composerDropdown {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--nex-glass-border);
+  border-radius: 14px;
+  background: var(--nex-glass-bg);
+  backdrop-filter: blur(22px) saturate(145%);
+  box-shadow:
+    var(--nex-glass-highlight),
+    0 12px 34px rgb(15 23 42 / 14%);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .composerDropdown {
+    background: var(--nex-surface);
+    backdrop-filter: none;
+  }
+}
+
+.composerFooter {
+  padding-top: 4px;
+}
+
+.composerIconBtn {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--nex-muted);
+  cursor: pointer;
+  transition:
+    background-color 80ms ease,
+    color 80ms ease,
+    transform 75ms ease;
+}
+
+@media (hover: hover) {
+  .composerIconBtn:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--nex-text) 7%, transparent);
+    color: var(--nex-text);
+  }
+}
+
+.composerIconBtn:active:not(:disabled) {
+  transform: scale(0.94);
+}
+
+.composerSendBtn {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--nex-muted);
+  cursor: not-allowed;
+  opacity: 0.55;
+  transition:
+    background-color 85ms ease,
+    color 85ms ease,
+    opacity 85ms ease,
+    transform 75ms ease;
+}
+
+.composerSendBtn[data-ready='true'] {
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .composerSendBtn[data-ready='true']:hover {
+    background: #1d4ed8;
+  }
+}
+
+.composerSendBtn[data-ready='true']:active {
+  transform: scale(0.93);
+}
+
+.composerPickerSearch {
+  flex-shrink: 0;
+  padding: 6px 10px 4px 8px;
+}
+
+.composerPickerTabs {
+  display: flex;
+  flex-shrink: 0;
+  gap: 4px;
+  padding: 2px 10px 8px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.composerPickerTab {
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--nex-muted);
+  font-size: 12px;
+  white-space: nowrap;
+  transition:
+    background-color 80ms ease,
+    color 80ms ease;
+}
+
+.composerPickerTab:is(:hover, [aria-pressed='true']) {
+  color: var(--nex-text);
+  background: color-mix(in srgb, var(--nex-text) 8%, transparent);
+}
+
+.composerPickerTab[aria-pressed='true'] {
+  color: var(--nex-accent);
+  background: var(--nex-accent-soft);
+  font-weight: 550;
+}
+
+.composerPickerList {
+  min-height: 0;
+  max-height: 280px;
+  padding: 6px;
+  overflow-y: auto;
+  border-top: 1px solid var(--nex-border);
+}
+
+.composerPickerOption {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 9px;
+  transition: background-color 75ms ease;
+}
+
+.composerPickerOption:is(:hover, :focus-visible, [data-active='true']) {
+  background: color-mix(in srgb, var(--nex-text) 6%, transparent);
+}
+
+.composerOptionIcon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-top: 1px;
+  flex-shrink: 0;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--nex-text) 5%, transparent);
+  color: var(--nex-muted);
+}
+
+.composerPickerOption[data-active='true'] .composerOptionIcon {
+  background: var(--nex-accent-soft);
+  color: var(--nex-accent);
+}
+
+.composerOptionBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.composerOptionHead {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.composerOptionTitle {
+  font-size: 13px;
+  font-weight: 550;
+  color: var(--nex-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.composerOptionSyntax {
+  flex-shrink: 0;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--nex-accent-soft) 70%, transparent);
+  color: var(--nex-accent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+}
+
+.composerOptionDesc {
+  margin-top: 2px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--nex-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.composerOptionMeta {
+  flex-shrink: 0;
+  margin-top: 3px;
+  font-size: 11px;
+  color: var(--nex-muted);
+}
+
+.composerPickerFooter {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-top: 1px solid var(--nex-border);
+}
+
+.composerWebForm {
+  padding: 12px;
+  overflow-y: auto;
+}

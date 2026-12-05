@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' https://unpkg.com/@splinetool/viewer@1.9.54/build/; style-src 'unsafe-inline'; connect-src https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode https://unpkg.com/@splinetool/viewer@1.9.54/build/ https://unpkg.com/@splinetool/modelling-wasm@1.9.54/build/; img-src data: blob: https://app.spline.design/_assets/_icons/; media-src data: blob:; worker-src blob:"
+    />
+    <title>NEX 交互场景</title>
+    <style>
+      :root { color-scheme: dark; background: #0a0a0a; }
+      html, body, spline-viewer { display: block; width: 100%; height: 100%; margin: 0; overflow: hidden; }
+      @media (hover: hover) and (pointer: fine) {
+        html[data-embedded] { cursor: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <link rel="preload" href="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode" as="fetch" crossorigin />
+    <spline-viewer
+      url="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
+      events-target="global"
+      background="#0a0a0a"
+    ></spline-viewer>
+    <script>
+      const targetOrigin = location.origin;
+      const scene = document.querySelector('spline-viewer');
+      const notify = (message) => parent.postMessage(message, targetOrigin);
+      let isSceneReady = false;
+      if (parent !== window) document.documentElement.dataset.embedded = '';
+
+      function markReady() {
+        isSceneReady = true;
+        document.documentElement.dataset.ready = 'true';
+        notify({ type: 'nex-login-robot-ready' });
+      }
+
+      scene.addEventListener('load-complete', markReady, { once: true });
+
+      addEventListener('pointermove', (event) => {
+        if (!event.isTrusted || event.pointerType !== 'mouse') return;
+        notify({ type: 'nex-login-robot-pointer', x: event.clientX, y: event.clientY });
+      }, { passive: true });
+      addEventListener('pointerout', (event) => {
+        if (event.pointerType === 'mouse' && !event.relatedTarget) {
+          notify({ type: 'nex-login-robot-pointer-leave', x: event.clientX, y: event.clientY });
+        }
+      });
+
+      // Respond to parent hydration pings and mirror parent-window pointer motion.
+      addEventListener('message', (event) => {
+        if (event.source !== parent || event.origin !== targetOrigin) return;
+        const data = event.data;
+        if (!data) return;
+        if (data.type === 'nex-login-robot-ping') {
+          if (isSceneReady) {
+            notify({ type: 'nex-login-robot-ready' });
+          }
+          return;
+        }
+        if (data.type !== 'nex-parent-pointer') return;
+        if (!Number.isFinite(data.x) || !Number.isFinite(data.y)) return;
+        window.dispatchEvent(
+          new PointerEvent('pointermove', {
+            clientX: data.x,
+            clientY: data.y,
+            pointerType: 'mouse',
+            bubbles: true,
+          })
+        );
+      });
+    </script>
+    <!-- Keep the version and integrity digest in sync with the iframe's CSP. -->
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer@1.9.54/build/spline-viewer.js"
+      integrity="sha384-BC1H5jKBHiIL4S+B6cv/2u/a4z1DuU9Q5Kpc+e1Hv5JA3aL2QTIfGhER4zx5tUf2"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

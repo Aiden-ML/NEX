@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-27",
+  "candidate": "4bc857df0656b9c6bdcff826b617995bf2757edc",
+  "scope": "Real Sina consolidated financial statements via AKTools, authenticated ASGI capability API and real Fast Agent",
+  "source_sha256": {
+    "src/agentic_rag/capabilities/china_peers.py": "c032bbd5cb40462be537cb64364d2d41881a52847ebf586527ef16f68256f533",
+    "src/agentic_rag/capabilities/finance.py": "02ea1d455ad1d039349cc6c43300b3680e43fb1361667fde3f807d37320b3aeb",
+    "scripts/verify_china_peer_comparison.py": "41c4c6192a9a7217b2c65c42f7e89c256c143a32cdd4af2a7f6622ddadf72ad0"
+  },
+  "versions": {
+    "akshare": "1.20.70",
+    "aktools": "0.1.13"
+  },
+  "live_probe": {
+    "scope": "real_chinese_peer_comparison",
+    "checks": {
+      "three_real_companies": true,
+      "all_statements_available": true,
+      "exact_period_and_cny": true,
+      "successful_business": true,
+      "shared_source_trace": true,
+      "company_values_match_sources": true,
+      "peer_median_excludes_target": true,
+      "real_agent": true
+    },
+    "run_id": "run_6ee4e49beb794efa8b3ea594e3eaeaa4",
+    "evidence_count": 19,
+    "report_date": "2024-12-31",
+    "tickers": [
+      "600519.SH",
+      "000858.SZ",
+      "000568.SZ"
+    ],
+    "peer_selection": "caller_selected",
+    "valuation_performed": false,
+    "agent": {
+      "passed": true,
+      "checks": {
+        "peer_tool_called": true,
+        "tools_completed": true,
+        "valid_citations": true,
+        "each_company_and_benchmark_cited": true,
+        "shared_run_id": true,
+        "completed": true
+      },
+      "run_id": "run_6208e35005ee416698ef426ccecd7922",
+      "tool_calls": 1,
+      "evidence_count": 19,
+      "prompt_tokens": 7938,
+      "completion_tokens": 828,
+      "answer_review": "not_independently_reviewed"
+    },
+    "passed": true
+  },
+  "tests": {
+    "passed": 111,
+    "lint": "passed",
+    "format": "passed"
+  },
+  "limitations": [
+    "Peers are caller-selected; business/industry similarity was not independently audited",
+    "This compares financial statements and ratios, not trading multiples or valuation",
+    "Independent financial-content accuracy review and deployed network acceptance remain uncovered",
+    "A-share DCF, LBO, DDM and complete equity research remain unadapted"
+  ]
+}

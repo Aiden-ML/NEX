@@ -1,0 +1,21 @@
+# Apply with production.yml. Both processes must use the same managed store id.
+x-pipeshub-environment: &pipeshub-environment
+  AGENTIC_RAG_QDRANT_URL: ""
+  AGENTIC_RAG_PIPESHUB_PUBLICATION_API_URL: ${AGENTIC_RAG_PIPESHUB_PUBLICATION_API_URL:?PipesHub API origin is required}
+  AGENTIC_RAG_PIPESHUB_PUBLICATION_CONNECTOR_URL: ${AGENTIC_RAG_PIPESHUB_PUBLICATION_CONNECTOR_URL:?PipesHub connector origin is required}
+  AGENTIC_RAG_PIPESHUB_PUBLICATION_STORE_ID: ${AGENTIC_RAG_PIPESHUB_PUBLICATION_STORE_ID:?PipesHub store id is required}
+  AGENTIC_RAG_PIPESHUB_PUBLICATION_BINDINGS_FILE: /run/secrets/pipeshub_publication_bindings
+
+services:
+  backend:
+    environment: *pipeshub-environment
+    secrets:
+      - pipeshub_publication_bindings
+  worker:
+    environment: *pipeshub-environment
+    secrets:
+      - pipeshub_publication_bindings
+
+secrets:
+  pipeshub_publication_bindings:
+    file: ${AGENTIC_RAG_PIPESHUB_PUBLICATION_BINDINGS_FILE:?Publication binding host file is required}

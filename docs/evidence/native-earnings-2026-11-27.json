@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-27",
+  "base_candidate": "3556e8c64d5dec7bd4a9a47ae58901c127f120c4",
+  "scope": "Full native earnings pipeline through platform executor, actual Yahoo EPS data and remote model; separate no-model source arithmetic check",
+  "source_sha256": {
+    "src/agentic_rag/providers/earnings.py": "8159dcdb9357fa9e76e65e6c5681150f658385727ee316a4439e54fd0828a1fa",
+    "src/agentic_rag/providers/finrobot.py": "52fe063c102077792acb4a6cd6dd63367a05c073c309f99f20440a60b3535bef",
+    "src/agentic_rag/capabilities/finrobot.py": "b6ebacaf1ac1ea5223c9e45ea3099f4b6c751d1b5aa95625c87a154943e283f5",
+    "tests/test_earnings_provider.py": "6be060322ded152c7fcb06c535e8aaaea7a4bd4a9b38e1d9e8167969bd5c0ad8",
+    "scripts/verify_finrobot_runtime.py": "689ffa6fa3b67f5ffc6ec60da854d65f75d7aff59cce7a8d6b6b226e75d98d13"
+  },
+  "full_pipeline": {
+    "event": "matrix_finished",
+    "passed": false,
+    "reports": [
+      {
+        "pipeline_returned": true,
+        "capability": "earnings_analysis",
+        "status": "partial",
+        "structured_keys": [
+          "earnings_data"
+        ],
+        "output_contract_checks": {
+          "observed_earnings_quarters": true
+        },
+        "warnings": [
+          "Yahoo normalized/non-GAAP EPS; dates are fiscal period ends, not release dates.",
+          "Historical revenue consensus is unavailable from the Yahoo EPS source.",
+          "No defined revenue surprise samples; revenue aggregate is unavailable."
+        ],
+        "summary_length": 25358,
+        "financial_acceptance": "output_contract_only",
+        "earnings_observation": {
+          "data_source": "platform_yahoo_earnings",
+          "date_basis": "fiscal_period_end",
+          "eps_methodology": "normalized_non_gaap",
+          "beat_rate": 1.0,
+          "avg_eps_surprise_pct": 3.9801928112354776,
+          "avg_revenue_surprise_pct": null,
+          "periods": [
+            "2026-09-30",
+            "2026-06-30",
+            "2026-03-31",
+            "2025-12-31"
+          ]
+        }
+      }
+    ]
+  },
+  "source_check": {
+    "checks": {
+      "real_provider": true,
+      "four_observed_periods": true,
+      "descending_periods": true,
+      "source_values_reproduce_eps_average": true,
+      "full_pipeline_matches_source_probe": true,
+      "revenue_not_fabricated": true,
+      "methodology_preserved": true
+    },
+    "passed": true,
+    "model_inference_calls": 0,
+    "source": {
+      "data": {
+        "earnings_history": [
+          {
+            "date": "2026-09-30",
+            "eps_actual": 0.91,
+            "eps_estimated": 0.88091,
+            "revenue_actual": null,
+            "revenue_estimated": null
+          },
+          {
+            "date": "2026-06-30",
+            "eps_actual": 0.97,
+            "eps_estimated": 0.93225,
+            "revenue_actual": null,
+            "revenue_estimated": null
+          },
+          {
+            "date": "2026-03-31",
+            "eps_actual": 0.86,
+            "eps_estimated": 0.81227,
+            "revenue_actual": null,
+            "revenue_estimated": null
+          },
+          {
+            "date": "2025-12-31",
+            "eps_actual": 0.58,
+            "eps_estimated": 0.56479,
+            "revenue_actual": null,
+            "revenue_estimated": null
+          }
+        ],
+        "eps_methodology": "normalized_non_gaap",
+        "date_basis": "fiscal_period_end"
+      },
+      "provider": "platform_yahoo_earnings",
+      "ticker": "KO",
+      "data_type": "earnings",
+      "timestamp": "2026-11-27T07:16:53.405535Z",
+      "warnings": [
+        "Yahoo normalized/non-GAAP EPS; dates are fiscal period ends, not release dates.",
+        "Historical revenue consensus is unavailable from the Yahoo EPS source."
+      ],
+      "key_field_divergences": [],
+      "price_field_divergences": [],
+      "circuit_open_providers": [],
+      "from_stale_cache": false,
+      "stale_history": false
+    },
+    "computed": {
+      "ticker": "KO",
+      "surprises": [
+        {
+          "date": "2026-09-30",
+          "eps_actual": 0.91,
+          "eps_estimated": 0.88091,
+          "eps_surprise_pct": 3.3022669739246986,
+          "eps_direction": "beat",
+          "revenue_actual": null,
+          "revenue_estimated": null,
+          "revenue_surprise_pct": null,
+          "revenue_direction": "n/a"
+        },
+        {
+          "date": "2026-06-30",
+          "eps_actual": 0.97,
+          "eps_estimated": 0.93225,
+          "eps_surprise_pct": 4.049342987396079,
+          "eps_direction": "beat",
+          "revenue_actual": null,
+          "revenue_estimated": null,
+          "revenue_surprise_pct": null,
+          "revenue_direction": "n/a"
+        },
+        {
+          "date": "2026-03-31",
+          "eps_actual": 0.86,
+          "eps_estimated": 0.81227,
+          "eps_surprise_pct": 5.8761249338274135,
+          "eps_direction": "beat",
+          "revenue_actual": null,
+          "revenue_estimated": null,
+          "revenue_surprise_pct": null,
+          "revenue_direction": "n/a"
+        },
+        {
+          "date": "2025-12-31",
+          "eps_actual": 0.58,
+          "eps_estimated": 0.56479,
+          "eps_surprise_pct": 2.693036349793719,
+          "eps_direction": "beat",
+          "revenue_actual": null,
+          "revenue_estimated": null,
+          "revenue_surprise_pct": null,
+          "revenue_direction": "n/a"
+        }
+      ],
+      "beat_rate": 1.0,
+      "avg_eps_surprise_pct": 3.9801928112354776,
+      "avg_revenue_surprise_pct": null,
+      "consecutive_beats": 4,
+      "data_source": "platform_yahoo_earnings",
+      "timestamp": "2026-11-27T07:16:53.405535+00:00",
+      "eps_methodology": "normalized_non_gaap",
+      "date_basis": "fiscal_period_end",
+      "warnings": [
+        "Yahoo normalized/non-GAAP EPS; dates are fiscal period ends, not release dates.",
+        "Historical revenue consensus is unavailable from the Yahoo EPS source.",
+        "No defined revenue surprise samples; revenue aggregate is unavailable."
+      ]
+    }
+  },
+  "integration_checks_passed": true,
+  "complete_business_acceptance_passed": false,
+  "checks": {
+    "unit_tests_passed": 129,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "python_files": 101
+  },
+  "versions": {
+    "yfinance": "1.8.0",
+    "finrobot": "2.0.0",
+    "fast_agent": "0.10.66",
+    "pydantic_ai": "2.66.0"
+  },
+  "reference": "https://ranaroussi.github.io/yfinance/reference/api/yfinance.Ticker.get_earnings_history.html",
+  "limitations": [
+    "EPS-only normalized/non-GAAP sample; no historical revenue actual/consensus or verified EPS currency conversion",
+    "Fiscal-period dates are not announcement dates; only four returned periods were observed",
+    "A successful empty native/FMP history remains empty instead of invoking the fallback",
+    "SDK thread cancellation is not guaranteed by application cancellation",
+    "No independent financial-content, issuer-data or forecast-accuracy review",
+    "Full result remains partial and the verifier exits 1; observed EPS integration is not complete earnings-data coverage"
+  ]
+}

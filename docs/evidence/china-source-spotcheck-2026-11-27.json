@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-27",
+  "candidate": "a6d9f42",
+  "scope": "Limited cross-source spot check of one issuer, two periods and five fields; existing source snapshots, no new model calls",
+  "source": {
+    "issuer": "贵州茅台",
+    "ticker": "600519.SH",
+    "year": 2024,
+    "url": "https://static.cninfo.com.cn/finalpage/2025-04-03/1222993920.PDF",
+    "sha256": "5299f4940e2ce4e91084b73dc457d558b9d335fa76fbfee6227e4254eb7f4a30",
+    "physical_page": 5,
+    "printed_page": "5 / 143",
+    "section": "主要会计数据和财务指标",
+    "review_method": "Rendered original PDF page with Poppler and visually read column headers, CNY yuan unit, periods and reference amounts"
+  },
+  "provider": "Previously fetched Sina consolidated statement snapshots via AKShare",
+  "provider_snapshot_sha256": {
+    "income": "ecd76293f940c4d1971d29ee4123539b631db0958cc06cfef6f6b42bb3ce48b7",
+    "balance": "dddbf351cde1f03fb86cebcb4fa32b9969d4d6f073ff941514e5d3b0bcd87ecd",
+    "cashflow": "0e21bc77b1b95ad37356609371f3f2bc506eb95586fc2c66344f32adf15a4e77"
+  },
+  "fields": [
+    {
+      "field": "revenue",
+      "periods": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "reference_values": [
+        "170899152276.34",
+        "147693604994.14"
+      ],
+      "normalized_values": [
+        170899152276.34,
+        147693604994.14
+      ],
+      "currency": "CNY",
+      "unit": "yuan",
+      "amounts_match_to_cent": true,
+      "published_growth_percent": "15.71",
+      "recomputed_growth_percent": "15.71",
+      "growth_matches": true
+    },
+    {
+      "field": "parent_net_profit",
+      "periods": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "reference_values": [
+        "86228146421.62",
+        "74734071550.75"
+      ],
+      "normalized_values": [
+        86228146421.62,
+        74734071550.75
+      ],
+      "currency": "CNY",
+      "unit": "yuan",
+      "amounts_match_to_cent": true,
+      "published_growth_percent": "15.38",
+      "recomputed_growth_percent": "15.38",
+      "growth_matches": true
+    },
+    {
+      "field": "operating_cash_flow",
+      "periods": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "reference_values": [
+        "92463692168.43",
+        "66593247721.09"
+      ],
+      "normalized_values": [
+        92463692168.43,
+        66593247721.09
+      ],
+      "currency": "CNY",
+      "unit": "yuan",
+      "amounts_match_to_cent": true,
+      "published_growth_percent": "38.85",
+      "recomputed_growth_percent": "38.85",
+      "growth_matches": true
+    },
+    {
+      "field": "total_assets",
+      "periods": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "reference_values": [
+        "298944579918.70",
+        "272699660092.25"
+      ],
+      "normalized_values": [
+        298944579918.7,
+        272699660092.24997
+      ],
+      "currency": "CNY",
+      "unit": "yuan",
+      "amounts_match_to_cent": true,
+      "published_growth_percent": "9.62",
+      "recomputed_growth_percent": "9.62",
+      "growth_matches": true
+    },
+    {
+      "field": "eps_basic",
+      "periods": [
+        "2024-12-31",
+        "2023-12-31"
+      ],
+      "reference_values": [
+        "68.64",
+        "59.49"
+      ],
+      "normalized_values": [
+        68.64,
+        59.49
+      ],
+      "currency": "CNY",
+      "unit": "yuan_per_share",
+      "amounts_match_to_cent": true,
+      "published_growth_percent": "15.38",
+      "recomputed_growth_percent": null,
+      "growth_matches": null
+    }
+  ],
+  "passed": true,
+  "limitations": [
+    "AI-assisted spot check, not independent human review or an issuer audit",
+    "Consolidated net_profit and parent_net_profit are different measures; only parent_net_profit is checked on page 5",
+    "EPS percentage growth is not recomputed from rounded per-share values",
+    "Other statement fields, three-year CAGR, full answers and their citations were not reviewed here"
+  ]
+}

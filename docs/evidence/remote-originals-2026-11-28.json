@@ -1,0 +1,228 @@
+{
+  "recorded_at": "2026-11-28T02:45:26.245508+00:00",
+  "source_commit": "bde196d08e36b294de3d039047ca0c4ae4b477ec",
+  "scope": "Modular remote-original intake, materialization and durable orphan reconciliation with actual loopback S3, PostgreSQL and Redis",
+  "passed": true,
+  "whole_platform_enterprise_acceptance": false,
+  "schema_version": 5,
+  "local": {
+    "source_tests": 498,
+    "installed_wheel_tests": 498,
+    "original_storage_tests": 58,
+    "remote_original_transaction_tests": 13,
+    "original_configuration_and_composition_tests": 10,
+    "ruff_check": "passed",
+    "ruff_format_files": 149,
+    "build": "sdist and wheel passed",
+    "wheel_runtime_files_match_source": 83,
+    "compatible_installed_dependencies": 195,
+    "compose_config": "passed with synthetic required inputs; no deploy",
+    "configured_secret_scan": "passed",
+    "artifact_sha256": {
+      "agentic_rag_backend-0.1.0-py3-none-any.whl": "a663477566557d3d97caec809d6c36edda1b665cdedf5450e6b91ade8e7c0405",
+      "agentic_rag_backend-0.1.0.tar.gz": "e25da54865b1e91e372c17072064da659dd57c7b489e13f1b9a802da3f5e8905"
+    }
+  },
+  "native_batch": {
+    "images_created": 0,
+    "checks": {
+      "native_s3_gate_passed": true,
+      "test_bucket_objects_cleaned": true,
+      "test_bucket_removed": true,
+      "native_s3_stopped": true,
+      "all_created_containers_removed": true
+    },
+    "verifiers": {
+      "adapter": {
+        "exit": 0,
+        "report": {
+          "passed": true,
+          "checks": {
+            "original_roundtrip_and_digest": true,
+            "identical_retry_is_immutable": true,
+            "conflicting_write_refused": true,
+            "conflict_keeps_original": true,
+            "tenant_cannot_read_other_original": true,
+            "actual_read_size_is_bounded": true,
+            "actual_bytes_verify_trusted_digest": true,
+            "same_object_id_has_distinct_tenant_keys": true,
+            "delete_is_idempotent_and_absent": true,
+            "deletion_preserves_other_tenant": true
+          },
+          "scope": "s3_adapter_only_not_intake_transaction"
+        }
+      },
+      "transactions": {
+        "exit": 0,
+        "report": {
+          "passed": true,
+          "checks": {
+            "native_app_startup_gate": true,
+            "http_202_committed_remote_bytes_empty_pg_content": true,
+            "manager_only_upload_status_no_object_key": true,
+            "first_worker_parsed_cleaned_sql_indexed": true,
+            "first_worker_read_real_s3_and_acknowledged": true,
+            "restarted_worker_parsed_cleaned_sql_indexed": true,
+            "restart_rebuild_same_raw_zero_real_puts": true,
+            "soft_delete_retains_committed_original": true,
+            "native_pg_check_failure_after_put": true,
+            "spawned_put_crash_durable_pending": true,
+            "pending_orphans_retired_and_really_deleted": true,
+            "late_put_repeated_recheck_really_deletes": true,
+            "real_stream_drained_after_restart": true,
+            "s3_prefix_cleaned": true,
+            "stream_cleaned": true,
+            "schema_cleaned": true,
+            "completed": true
+          },
+          "counts": {
+            "http_assertions": 18,
+            "worker_messages": 2,
+            "sql_index_chunks": 2,
+            "native_check_violations": 1,
+            "spawned_post_put_crashes": 1,
+            "orphan_deletion_attempts": 4,
+            "cleanup_s3_objects": 1
+          }
+        }
+      },
+      "acl": {
+        "exit": 0,
+        "report": {
+          "passed": true,
+          "checks": {
+            "v3_to_v4_preserves_six_real_row_types": true,
+            "legacy_default_deny": true,
+            "explicit_bootstrap_dry_run_apply_audit_immutable_owner": true,
+            "signed_identity_default_deny_cross_tenant_and_forged_system": true,
+            "owner_immutable_and_put_metadata_cannot_escalate": true,
+            "reader_read_only": true,
+            "editor_processes_rebuilds_and_inherits_owner_without_management": true,
+            "manager_and_explicit_document_grant": true,
+            "native_audit_check_rolls_back_grant_and_event": true,
+            "inheritance_disabled_survives_restart": true,
+            "source_revocation_survives_restart": true,
+            "real_worker_completes_revoked_submitter_task_with_sql_index": true,
+            "audit_contains_only_safe_fields_and_types": true,
+            "stream_cleaned": true,
+            "schema_cleaned": true,
+            "completed": true
+          },
+          "counts": {
+            "migration_preserved_rows": 7,
+            "http_assertions": 90,
+            "native_check_violations": 1,
+            "worker_messages": 3,
+            "sql_index_chunks": 1,
+            "audit_events": 16
+          }
+        }
+      },
+      "outbox": {
+        "exit": 0,
+        "report": {
+          "passed": true,
+          "checks": {
+            "requires_isolated_disposable_database": true,
+            "v2_to_current_preserves_job_and_lease": true,
+            "kill_after_commit_before_enqueue": true,
+            "crash_worker_replays_and_acks": true,
+            "native_enqueue_marker_rollback": true,
+            "duplicate_once_and_acked": true,
+            "two_pg_connections_one_dispatch": true,
+            "parallel_dispatch_processed_and_acked": true,
+            "controlled_queue_fault_backoff": true,
+            "backoff_skips_probe_without_job_retry": true,
+            "real_redis_restored_worker_replays": true,
+            "same_worker_recovers_after_native_redis_pause": true,
+            "outbox_database_error_rolls_back_entire_intake": true,
+            "cleanup_completed": true
+          },
+          "counts_before_cleanup": {
+            "parallel_dispatches": 1,
+            "redis_loop_network_errors": 11,
+            "processing_outbox": 5,
+            "processing_leases": 1,
+            "index_records": 5,
+            "chunks": 5,
+            "lineage_events": 10,
+            "processing_jobs": 6,
+            "document_versions": 5,
+            "raw_objects": 5,
+            "original_uploads": 0,
+            "data_sources": 1
+          }
+        }
+      },
+      "intake": {
+        "exit": 0,
+        "report": {
+          "scope": "real_postgresql_and_redis_intake_reliability",
+          "database": {
+            "passed": true,
+            "checks": {
+              "four_actual_connections": true,
+              "concurrent_versions_contiguous": true,
+              "no_revision_lost": true,
+              "one_job_and_lineage_per_revision": true,
+              "actual_db_error_rolled_back_all_tables": true,
+              "nested_intake_rejected_before_dispatch": true,
+              "failed_intake_did_not_consume_revision": true,
+              "revision_conflict_keeps_original": true
+            },
+            "allocated_revisions": 33
+          },
+          "queue": {
+            "passed": true,
+            "checks": {
+              "active_oldest_does_not_hide_stale": true,
+              "one_receive_claims_only_one": true,
+              "second_pending_delivered": true,
+              "all_deliveries_acknowledged": true,
+              "empty_poll_returns_without_block_zero": true
+            },
+            "empty_poll_seconds": 0.0008
+          },
+          "passed": true
+        }
+      }
+    },
+    "s3_version": "4.55",
+    "official_archive_sha256": "12dac2e97997aafb423e9cca3e4d6c9420eacac0291470c7a8b720b6c621f3f2",
+    "s3_memory_limit_bytes": 268435456,
+    "s3_peak_commit_bytes": 186839040,
+    "test_containers_removed": 2,
+    "passed": true
+  },
+  "harness_preflight_attempt": {
+    "passed": false,
+    "reason": "Integration verifier was not finalized within the bounded 180 second harness wait",
+    "s3_adapter_passed": true,
+    "postgres_redis_not_started": true,
+    "native_s3_process_cleaned": true,
+    "s3_peak_commit_bytes": 193806336,
+    "subsequent_complete_batch_passed": true
+  },
+  "resources": {
+    "postgres_container_memory_limit_bytes": 268435456,
+    "redis_container_memory_limit_bytes": 67108864,
+    "s3_limit_kind": "Windows Job process and job committed memory limits; not RSS",
+    "backend_and_whole_platform_memory_measured": false,
+    "new_docker_images": 0,
+    "synthetic_native_server_data_removed": true,
+    "downloaded_native_binary_and_archive_removed": true,
+    "temporary_service_credentials_removed": true,
+    "preexisting_qdrant_cassandra_bookie_untouched": true,
+    "model_api_calls": 0,
+    "local_models_loaded": 0
+  },
+  "boundaries": [
+    "Actual ASGI app with signed bearer authentication, not external TCP/ingress/TLS",
+    "Actual PostgreSQL reference index, not PipesHub or semantic rag_search acceptance",
+    "Actual Windows child process exit after S3 PUT, not host crash or arbitrary partitions",
+    "Explicit future cleanup timestamps, not a wall-clock daily soak",
+    "Single local disposable S3 provider/bucket without versioning, not remote host capacity or multi-replica durability",
+    "No production load, backup/restore or final laptop whole-platform memory acceptance",
+    "Committed originals and cleanup tombstones retained; no hard-delete, bucket migration or tombstone retention pruning tooling"
+  ]
+}

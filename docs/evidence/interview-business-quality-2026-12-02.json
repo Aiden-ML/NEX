@@ -1,0 +1,3823 @@
+{
+  "date": "2026-12-02",
+  "kind": "development_retrieval_and_local_capacity",
+  "held_out": false,
+  "independent_human_review": false,
+  "generation_quality_complete": false,
+  "vector_comparison": "NOT_RUN",
+  "runs": {
+    "before": {
+      "candidate": {
+        "head": "cc342c3df3b3db5c7d053949418aeff7d9163af9",
+        "sha256": "0dfb3ab5cadd2e562f8810b6cb67d7f9bf30d66cfa271ce212d85c4e99c495f6",
+        "files": {
+          "evals/business/cases-v1.jsonl": "3176d252e6fc271e92b52e9c7d16268b9431ff79350d680bec40cff415b0e0c4",
+          "evals/business/sources-v1.json": "83155c31678f9159e046215ec6792891dc7d9f43d051f1390c684d0089bcb1b8",
+          "pyproject.toml": "f24b640df28961ae8242bb15b6f9b64b8bf9a96edcf4d28027d3ea2dcf86f4a6",
+          "scripts/benchmark_business_retrieval.py": "c73cc597484a24c3f7c195d300301a26a3ca1c0bf5094901089d2a5dba0b43ee",
+          "src/agentic_rag/__init__.py": "179a88e2d546aa6f578c8fce1329a0b6321a10026deb66a65a7625096b2d4dc3",
+          "src/agentic_rag/agent/__init__.py": "627f160569540a5d769fbe000c74a60ccddd758672fbeedb8f944b6292f7de98",
+          "src/agentic_rag/agent/delegation.py": "fa1f74c2011521b212f1650a17bab3567e372e30fbb086fe8fb9b8dfbf97caca",
+          "src/agentic_rag/agent/fast_agent.py": "56b02865eb01a2746efb4580f69a5057d8ec63c4361b7622e7aacc0621614c0f",
+          "src/agentic_rag/agent/native.py": "afb67357e55619084bd6bb9dfa4b96847fce0b5777700786790807ea52f48e74",
+          "src/agentic_rag/agent/service.py": "399f959bdc59bbcbc13bf634d2a4662467b67e99c3278f722f0c0e0646090ddb",
+          "src/agentic_rag/api/__init__.py": "5ece72ef981eb7a5441d3e5e61db9969fe2f66065e7b67108ddfaa94fe55d247",
+          "src/agentic_rag/api/__main__.py": "330ef4617c41d9f3c7d348667d2304d651a19b9524efbd69c3c1a0be3be0b136",
+          "src/agentic_rag/api/analytics.py": "2c8b623d442a83c08a6d1bca4ea78b8a923dd2494dfe7398dd37dd270c688361",
+          "src/agentic_rag/api/app.py": "5bddd3b2777b1f18ba846de6bde5431b881e0c88242cd151c077912274aae4a8",
+          "src/agentic_rag/api/business.py": "fcb72b814d4886e992938aeecd28b3806b7f9f90874e5c93d59223fa371c8061",
+          "src/agentic_rag/api/collaboration.py": "8c1720547f0ede0129e3122ed4d588e12104291e22c196fe3638949a19781b6d",
+          "src/agentic_rag/api/data_access.py": "880cc32244f57b759433d677e0452794aa4572bdf52736c493ab37e2a5e47996",
+          "src/agentic_rag/api/data_catalog.py": "e158a84cc620ed16d53f39bca79d834449671ab6b099a5e14e3d5f208e4bf871",
+          "src/agentic_rag/api/data_files.py": "104d97312c62600c3a43287ceef65bad29602f1fdf7a881e214052d7e5a95897",
+          "src/agentic_rag/api/data_governance.py": "4fb66d94d73742d47f0620e5ce2f66d057f6c12afbaabb835da468f24be1cfde",
+          "src/agentic_rag/api/database_connections.py": "a273f2985f8fa2751588d67eb96de26f587bcec01943b8735ee72f3f5b403427",
+          "src/agentic_rag/api/enterprise_access.py": "bd552ef77a9c595337befd644bfed8a1347a0c58b76e53386ad73190485455dc",
+          "src/agentic_rag/api/evaluation.py": "01d5227828fac47593dd3e6437cfe493992bc0368390b77d9e816e8f5512cb2a",
+          "src/agentic_rag/api/evaluation_datasets.py": "93cb3d3ba0c48ffc292ca91f66cfece5d0d9e1e2f955bf822b3f12da664f8ff5",
+          "src/agentic_rag/api/evaluation_presets.py": "a9ba0dc4fb138cd4a6e27b44ded688b540851d470d800f31abac1a94d931e240",
+          "src/agentic_rag/api/evaluation_tasks.py": "dbed25aabe1f94e062d1a13c3cb265f70f4f5218a5b862c78d60088860267326",
+          "src/agentic_rag/api/file_body.py": "daa89964e900053a2b24536b933062e80dc13aed00eab841ce94f5415cb0db49",
+          "src/agentic_rag/api/long_horizon.py": "b12dcaf490fc26bde9bdd7d407cac8d7d8a7c7254717bf92858de4c5bc53a78e",
+          "src/agentic_rag/api/mcp_services.py": "5921639ae2738130507d5c10f5fa7e62bc90d55c1fe9629d5d0c1f68a10953c4",
+          "src/agentic_rag/api/models.py": "e8b0c7c27c81b09988dae635535df638c85ae6673272932f7a03d9ed9a8b5209",
+          "src/agentic_rag/api/organization_accounts.py": "aa6081514a996d570c0b9e35073532845faf5ce23619464828f249ff1e156fa4",
+          "src/agentic_rag/api/personal_space.py": "68a16fb5501ff236a9d7d1b01cae065bfda7a5cb632c70fb38d43be209e650c1",
+          "src/agentic_rag/api/semantic_models.py": "c692d3ac4cbc53a612db891534cd5c755c1af6e1f01689c1f34855e5ad6ddd53",
+          "src/agentic_rag/api/skills.py": "1afd153f3c2c5a04511eb43b45e1e21c03ca8d877f8473ad276d8eafe0e4a35a",
+          "src/agentic_rag/api/source_collection.py": "fd32a9f6ee9e0a9be35eef7d6ae0a8d550a5a80cb7bdac0cfff41b7c2b2c18b8",
+          "src/agentic_rag/api/source_sync.py": "e385e5198ca77d0bb55dde4b776f26fc25e41e3f5ab4778ab2b961b968c94f86",
+          "src/agentic_rag/api/studio.py": "32442bece8115876f46880f6cdccacda686ec9aaea4ab474b8318f2312d8b1a7",
+          "src/agentic_rag/api/subagents.py": "c83a6614a147763293384b49ee31c8ec78cd9442a40cd71d1ff6c8cf1ebca754",
+          "src/agentic_rag/api/taskboard.py": "18ef624b80b13fb1777b3a6fa3fa68991ff15b93d0c2b3d61f03993a8684bee7",
+          "src/agentic_rag/api/user_settings.py": "563d5e49b67ec30e11bb10fa140c2a01b6f688babcfab3a2ba16c7ae21d98758",
+          "src/agentic_rag/api/web_search.py": "5e540d32b3997b3f3bd3dd26e696b93e69ca9a8b3f3976c46c56dd99811d33b5",
+          "src/agentic_rag/api/workspace.py": "fe67908c5fbd65706a02cd00c65a130d2f048ee225189e62bdd7e1d82df757ff",
+          "src/agentic_rag/api/workspace_notices.py": "a45c6738d1ded9e2180cea738b5bd12270d9d9b162da022fc3e0f34d5436c372",
+          "src/agentic_rag/api/write_operations.py": "40393151917200c4fa287402c7481f1ef06660f3738b62169b3ad3bfd0c4ec04",
+          "src/agentic_rag/capabilities/__init__.py": "fefb05bcdaf49cd5d38c9eef551ed483e1f7aadbcf09e0437edccdf220aea005",
+          "src/agentic_rag/capabilities/china_finance.py": "18788d97b9a307a37a010fa6858aec7f4ffb5ab9df891bcd8dcb06209d49b18f",
+          "src/agentic_rag/capabilities/china_market.py": "4debfe3d412413192e5e74095bac9f6116f3415fce445f521dd1cf120ab56d2e",
+          "src/agentic_rag/capabilities/china_peers.py": "55d8d1ec9233c319811f2544055b315dd60a06b07310946621c63d1cfad56b8c",
+          "src/agentic_rag/capabilities/contracts.py": "ddcaa4f3ae50f222ec7227cb529523c7133bcb28d5be676ae922e70a66df72a8",
+          "src/agentic_rag/capabilities/executor.py": "a0614780d84aa214b14b986586cc24774e31c666412649fadadba32ffbf53fa6",
+          "src/agentic_rag/capabilities/finance.py": "c2fd6596233c4f3d29843f4a3b1b74b497e9e959cfbb0950dd80cec06c64f309",
+          "src/agentic_rag/capabilities/financial_evidence.py": "f1095de4efe73ec131c4dada5a9ea438cf7bd6b322c5237ecf2cd7e910809bdc",
+          "src/agentic_rag/capabilities/financial_quality.py": "d56a25715f48101c9bccb3f2ce050cd610b7af38e93ae7546abfcee85057fe21",
+          "src/agentic_rag/capabilities/finrobot.py": "ac294ab81ea6198ad0363a31bb8a78e537248b59d9c425161c0bfdd248bb5fdd",
+          "src/agentic_rag/capabilities/local_finance.py": "4f8ea10e5723ec33b897ed40baa1d28d0da9f205575431e4efe5c50baf667438",
+          "src/agentic_rag/capabilities/model_scope.py": "be18535cd08c006914a55a3df889aa09973dc10461f12696254a925cbdbee463",
+          "src/agentic_rag/capabilities/research.py": "ac421213f5efe5817676a0f53ca74ca3444c66cba7eb6300673d16cc29217ab1",
+          "src/agentic_rag/capabilities/search.py": "dbb628e80ae017c6d799770dae58fac115edcafc55ea53b1a913287a6a37abd2",
+          "src/agentic_rag/contracts.py": "89b25243b48984421f1a4495e2aaae493f126de942f2139142226f3b59697b31",
+          "src/agentic_rag/data_platform/__init__.py": "5a1eb53adc7bb85c90de98e51ab967affca283a0747b56b01588620382b236f3",
+          "src/agentic_rag/data_platform/access.py": "cd24af8bc4a7da52f44655e3acb3c37f1bf9949b9f062a9660c78546a59de4c1",
+          "src/agentic_rag/data_platform/access_bootstrap.py": "f24be404e15ae1f79dcb56dbe9a0ab9fb6329ac3308a810de5406268b7961db2",
+          "src/agentic_rag/data_platform/access_contracts.py": "68012183b4ac370d827053a04a9959bdbbb08f88f532b06515502544961401a8",
+          "src/agentic_rag/data_platform/catalog.py": "c20084f1399304e2a54573434d9e038af363eaad0626bc5722ad317eeb656043",
+          "src/agentic_rag/data_platform/catalog_contracts.py": "0c365a973249c85b2673fb77456d67d094817218c85a72cc930b6aba82f5964c",
+          "src/agentic_rag/data_platform/catalog_memory.py": "b19235eba4c4edcc5b0a36cf675029bfdfb67bb1d6cdef172823bfd4b392a635",
+          "src/agentic_rag/data_platform/cleaning.py": "0d0ae0e886a6e68b2c7e67d359c5ab5067b90f228b33a2d3c1f81b8f79d993d3",
+          "src/agentic_rag/data_platform/cleaning_rules.py": "feac348c8b2a173571c509887fb78fabea3ce52a2a4222ea08319347b35d47db",
+          "src/agentic_rag/data_platform/collection_checkpoint.py": "e05b2b4b9df98f1012bbe969f116add4185d054e2ac34747768e1ecd8ca0d5dc",
+          "src/agentic_rag/data_platform/collection_service.py": "12dc31e6942b3028e6f659366651786c75fd23d85ed555286bb0e90deeb1093d",
+          "src/agentic_rag/data_platform/contracts.py": "566d7592b43a25780fa7f1e02f3735195135d9193d7b0b51ca5095250cf000e0",
+          "src/agentic_rag/data_platform/csv_page_bundle.py": "298e6fb47eacb202d5192cd4f8b325f7f43fa9455318a1ed3586280e9caf7642",
+          "src/agentic_rag/data_platform/deepseek_ocr.py": "65e98a08347f84be618d8bb773f822e19bade2344a819b8378ca7ee84e99dbd7",
+          "src/agentic_rag/data_platform/html_parsing.py": "9792340763b2ffa2464164357559e883c228ae8dd57cb708f00155bc0e5d8c18",
+          "src/agentic_rag/data_platform/http_collection.py": "8528cad4c6eacd29f6d8092d0b21c5aa6a48d484a906b6bcd42c8bfb4bdb951f",
+          "src/agentic_rag/data_platform/http_pagination.py": "43518aa9d1807c4559d22b9d76ea1a25c07c88f09b4e47034a676d99334c80e8",
+          "src/agentic_rag/data_platform/intake_dedup.py": "d259f4a9f0ddc919e0e7608df8dfa7332754559aa05098137ed6cd53c51a386e",
+          "src/agentic_rag/data_platform/jobs.py": "abfb298b701204289029961d3855b947a7f5543a4f7156f99a7ea654e596fb36",
+          "src/agentic_rag/data_platform/lifecycle.py": "f7a5d36b366184fbd108545dc1bc3927e04f354af228ee49cf4fc8846032e1b6",
+          "src/agentic_rag/data_platform/object_storage.py": "ee762d0e4f9dcbb366ae1f3baa8d8cd974d19fd8de8e4f22bc0978c37b45f1b7",
+          "src/agentic_rag/data_platform/office_charts.py": "4b0302e98c9d9444db2e8fe48f2807de6743bc70b769f7c70c42f393319d96a2",
+          "src/agentic_rag/data_platform/office_package.py": "a5143bb6eb9b5bb673806e9ccc54e2add2c7fdf639f4ff577e0232a41c163c0c",
+          "src/agentic_rag/data_platform/office_parsing.py": "f6f31b1ae1f941621988301e9fbb77dbf2389fe36bd66cc0aa9fc1df5f1e3031",
+          "src/agentic_rag/data_platform/office_worker.py": "877c98e4fcc9c78979625d88ab08cfd29a828525c023849082062be0ce8f182f",
+          "src/agentic_rag/data_platform/original_contracts.py": "e7ad00f82d2141d3c4b0444a0f815e716ad90b44019d452be3c456deb8062cf7",
+          "src/agentic_rag/data_platform/original_storage.py": "8bf51dfeab7fd2b4a05e89c0e87f2fc3066eefd5371e968bea0d2143a3c51e6f",
+          "src/agentic_rag/data_platform/originals.py": "e29e996b4e1f1755bb81ac76922d1992a21de4d55b8e6feb14f2420768ec3c06",
+          "src/agentic_rag/data_platform/outbox.py": "3af58055f1d4a2c7d099e3e40029d02b43da8e7e4f6fff983350505e7a51078f",
+          "src/agentic_rag/data_platform/outbox_contracts.py": "19316a9b2d1a4a4479f525c681561389fcba61d58360583da010b615cdb45ce3",
+          "src/agentic_rag/data_platform/parsing.py": "6ba6803f1041f9ec95583b4160dfcd5eec184003a8ccf92ba61193b58968f736",
+          "src/agentic_rag/data_platform/pdf_worker.py": "02cf435799154e97a17541087baf9e327cae95e3819e666a656a83f757aed2b3",
+          "src/agentic_rag/data_platform/pipeshub_publication.py": "eeeefb291e95418b6dad9b5cf53d18d13b26837afc59f62af55894b25a0a73ad",
+          "src/agentic_rag/data_platform/postgres_collection.py": "cd895576ec253f1aaaf01874d2009e089dd4c7482aca245896e27727d1b924eb",
+          "src/agentic_rag/data_platform/preparation.py": "3cb345e00df1a9269b0fa7fa6ef2a27bf33d8291b5be990b6a36253df922150d",
+          "src/agentic_rag/data_platform/processing.py": "f3f45e5519d82f1c4fdc5a92a4c50f2f1204c38090e4e3f966c0e7eae58fb404",
+          "src/agentic_rag/data_platform/publication_contracts.py": "db683450fee0835203f1ee1740fd3d2da2b8254c6007da158819ed4333fa972e",
+          "src/agentic_rag/data_platform/publication_payload.py": "396ab52027c2b6d34be9d611f1778df5ba30510d345f142b2fe3339fa691ae2f",
+          "src/agentic_rag/data_platform/publication_storage.py": "25745d0c07013657fdfe531ffb0a92581cc46e61dcef061839197083c16f9f8c",
+          "src/agentic_rag/data_platform/qdrant.py": "2013bc148369ec23cfb5e894ebb1429b2dfc63e97ae515e35dbb20e21c58561e",
+          "src/agentic_rag/data_platform/queue.py": "ebb0913836bced2ca76915887655cad5f3135f7da061ab24d7a653796adcbda1",
+          "src/agentic_rag/data_platform/remote_cleaning.py": "e78ec1c738b53ede36978595511f508a48455d664b596f6b6bb4799e4ea1ca5e",
+          "src/agentic_rag/data_platform/remote_ocr.py": "caa2066decefe61978fd26895eccd3422d26aeb947ab1dffbba78898e5c4eca1",
+          "src/agentic_rag/data_platform/service.py": "793e9dc3868abc2199102897de38c092654136b4e002d1ff7000949aa73c735a",
+          "src/agentic_rag/data_platform/spreadsheet_parsing.py": "595dd2433d4a87ec185effefcef52772a7abd2c59f3399a989a446fe3184282c",
+          "src/agentic_rag/data_platform/store.py": "8b98e7716dea36a8a497a63c1d352bf9ce277aeaf8dbeb6207b2c374c242b691",
+          "src/agentic_rag/data_platform/worker.py": "5ba8528ea43f0fc341630ae224a0fc553a2877938d7480300df78112d1fe55fa",
+          "src/agentic_rag/evaluation/__init__.py": "5db05fb6d2bd6308bd89ced70eb098d636b10e7dfb7a33fa2356532aa0b55303",
+          "src/agentic_rag/evaluation/agent_execution.py": "3e29c8ebd66a64abc9936344e2b85fa87857101b58aa8766bbbea3737763011e",
+          "src/agentic_rag/evaluation/comparison.py": "8358ad205579d4192bf7af68fafe69ec37a8a0ab9af96b56f56702616a9e008f",
+          "src/agentic_rag/evaluation/contracts.py": "5f8f564591ab2338a3860dfe2cbca3c3b61c46723a465e5d60330c6f1a67a593",
+          "src/agentic_rag/evaluation/metrics.py": "0958c8042a2b08dc529e178d3904b9c15213cf503cf61aea34db441b854d5c18",
+          "src/agentic_rag/evaluation/rules.py": "d0137c2c31b8776fb5cfe3e737d3bdbb6ac75c9382350e24f1a8a8315aaf9c40",
+          "src/agentic_rag/evaluation/service.py": "53aa2b4f630ba1789dd96d8e7dca461bb5321beea96f7b33dd3ef2e731a7eb7a",
+          "src/agentic_rag/evaluation/store.py": "990a6decf239823c8f831f0d4ebf1e3598ee97c1fcbae39e1e4f13442a8d035e",
+          "src/agentic_rag/financial_data/__init__.py": "21009378bbfb7d3b9e485d0c205ebe9dc0c27245b8d5a26eb36c1c6daaf81aab",
+          "src/agentic_rag/financial_data/china.py": "75a9f393b87541ab2b503d5ca4d8f7e81e919500652ecf63b604582795b6d566",
+          "src/agentic_rag/financial_data/china_analysis.py": "1a6e017b81b904bfd119a356c3e6f9ffed8b8b9a41826b71a153bb5fc5533f6e",
+          "src/agentic_rag/financial_data/china_market.py": "3866ad619d5ce1163e28860fec560870b5a3b906ffae2e8d863cf97fd8c658be",
+          "src/agentic_rag/financial_data/native_peers.py": "027c4b7119ad2c95dc834a6759948297f5a83545252c18aa4013c04830d707b0",
+          "src/agentic_rag/integrations/__init__.py": "117f12bfbc28ce7bc16f013d30d567b1c58ba108d3f395fa2562d0955faa028c",
+          "src/agentic_rag/integrations/data_juicer_service.py": "02ffc7861c18c75bac237e8719ed7a5921f24c66120a57624613b79dae6778bd",
+          "src/agentic_rag/long_horizon/__init__.py": "514e445aeacb5ca8df215c058dddae6a6883cb81208372cf76872118cbb40315",
+          "src/agentic_rag/long_horizon/context.py": "2ab885f40bf51c6ca165e4605d77521dd1a86ea3a2b62c33535646cff8c5a366",
+          "src/agentic_rag/long_horizon/contracts.py": "aa16b2e207cc289b2fe3b1d118f5d2356e47afbbeb162ac9f047bb7dce868859",
+          "src/agentic_rag/long_horizon/service.py": "da090ef7f16c584a8931ac16b4e1ddcb0e88e569a2bf0198716791b3b747d987",
+          "src/agentic_rag/long_horizon/store.py": "6f379850fb0fb6c7fd8dca4bd16949f3ef03236335b37d48bfbd0cc928120e1c",
+          "src/agentic_rag/persistence/__init__.py": "5ae57c03f04c258c0140324ed79720fee74249c2a36118d622810d0ecc368488",
+          "src/agentic_rag/persistence/access.py": "1b10ce76804dd789ba5cf7d2907afec046aca65c9eb7c5556d9dd9df6133bedb",
+          "src/agentic_rag/persistence/catalog.py": "5d9c25e79560a620f9e2b8ea873a9b7d039391625eaa76e6d8051626663136ce",
+          "src/agentic_rag/persistence/chat_files.py": "0602140bab2ad27bf15b88290394a182aaf614dabf7b2237cd944d6bccd08a15",
+          "src/agentic_rag/persistence/collection_checkpoints.py": "d2d1060978622fd062c5ed7e383dce13bbc8252442ca2cca0b8988e747beeac5",
+          "src/agentic_rag/persistence/collection_schedules.py": "6b490f1c120811d28f3dbc75ee983b8cd5dd9707d6e554adb93ec6b12a7eb490",
+          "src/agentic_rag/persistence/enterprise_access.py": "185c3da71a9e51826750a57796f0895e4b3a8435c40fe2cf160a352b263c1c01",
+          "src/agentic_rag/persistence/evaluation_results.py": "2897c25272f48e8d404905f27996d3177a31b51bdf4716bd9ceb181fe95d8346",
+          "src/agentic_rag/persistence/organization_accounts.py": "98724fb5f3d2f6cb43a6a00fb62a3989105a44db2a2be127e9128a4bd03f9634",
+          "src/agentic_rag/persistence/originals.py": "d3d18852c4870f21ae6a7778239cdebc3459eb09b21979922781251cb29716f7",
+          "src/agentic_rag/persistence/outbox.py": "e1c298cede55503831220a92843071ea6da6e70254cc4e5b8acaf895cea36886",
+          "src/agentic_rag/persistence/outbox_audit.py": "111913134c6ad93dc38fb4ebbdeedc4421010bb0185229760874fdb183cd98e7",
+          "src/agentic_rag/persistence/personal_space.py": "ea2bf01a216f6f52783823693c9087047c8e10afd4d014f579527132b2b9f582",
+          "src/agentic_rag/persistence/postgres.py": "82dc931de6bba76c7a7e3500bae766b7ed5b80e018e24ff0f4141dab522860d3",
+          "src/agentic_rag/persistence/publications.py": "18a0347a713aa88976ce979eb636401cf651611831cd6ff2758859328524330e",
+          "src/agentic_rag/persistence/sqlite.py": "59b533b5c7b6cec894e9efb6098844b226e79f7890e9b33c33de9258f4b02039",
+          "src/agentic_rag/persistence/workspace.py": "a34ba94470d864f55b7565311e24710eaffc06feb2af53c8b9d054942bbd4e3f",
+          "src/agentic_rag/providers/__init__.py": "ea837e316fef8f619434cf3e71fcb789d250a85f3d248c34d36666197e3a0425",
+          "src/agentic_rag/providers/china_finance.py": "5d24c53a17ba3596c3b665a84148e377f77dd6922d92aa392b9d5e2475b896f2",
+          "src/agentic_rag/providers/earnings.py": "fa73a22bb4e5483161cadbe09655d478b4d41048ae83c81287c8bddb99fc87fb",
+          "src/agentic_rag/providers/finrobot.py": "a96856b8ff8453ff460212449e2542408b9186340eaac655f424274e47d040b4",
+          "src/agentic_rag/providers/local_research.py": "3837ab2309e6dcd00d8093a1c67378c71b8f10cb83edc768c9f3f14ec96272cd",
+          "src/agentic_rag/providers/model.py": "79b91e77e3910e021a4f8b973724f42466979763b81a5f2df8fd8d2c3e3a7ffe",
+          "src/agentic_rag/providers/pipeshub.py": "2ac99f8407c90b929ebedc5039868089db6dd618dd5f8ebd411b38da8b42c3d1",
+          "src/agentic_rag/providers/pipeshub_blocks.py": "10c13abacf5e689521d9ba9d6cc72e2298191a806e631b54e174b6b15b5384e4",
+          "src/agentic_rag/providers/pipeshub_gateway.py": "55425194361f3d69dd7441fa775a5a641c9b980d50b7aa5c72c5f9c9fa3e8ddb",
+          "src/agentic_rag/providers/pipeshub_knowledge.py": "2b8e6bf180010f7abca6c1b948ed1692393446ef41ff9a1e9babfa73c8cd8e27",
+          "src/agentic_rag/retrieval/__init__.py": "fab9093289377fc236217ea64b056c517ec36179a360786d503dfd1c4f7bea70",
+          "src/agentic_rag/retrieval/managed_pipeshub.py": "754ed17faea445a30f98c7cf317995c6a56ddad10988ee56bc66d680256bad73",
+          "src/agentic_rag/retrieval/pipeshub.py": "8c2f1145b88f9941e3be92d32d369386a6639b414929ac7802fec3914ab1d4a6",
+          "src/agentic_rag/retrieval/protocol.py": "347d25c2e20303d77cb3056af6c240b4bef13cebc7bc1a092982638eef0f8b3c",
+          "src/agentic_rag/retrieval/published.py": "5dc228db7b3902d33c26b21d2982433ac27a36f00be87df7ec8dfcc91d15f129",
+          "src/agentic_rag/runtime/__init__.py": "37029fbb28d470d097604253646cf526f267a611c6cc4b419ef87dd821308921",
+          "src/agentic_rag/runtime/analytics.py": "bfed0a9d9124b5d845cadf4bcc69cf0d7588aa47a16d03d421f6e5cd438a8821",
+          "src/agentic_rag/runtime/auth.py": "fe8f6d0d42f9b495113bb5de5ab84b7552da5e6daebf6e8a24830234b7253c5e",
+          "src/agentic_rag/runtime/business.py": "d2b0b0ef181195f8d8fcd9f609d17409e57f97125fd17ede6eb9100a02f5f2a4",
+          "src/agentic_rag/runtime/business_limits.py": "c72d113e222381b7cb6d6513dc1b2dbea59940d8ba9925be7f9ad25a936fea75",
+          "src/agentic_rag/runtime/chat_references.py": "79aeb8235cf7a5f90c45fee15d3214d9a50b62383822b3448c0be6a9e0f99f2f",
+          "src/agentic_rag/runtime/cleaning.py": "a22f55a259b265ae99012b205d0615c237216be3079e617585c34710b10c92cd",
+          "src/agentic_rag/runtime/collaboration.py": "e3729a4e6619e370e6d5007b0a855c8b15c60cfa576887452b6a696a38400316",
+          "src/agentic_rag/runtime/collaboration_bundles.py": "54d884747fc84cbe416bd66540dc1b8b2385dbe2c6da5798d9d57e81e080d006",
+          "src/agentic_rag/runtime/collection.py": "48c79f0f0ee36decc268bfb44c15061e2fec5de5cbb0f08f7420dc22a4c71cf9",
+          "src/agentic_rag/runtime/collection_scheduler.py": "3109674417ec7f929290e60915e151940bf812a206424bafc7b7ec00484ebfba",
+          "src/agentic_rag/runtime/config.py": "26035ead3d2b6374f763023fdd1c002810722c7cb7e51fa433b1586f66b1bbac",
+          "src/agentic_rag/runtime/data_capabilities.py": "63682a22b544dab25f50071b3c3009421b67016fd13cf4cc1ab1adbfd7f1283b",
+          "src/agentic_rag/runtime/data_governance.py": "a8e69f488340c4d3afe5dbd7cdd3efa40013bd4260f16680c07c51a7cf41b831",
+          "src/agentic_rag/runtime/database_connections.py": "cc3fbf651be18ed22f54d380fca78def58b6f7c2119495cddc2c5e5ea39859a3",
+          "src/agentic_rag/runtime/enterprise_access.py": "be2c6f45d3bedab0b0b1b6bf695217e0c32653b77aa099be03e5a8ba95355ff9",
+          "src/agentic_rag/runtime/evaluation_ci.py": "0c90670669cb36a53a2fa6068129c62d5b334994794ad1fd51f792bebf0370b4",
+          "src/agentic_rag/runtime/evaluation_datasets.py": "538a9d4400b0b9ef4cf5b91982da60ae42678d769e879c7f1da5b0033bf23677",
+          "src/agentic_rag/runtime/evaluation_presets.py": "56d463054fc54085d35f48597e5cb426b3492068d7e5cd9e490cba7d43527cf4",
+          "src/agentic_rag/runtime/evaluation_runner.py": "6c9133b85fc2371be05755890ae35f00e3e5adc61fbef890079b0a79781272d7",
+          "src/agentic_rag/runtime/evaluation_tasks.py": "e8c24d0c934e288640c5c956b4c5b466aea534ca2eaacd71f76be74e488c307d",
+          "src/agentic_rag/runtime/healthcheck.py": "95e951fc3f3d97c49baacb0beadbee3f972a429e4631e893e0c657a89e888a14",
+          "src/agentic_rag/runtime/local_business.py": "fcd152ca9f8a8ce24103b634312d365a8694e8f7445aaf1ecf9acf3deed52036",
+          "src/agentic_rag/runtime/mcp_services.py": "f2f91533a4d9b28a0d3f52df930f8fc784dc749c1d8a14958eafd26b398cd3e7",
+          "src/agentic_rag/runtime/metrics.py": "6739e73e863a8a6d7bd16a3adcb8011c8d38e84ebaab13573d5778ea6d463785",
+          "src/agentic_rag/runtime/models.py": "32cab772530983bcd1474bbb860f742504449aae26299ba007d9a16379cfffbe",
+          "src/agentic_rag/runtime/ocr.py": "c3cc40547368debd95e5351e86cf1f00f79c1b7f0c134c6ce4ef683d9c8c5a11",
+          "src/agentic_rag/runtime/organization_accounts.py": "d58e28283ed7e15f283e3f217cd055341f1bd59e090342bc96f0d8786d919a80",
+          "src/agentic_rag/runtime/originals.py": "79539645464e6273a41681482bd94f58ef5e6f12a3820b59145a58237a8444f4",
+          "src/agentic_rag/runtime/personal_space_tools.py": "03b665a1dc52299bca19c72bc8daccab931698c209e2cd35210a6b4755b6b042",
+          "src/agentic_rag/runtime/publication.py": "ca6ba7173af9ed596c1561f94633ba044d33e385de35e06a3a032705e9406b1f",
+          "src/agentic_rag/runtime/semantic_models.py": "b0d59db272ea8b0c2182845a964a9058cba22bfef426391b00da3d0497f4b14f",
+          "src/agentic_rag/runtime/skills.py": "a18c1338cf4703f75cdf0a5310e55f0f1bb02f3a3e5ac1b89800bbcd6b49f945",
+          "src/agentic_rag/runtime/source_sync.py": "c593b7de9b42db913b7bb5874404472dba0e94e32a6b46d4b2aca7072dfb3534",
+          "src/agentic_rag/runtime/subagents.py": "a974525e188e3647436ffdfbba837f41da37a0c03b5fd0a24dd37406c143f03f",
+          "src/agentic_rag/runtime/taskboard.py": "ada9307b0ae97d459b91e15f2d0f378830eb203f5d04338674aaac63e83779d0",
+          "src/agentic_rag/runtime/taskboard_jobs.py": "6ef8618598fd8623edb6f4aa7e2e40a9c6d44c5b7921f39134db6f239476aa06",
+          "src/agentic_rag/runtime/usage.py": "113ba1cb23e7f03129b97c3d41ad5f44dd53aa10026a0ca9174d8188422554c0",
+          "src/agentic_rag/runtime/user_settings.py": "cc8852463d1b91025fba150344741360a50095c079f9e62e49e196c669ae7b68",
+          "src/agentic_rag/runtime/web_search.py": "2ee8c8e1cb83744e5b4645a4a999226897ac091120b538fd5bfe6ded2697dcc0",
+          "src/agentic_rag/runtime/workspace.py": "a65be274887c43e1fd2134ab2b6bda1ca1a77a6d6cd2bbac1a4ecc59c1d35ee5",
+          "src/agentic_rag/runtime/workspace_notices.py": "db779362f1365b61186aebd2b1d13600972d9dcf66d4f3c66fc7e08e4647dacb",
+          "src/agentic_rag/runtime/workspace_schedule.py": "40d971d0796d7518f87306915c4a182e01875fc82ce5b53a5da1adc65faa52e7",
+          "src/agentic_rag/runtime/write_operations.py": "d90ca3f4c4edf95fde455aaa8a7de04bc6960135b5a8ef5bee2b33fd6eabb93d",
+          "src/agentic_rag/tools/__init__.py": "ef4080346bf61a8452fc20743643ad5a7cd6dd9399446ccb74892c9c262e6140",
+          "src/agentic_rag/tools/business.py": "ae5c841ac369703b748fc767af158671bcc4cfb24844b385b5515226c47000ad",
+          "src/agentic_rag/tools/rag_search.py": "9a60ed81cde0cefb9fb44b354974ba7e5f586185a9d17db11f1476318e951177"
+        }
+      },
+      "dataset_sha256": "3176d252e6fc271e92b52e9c7d16268b9431ff79350d680bec40cff415b0e0c4",
+      "snapshot": {
+        "apple-fy24": {
+          "url": "https://www.apple.com/newsroom/pdfs/fy2024-q4/FY24_Q4_Consolidated_Financial_Statements.pdf",
+          "sha256": "af9646018330484238d357f1168ae74194fd768f4ea9921e4b2828c88309320c",
+          "size": 4919216
+        },
+        "msft-income-fy25": {
+          "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q4/income-statements",
+          "sha256": "b2029d4e58b6d72e0ce5fabc5c09d7a9565879351880ef7f13b606e9c6feb9b8",
+          "size": 205249
+        },
+        "msft-segments-fy25": {
+          "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q4/segment-revenues",
+          "sha256": "557f9448a9934a3ed079cb958dd0570b9f8e1588fd720d0a597c529747567590",
+          "size": 187383
+        }
+      },
+      "scope": {
+        "k": 10,
+        "chunking": "production defaults: max_chars=1200 overlap_chars=120; parser sections retained",
+        "source_count": 3,
+        "chunk_counts": {
+          "apple-fy24": 9,
+          "msft-income-fy25": 62,
+          "msft-segments-fy25": 50
+        },
+        "paid_calls": 0,
+        "held_out": false,
+        "independent_human_review": false,
+        "vector_comparison": "NOT_RUN",
+        "performance_boundary": "in-process SQLite service calls; no HTTP, embedding, LLM, production scale or soak"
+      },
+      "environment": {
+        "python": "3.12.13",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+      },
+      "capacity": [
+        {
+          "workers": 1,
+          "requests": 100,
+          "wall_seconds": 18.49334820000513,
+          "requests_per_second": 5.407349654508331,
+          "p50_ms": 202.9513000015868,
+          "p95_ms": 254.60969998675864,
+          "statuses": {
+            "success": 100
+          }
+        },
+        {
+          "workers": 5,
+          "requests": 100,
+          "wall_seconds": 18.904707600013353,
+          "requests_per_second": 5.289687738938071,
+          "p50_ms": 1002.5468999956502,
+          "p95_ms": 1266.7721000034362,
+          "statuses": {
+            "success": 100
+          }
+        },
+        {
+          "workers": 10,
+          "requests": 100,
+          "wall_seconds": 16.935872000001837,
+          "requests_per_second": 5.904626581966913,
+          "p50_ms": 1618.6505000077887,
+          "p95_ms": 2646.1284999968484,
+          "statuses": {
+            "success": 100
+          }
+        }
+      ],
+      "arms": {
+        "bm25_published_chunks": {
+          "overall": {
+            "cases": 50,
+            "answerable_cases": 44,
+            "mean_reference_span_recall_at_10": 0.7159090909090909,
+            "all_reference_spans_at_10_rate": 0.6818181818181818,
+            "mean_reciprocal_first_reference_rank": 0.3775162337662338,
+            "acl_scenarios": 3,
+            "acl_leaks": 0,
+            "latency_p50_ms": 218.02310000930447,
+            "latency_p95_ms": 276.9434999936493,
+            "missed_case_ids": [
+              "business-001",
+              "business-002",
+              "business-004",
+              "business-006",
+              "business-008",
+              "business-010",
+              "business-012",
+              "business-030",
+              "business-035",
+              "business-036",
+              "business-037",
+              "business-042",
+              "business-043",
+              "business-044"
+            ],
+            "answer_correctness": "NOT_RUN",
+            "claim_support": "NOT_RUN",
+            "refusal_accuracy": "NOT_RUN"
+          },
+          "by_language": {
+            "en": {
+              "cases": 24,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.8409090909090909,
+              "all_reference_spans_at_10_rate": 0.8181818181818182,
+              "mean_reciprocal_first_reference_rank": 0.5583333333333333,
+              "acl_scenarios": 1,
+              "acl_leaks": 0,
+              "latency_p50_ms": 217.81249999185093,
+              "latency_p95_ms": 276.9434999936493,
+              "missed_case_ids": [
+                "business-001",
+                "business-035",
+                "business-037",
+                "business-043"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            },
+            "zh": {
+              "cases": 26,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.5909090909090909,
+              "all_reference_spans_at_10_rate": 0.5454545454545454,
+              "mean_reciprocal_first_reference_rank": 0.1966991341991342,
+              "acl_scenarios": 2,
+              "acl_leaks": 0,
+              "latency_p50_ms": 218.02310000930447,
+              "latency_p95_ms": 265.77690000704024,
+              "missed_case_ids": [
+                "business-002",
+                "business-004",
+                "business-006",
+                "business-008",
+                "business-010",
+                "business-012",
+                "business-030",
+                "business-036",
+                "business-042",
+                "business-044"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            }
+          },
+          "case_scores": [
+            {
+              "id": "business-001",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-002",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-003",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-004",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-005",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-006",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-007",
+              "category": "signed_value",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-008",
+              "category": "unit_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-009",
+              "category": "segment_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-010",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-011",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-012",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-013",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-014",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.125,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-015",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-016",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-017",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-018",
+              "category": "category_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-019",
+              "category": "region_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-020",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.14285714285714285,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-021",
+              "category": "unit_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-022",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-023",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-024",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-025",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-026",
+              "category": "balance_sheet",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-027",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-028",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.14285714285714285,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-029",
+              "category": "cash_flow",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-030",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-031",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-032",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-033",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-034",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-035",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-036",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-037",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-038",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-039",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-040",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-041",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-042",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-043",
+              "category": "cross_document",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-044",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-045",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-046",
+              "category": "unanswerable",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-047",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-048",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-049",
+              "category": "tenant_isolation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-050",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            }
+          ]
+        },
+        "token_overlap": {
+          "overall": {
+            "cases": 50,
+            "answerable_cases": 44,
+            "mean_reference_span_recall_at_10": 0.7386363636363636,
+            "all_reference_spans_at_10_rate": 0.7045454545454546,
+            "mean_reciprocal_first_reference_rank": 0.49226190476190473,
+            "acl_scenarios": 3,
+            "acl_leaks": 0,
+            "latency_p50_ms": 212.21629998763092,
+            "latency_p95_ms": 279.66339999693446,
+            "missed_case_ids": [
+              "business-001",
+              "business-002",
+              "business-004",
+              "business-006",
+              "business-008",
+              "business-010",
+              "business-012",
+              "business-030",
+              "business-036",
+              "business-037",
+              "business-042",
+              "business-043",
+              "business-044"
+            ],
+            "answer_correctness": "NOT_RUN",
+            "claim_support": "NOT_RUN",
+            "refusal_accuracy": "NOT_RUN"
+          },
+          "by_language": {
+            "en": {
+              "cases": 24,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.8863636363636364,
+              "all_reference_spans_at_10_rate": 0.8636363636363636,
+              "mean_reciprocal_first_reference_rank": 0.4792207792207792,
+              "acl_scenarios": 1,
+              "acl_leaks": 0,
+              "latency_p50_ms": 242.80839999846648,
+              "latency_p95_ms": 279.66339999693446,
+              "missed_case_ids": [
+                "business-001",
+                "business-037",
+                "business-043"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            },
+            "zh": {
+              "cases": 26,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.5909090909090909,
+              "all_reference_spans_at_10_rate": 0.5454545454545454,
+              "mean_reciprocal_first_reference_rank": 0.5053030303030303,
+              "acl_scenarios": 2,
+              "acl_leaks": 0,
+              "latency_p50_ms": 202.90589999058284,
+              "latency_p95_ms": 275.45119999558665,
+              "missed_case_ids": [
+                "business-002",
+                "business-004",
+                "business-006",
+                "business-008",
+                "business-010",
+                "business-012",
+                "business-030",
+                "business-036",
+                "business-042",
+                "business-044"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            }
+          },
+          "case_scores": [
+            {
+              "id": "business-001",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-002",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-003",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.1,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-004",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-005",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-006",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-007",
+              "category": "signed_value",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-008",
+              "category": "unit_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-009",
+              "category": "segment_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-010",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-011",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-012",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-013",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-014",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-015",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-016",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-017",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-018",
+              "category": "category_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-019",
+              "category": "region_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-020",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-021",
+              "category": "unit_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-022",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-023",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-024",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-025",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-026",
+              "category": "balance_sheet",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-027",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.14285714285714285,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-028",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-029",
+              "category": "cash_flow",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-030",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-031",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-032",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-033",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-034",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-035",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.1,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-036",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-037",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-038",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-039",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-040",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-041",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-042",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-043",
+              "category": "cross_document",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-044",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-045",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-046",
+              "category": "unanswerable",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-047",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-048",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-049",
+              "category": "tenant_isolation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-050",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "candidate": {
+        "head": "cc342c3df3b3db5c7d053949418aeff7d9163af9",
+        "sha256": "baba2d51c822ad8dc6f3a3697349953d9f96f9dcee5a79703c9bc69a8dbfdb81",
+        "files": {
+          "evals/business/cases-v1.jsonl": "3176d252e6fc271e92b52e9c7d16268b9431ff79350d680bec40cff415b0e0c4",
+          "evals/business/README.md": "b4d48a512fc0770a372dada0dc9c91cb08a2175a5cea340486ae36afc33e0604",
+          "evals/business/sources-v1.json": "83155c31678f9159e046215ec6792891dc7d9f43d051f1390c684d0089bcb1b8",
+          "pyproject.toml": "f24b640df28961ae8242bb15b6f9b64b8bf9a96edcf4d28027d3ea2dcf86f4a6",
+          "scripts/benchmark_business_retrieval.py": "c73cc597484a24c3f7c195d300301a26a3ca1c0bf5094901089d2a5dba0b43ee",
+          "src/agentic_rag/__init__.py": "179a88e2d546aa6f578c8fce1329a0b6321a10026deb66a65a7625096b2d4dc3",
+          "src/agentic_rag/agent/__init__.py": "627f160569540a5d769fbe000c74a60ccddd758672fbeedb8f944b6292f7de98",
+          "src/agentic_rag/agent/delegation.py": "fa1f74c2011521b212f1650a17bab3567e372e30fbb086fe8fb9b8dfbf97caca",
+          "src/agentic_rag/agent/fast_agent.py": "56b02865eb01a2746efb4580f69a5057d8ec63c4361b7622e7aacc0621614c0f",
+          "src/agentic_rag/agent/native.py": "afb67357e55619084bd6bb9dfa4b96847fce0b5777700786790807ea52f48e74",
+          "src/agentic_rag/agent/service.py": "399f959bdc59bbcbc13bf634d2a4662467b67e99c3278f722f0c0e0646090ddb",
+          "src/agentic_rag/api/__init__.py": "5ece72ef981eb7a5441d3e5e61db9969fe2f66065e7b67108ddfaa94fe55d247",
+          "src/agentic_rag/api/__main__.py": "330ef4617c41d9f3c7d348667d2304d651a19b9524efbd69c3c1a0be3be0b136",
+          "src/agentic_rag/api/analytics.py": "2c8b623d442a83c08a6d1bca4ea78b8a923dd2494dfe7398dd37dd270c688361",
+          "src/agentic_rag/api/app.py": "5bddd3b2777b1f18ba846de6bde5431b881e0c88242cd151c077912274aae4a8",
+          "src/agentic_rag/api/business.py": "fcb72b814d4886e992938aeecd28b3806b7f9f90874e5c93d59223fa371c8061",
+          "src/agentic_rag/api/collaboration.py": "8c1720547f0ede0129e3122ed4d588e12104291e22c196fe3638949a19781b6d",
+          "src/agentic_rag/api/data_access.py": "880cc32244f57b759433d677e0452794aa4572bdf52736c493ab37e2a5e47996",
+          "src/agentic_rag/api/data_catalog.py": "e158a84cc620ed16d53f39bca79d834449671ab6b099a5e14e3d5f208e4bf871",
+          "src/agentic_rag/api/data_files.py": "104d97312c62600c3a43287ceef65bad29602f1fdf7a881e214052d7e5a95897",
+          "src/agentic_rag/api/data_governance.py": "4fb66d94d73742d47f0620e5ce2f66d057f6c12afbaabb835da468f24be1cfde",
+          "src/agentic_rag/api/database_connections.py": "a273f2985f8fa2751588d67eb96de26f587bcec01943b8735ee72f3f5b403427",
+          "src/agentic_rag/api/enterprise_access.py": "bd552ef77a9c595337befd644bfed8a1347a0c58b76e53386ad73190485455dc",
+          "src/agentic_rag/api/evaluation.py": "01d5227828fac47593dd3e6437cfe493992bc0368390b77d9e816e8f5512cb2a",
+          "src/agentic_rag/api/evaluation_datasets.py": "93cb3d3ba0c48ffc292ca91f66cfece5d0d9e1e2f955bf822b3f12da664f8ff5",
+          "src/agentic_rag/api/evaluation_presets.py": "a9ba0dc4fb138cd4a6e27b44ded688b540851d470d800f31abac1a94d931e240",
+          "src/agentic_rag/api/evaluation_tasks.py": "dbed25aabe1f94e062d1a13c3cb265f70f4f5218a5b862c78d60088860267326",
+          "src/agentic_rag/api/file_body.py": "daa89964e900053a2b24536b933062e80dc13aed00eab841ce94f5415cb0db49",
+          "src/agentic_rag/api/long_horizon.py": "b12dcaf490fc26bde9bdd7d407cac8d7d8a7c7254717bf92858de4c5bc53a78e",
+          "src/agentic_rag/api/mcp_services.py": "5921639ae2738130507d5c10f5fa7e62bc90d55c1fe9629d5d0c1f68a10953c4",
+          "src/agentic_rag/api/models.py": "e8b0c7c27c81b09988dae635535df638c85ae6673272932f7a03d9ed9a8b5209",
+          "src/agentic_rag/api/organization_accounts.py": "aa6081514a996d570c0b9e35073532845faf5ce23619464828f249ff1e156fa4",
+          "src/agentic_rag/api/personal_space.py": "68a16fb5501ff236a9d7d1b01cae065bfda7a5cb632c70fb38d43be209e650c1",
+          "src/agentic_rag/api/semantic_models.py": "c692d3ac4cbc53a612db891534cd5c755c1af6e1f01689c1f34855e5ad6ddd53",
+          "src/agentic_rag/api/skills.py": "1afd153f3c2c5a04511eb43b45e1e21c03ca8d877f8473ad276d8eafe0e4a35a",
+          "src/agentic_rag/api/source_collection.py": "fd32a9f6ee9e0a9be35eef7d6ae0a8d550a5a80cb7bdac0cfff41b7c2b2c18b8",
+          "src/agentic_rag/api/source_sync.py": "e385e5198ca77d0bb55dde4b776f26fc25e41e3f5ab4778ab2b961b968c94f86",
+          "src/agentic_rag/api/studio.py": "32442bece8115876f46880f6cdccacda686ec9aaea4ab474b8318f2312d8b1a7",
+          "src/agentic_rag/api/subagents.py": "c83a6614a147763293384b49ee31c8ec78cd9442a40cd71d1ff6c8cf1ebca754",
+          "src/agentic_rag/api/taskboard.py": "18ef624b80b13fb1777b3a6fa3fa68991ff15b93d0c2b3d61f03993a8684bee7",
+          "src/agentic_rag/api/user_settings.py": "563d5e49b67ec30e11bb10fa140c2a01b6f688babcfab3a2ba16c7ae21d98758",
+          "src/agentic_rag/api/web_search.py": "5e540d32b3997b3f3bd3dd26e696b93e69ca9a8b3f3976c46c56dd99811d33b5",
+          "src/agentic_rag/api/workspace.py": "fe67908c5fbd65706a02cd00c65a130d2f048ee225189e62bdd7e1d82df757ff",
+          "src/agentic_rag/api/workspace_notices.py": "a45c6738d1ded9e2180cea738b5bd12270d9d9b162da022fc3e0f34d5436c372",
+          "src/agentic_rag/api/write_operations.py": "40393151917200c4fa287402c7481f1ef06660f3738b62169b3ad3bfd0c4ec04",
+          "src/agentic_rag/capabilities/__init__.py": "fefb05bcdaf49cd5d38c9eef551ed483e1f7aadbcf09e0437edccdf220aea005",
+          "src/agentic_rag/capabilities/china_finance.py": "18788d97b9a307a37a010fa6858aec7f4ffb5ab9df891bcd8dcb06209d49b18f",
+          "src/agentic_rag/capabilities/china_market.py": "4debfe3d412413192e5e74095bac9f6116f3415fce445f521dd1cf120ab56d2e",
+          "src/agentic_rag/capabilities/china_peers.py": "55d8d1ec9233c319811f2544055b315dd60a06b07310946621c63d1cfad56b8c",
+          "src/agentic_rag/capabilities/contracts.py": "ddcaa4f3ae50f222ec7227cb529523c7133bcb28d5be676ae922e70a66df72a8",
+          "src/agentic_rag/capabilities/executor.py": "a0614780d84aa214b14b986586cc24774e31c666412649fadadba32ffbf53fa6",
+          "src/agentic_rag/capabilities/finance.py": "c2fd6596233c4f3d29843f4a3b1b74b497e9e959cfbb0950dd80cec06c64f309",
+          "src/agentic_rag/capabilities/financial_evidence.py": "f1095de4efe73ec131c4dada5a9ea438cf7bd6b322c5237ecf2cd7e910809bdc",
+          "src/agentic_rag/capabilities/financial_quality.py": "d56a25715f48101c9bccb3f2ce050cd610b7af38e93ae7546abfcee85057fe21",
+          "src/agentic_rag/capabilities/finrobot.py": "ac294ab81ea6198ad0363a31bb8a78e537248b59d9c425161c0bfdd248bb5fdd",
+          "src/agentic_rag/capabilities/local_finance.py": "4f8ea10e5723ec33b897ed40baa1d28d0da9f205575431e4efe5c50baf667438",
+          "src/agentic_rag/capabilities/model_scope.py": "be18535cd08c006914a55a3df889aa09973dc10461f12696254a925cbdbee463",
+          "src/agentic_rag/capabilities/research.py": "ac421213f5efe5817676a0f53ca74ca3444c66cba7eb6300673d16cc29217ab1",
+          "src/agentic_rag/capabilities/search.py": "dbb628e80ae017c6d799770dae58fac115edcafc55ea53b1a913287a6a37abd2",
+          "src/agentic_rag/contracts.py": "89b25243b48984421f1a4495e2aaae493f126de942f2139142226f3b59697b31",
+          "src/agentic_rag/data_platform/__init__.py": "5a1eb53adc7bb85c90de98e51ab967affca283a0747b56b01588620382b236f3",
+          "src/agentic_rag/data_platform/access.py": "cd24af8bc4a7da52f44655e3acb3c37f1bf9949b9f062a9660c78546a59de4c1",
+          "src/agentic_rag/data_platform/access_bootstrap.py": "f24be404e15ae1f79dcb56dbe9a0ab9fb6329ac3308a810de5406268b7961db2",
+          "src/agentic_rag/data_platform/access_contracts.py": "68012183b4ac370d827053a04a9959bdbbb08f88f532b06515502544961401a8",
+          "src/agentic_rag/data_platform/catalog.py": "c20084f1399304e2a54573434d9e038af363eaad0626bc5722ad317eeb656043",
+          "src/agentic_rag/data_platform/catalog_contracts.py": "0c365a973249c85b2673fb77456d67d094817218c85a72cc930b6aba82f5964c",
+          "src/agentic_rag/data_platform/catalog_memory.py": "b19235eba4c4edcc5b0a36cf675029bfdfb67bb1d6cdef172823bfd4b392a635",
+          "src/agentic_rag/data_platform/cleaning.py": "0d0ae0e886a6e68b2c7e67d359c5ab5067b90f228b33a2d3c1f81b8f79d993d3",
+          "src/agentic_rag/data_platform/cleaning_rules.py": "feac348c8b2a173571c509887fb78fabea3ce52a2a4222ea08319347b35d47db",
+          "src/agentic_rag/data_platform/collection_checkpoint.py": "e05b2b4b9df98f1012bbe969f116add4185d054e2ac34747768e1ecd8ca0d5dc",
+          "src/agentic_rag/data_platform/collection_service.py": "12dc31e6942b3028e6f659366651786c75fd23d85ed555286bb0e90deeb1093d",
+          "src/agentic_rag/data_platform/contracts.py": "566d7592b43a25780fa7f1e02f3735195135d9193d7b0b51ca5095250cf000e0",
+          "src/agentic_rag/data_platform/csv_page_bundle.py": "298e6fb47eacb202d5192cd4f8b325f7f43fa9455318a1ed3586280e9caf7642",
+          "src/agentic_rag/data_platform/deepseek_ocr.py": "65e98a08347f84be618d8bb773f822e19bade2344a819b8378ca7ee84e99dbd7",
+          "src/agentic_rag/data_platform/html_parsing.py": "5116824c1a5a001aa20dbe47e6de0eec897d22275bfca888f95ffcc67bd3221f",
+          "src/agentic_rag/data_platform/http_collection.py": "8528cad4c6eacd29f6d8092d0b21c5aa6a48d484a906b6bcd42c8bfb4bdb951f",
+          "src/agentic_rag/data_platform/http_pagination.py": "43518aa9d1807c4559d22b9d76ea1a25c07c88f09b4e47034a676d99334c80e8",
+          "src/agentic_rag/data_platform/intake_dedup.py": "d259f4a9f0ddc919e0e7608df8dfa7332754559aa05098137ed6cd53c51a386e",
+          "src/agentic_rag/data_platform/jobs.py": "abfb298b701204289029961d3855b947a7f5543a4f7156f99a7ea654e596fb36",
+          "src/agentic_rag/data_platform/lifecycle.py": "f7a5d36b366184fbd108545dc1bc3927e04f354af228ee49cf4fc8846032e1b6",
+          "src/agentic_rag/data_platform/object_storage.py": "ee762d0e4f9dcbb366ae1f3baa8d8cd974d19fd8de8e4f22bc0978c37b45f1b7",
+          "src/agentic_rag/data_platform/office_charts.py": "4b0302e98c9d9444db2e8fe48f2807de6743bc70b769f7c70c42f393319d96a2",
+          "src/agentic_rag/data_platform/office_package.py": "a5143bb6eb9b5bb673806e9ccc54e2add2c7fdf639f4ff577e0232a41c163c0c",
+          "src/agentic_rag/data_platform/office_parsing.py": "f6f31b1ae1f941621988301e9fbb77dbf2389fe36bd66cc0aa9fc1df5f1e3031",
+          "src/agentic_rag/data_platform/office_worker.py": "877c98e4fcc9c78979625d88ab08cfd29a828525c023849082062be0ce8f182f",
+          "src/agentic_rag/data_platform/original_contracts.py": "e7ad00f82d2141d3c4b0444a0f815e716ad90b44019d452be3c456deb8062cf7",
+          "src/agentic_rag/data_platform/original_storage.py": "8bf51dfeab7fd2b4a05e89c0e87f2fc3066eefd5371e968bea0d2143a3c51e6f",
+          "src/agentic_rag/data_platform/originals.py": "e29e996b4e1f1755bb81ac76922d1992a21de4d55b8e6feb14f2420768ec3c06",
+          "src/agentic_rag/data_platform/outbox.py": "3af58055f1d4a2c7d099e3e40029d02b43da8e7e4f6fff983350505e7a51078f",
+          "src/agentic_rag/data_platform/outbox_contracts.py": "19316a9b2d1a4a4479f525c681561389fcba61d58360583da010b615cdb45ce3",
+          "src/agentic_rag/data_platform/parsing.py": "6ba6803f1041f9ec95583b4160dfcd5eec184003a8ccf92ba61193b58968f736",
+          "src/agentic_rag/data_platform/pdf_worker.py": "02cf435799154e97a17541087baf9e327cae95e3819e666a656a83f757aed2b3",
+          "src/agentic_rag/data_platform/pipeshub_publication.py": "eeeefb291e95418b6dad9b5cf53d18d13b26837afc59f62af55894b25a0a73ad",
+          "src/agentic_rag/data_platform/postgres_collection.py": "cd895576ec253f1aaaf01874d2009e089dd4c7482aca245896e27727d1b924eb",
+          "src/agentic_rag/data_platform/preparation.py": "3cb345e00df1a9269b0fa7fa6ef2a27bf33d8291b5be990b6a36253df922150d",
+          "src/agentic_rag/data_platform/processing.py": "f3f45e5519d82f1c4fdc5a92a4c50f2f1204c38090e4e3f966c0e7eae58fb404",
+          "src/agentic_rag/data_platform/publication_contracts.py": "db683450fee0835203f1ee1740fd3d2da2b8254c6007da158819ed4333fa972e",
+          "src/agentic_rag/data_platform/publication_payload.py": "396ab52027c2b6d34be9d611f1778df5ba30510d345f142b2fe3339fa691ae2f",
+          "src/agentic_rag/data_platform/publication_storage.py": "25745d0c07013657fdfe531ffb0a92581cc46e61dcef061839197083c16f9f8c",
+          "src/agentic_rag/data_platform/qdrant.py": "2013bc148369ec23cfb5e894ebb1429b2dfc63e97ae515e35dbb20e21c58561e",
+          "src/agentic_rag/data_platform/queue.py": "ebb0913836bced2ca76915887655cad5f3135f7da061ab24d7a653796adcbda1",
+          "src/agentic_rag/data_platform/remote_cleaning.py": "e78ec1c738b53ede36978595511f508a48455d664b596f6b6bb4799e4ea1ca5e",
+          "src/agentic_rag/data_platform/remote_ocr.py": "caa2066decefe61978fd26895eccd3422d26aeb947ab1dffbba78898e5c4eca1",
+          "src/agentic_rag/data_platform/service.py": "793e9dc3868abc2199102897de38c092654136b4e002d1ff7000949aa73c735a",
+          "src/agentic_rag/data_platform/spreadsheet_parsing.py": "595dd2433d4a87ec185effefcef52772a7abd2c59f3399a989a446fe3184282c",
+          "src/agentic_rag/data_platform/store.py": "8b98e7716dea36a8a497a63c1d352bf9ce277aeaf8dbeb6207b2c374c242b691",
+          "src/agentic_rag/data_platform/worker.py": "5ba8528ea43f0fc341630ae224a0fc553a2877938d7480300df78112d1fe55fa",
+          "src/agentic_rag/evaluation/__init__.py": "5db05fb6d2bd6308bd89ced70eb098d636b10e7dfb7a33fa2356532aa0b55303",
+          "src/agentic_rag/evaluation/agent_execution.py": "3e29c8ebd66a64abc9936344e2b85fa87857101b58aa8766bbbea3737763011e",
+          "src/agentic_rag/evaluation/comparison.py": "8358ad205579d4192bf7af68fafe69ec37a8a0ab9af96b56f56702616a9e008f",
+          "src/agentic_rag/evaluation/contracts.py": "5f8f564591ab2338a3860dfe2cbca3c3b61c46723a465e5d60330c6f1a67a593",
+          "src/agentic_rag/evaluation/metrics.py": "0958c8042a2b08dc529e178d3904b9c15213cf503cf61aea34db441b854d5c18",
+          "src/agentic_rag/evaluation/rules.py": "d0137c2c31b8776fb5cfe3e737d3bdbb6ac75c9382350e24f1a8a8315aaf9c40",
+          "src/agentic_rag/evaluation/service.py": "53aa2b4f630ba1789dd96d8e7dca461bb5321beea96f7b33dd3ef2e731a7eb7a",
+          "src/agentic_rag/evaluation/store.py": "990a6decf239823c8f831f0d4ebf1e3598ee97c1fcbae39e1e4f13442a8d035e",
+          "src/agentic_rag/financial_data/__init__.py": "21009378bbfb7d3b9e485d0c205ebe9dc0c27245b8d5a26eb36c1c6daaf81aab",
+          "src/agentic_rag/financial_data/china.py": "75a9f393b87541ab2b503d5ca4d8f7e81e919500652ecf63b604582795b6d566",
+          "src/agentic_rag/financial_data/china_analysis.py": "1a6e017b81b904bfd119a356c3e6f9ffed8b8b9a41826b71a153bb5fc5533f6e",
+          "src/agentic_rag/financial_data/china_market.py": "3866ad619d5ce1163e28860fec560870b5a3b906ffae2e8d863cf97fd8c658be",
+          "src/agentic_rag/financial_data/native_peers.py": "027c4b7119ad2c95dc834a6759948297f5a83545252c18aa4013c04830d707b0",
+          "src/agentic_rag/integrations/__init__.py": "117f12bfbc28ce7bc16f013d30d567b1c58ba108d3f395fa2562d0955faa028c",
+          "src/agentic_rag/integrations/data_juicer_service.py": "02ffc7861c18c75bac237e8719ed7a5921f24c66120a57624613b79dae6778bd",
+          "src/agentic_rag/long_horizon/__init__.py": "514e445aeacb5ca8df215c058dddae6a6883cb81208372cf76872118cbb40315",
+          "src/agentic_rag/long_horizon/context.py": "2ab885f40bf51c6ca165e4605d77521dd1a86ea3a2b62c33535646cff8c5a366",
+          "src/agentic_rag/long_horizon/contracts.py": "aa16b2e207cc289b2fe3b1d118f5d2356e47afbbeb162ac9f047bb7dce868859",
+          "src/agentic_rag/long_horizon/service.py": "da090ef7f16c584a8931ac16b4e1ddcb0e88e569a2bf0198716791b3b747d987",
+          "src/agentic_rag/long_horizon/store.py": "6f379850fb0fb6c7fd8dca4bd16949f3ef03236335b37d48bfbd0cc928120e1c",
+          "src/agentic_rag/persistence/__init__.py": "5ae57c03f04c258c0140324ed79720fee74249c2a36118d622810d0ecc368488",
+          "src/agentic_rag/persistence/access.py": "1b10ce76804dd789ba5cf7d2907afec046aca65c9eb7c5556d9dd9df6133bedb",
+          "src/agentic_rag/persistence/catalog.py": "5d9c25e79560a620f9e2b8ea873a9b7d039391625eaa76e6d8051626663136ce",
+          "src/agentic_rag/persistence/chat_files.py": "0602140bab2ad27bf15b88290394a182aaf614dabf7b2237cd944d6bccd08a15",
+          "src/agentic_rag/persistence/collection_checkpoints.py": "d2d1060978622fd062c5ed7e383dce13bbc8252442ca2cca0b8988e747beeac5",
+          "src/agentic_rag/persistence/collection_schedules.py": "6b490f1c120811d28f3dbc75ee983b8cd5dd9707d6e554adb93ec6b12a7eb490",
+          "src/agentic_rag/persistence/enterprise_access.py": "185c3da71a9e51826750a57796f0895e4b3a8435c40fe2cf160a352b263c1c01",
+          "src/agentic_rag/persistence/evaluation_results.py": "2897c25272f48e8d404905f27996d3177a31b51bdf4716bd9ceb181fe95d8346",
+          "src/agentic_rag/persistence/organization_accounts.py": "98724fb5f3d2f6cb43a6a00fb62a3989105a44db2a2be127e9128a4bd03f9634",
+          "src/agentic_rag/persistence/originals.py": "d3d18852c4870f21ae6a7778239cdebc3459eb09b21979922781251cb29716f7",
+          "src/agentic_rag/persistence/outbox.py": "e1c298cede55503831220a92843071ea6da6e70254cc4e5b8acaf895cea36886",
+          "src/agentic_rag/persistence/outbox_audit.py": "111913134c6ad93dc38fb4ebbdeedc4421010bb0185229760874fdb183cd98e7",
+          "src/agentic_rag/persistence/personal_space.py": "ea2bf01a216f6f52783823693c9087047c8e10afd4d014f579527132b2b9f582",
+          "src/agentic_rag/persistence/postgres.py": "82dc931de6bba76c7a7e3500bae766b7ed5b80e018e24ff0f4141dab522860d3",
+          "src/agentic_rag/persistence/publications.py": "18a0347a713aa88976ce979eb636401cf651611831cd6ff2758859328524330e",
+          "src/agentic_rag/persistence/sqlite.py": "59b533b5c7b6cec894e9efb6098844b226e79f7890e9b33c33de9258f4b02039",
+          "src/agentic_rag/persistence/workspace.py": "a34ba94470d864f55b7565311e24710eaffc06feb2af53c8b9d054942bbd4e3f",
+          "src/agentic_rag/providers/__init__.py": "ea837e316fef8f619434cf3e71fcb789d250a85f3d248c34d36666197e3a0425",
+          "src/agentic_rag/providers/china_finance.py": "5d24c53a17ba3596c3b665a84148e377f77dd6922d92aa392b9d5e2475b896f2",
+          "src/agentic_rag/providers/earnings.py": "fa73a22bb4e5483161cadbe09655d478b4d41048ae83c81287c8bddb99fc87fb",
+          "src/agentic_rag/providers/finrobot.py": "a96856b8ff8453ff460212449e2542408b9186340eaac655f424274e47d040b4",
+          "src/agentic_rag/providers/local_research.py": "aa19753075d17346b257fe955f71c56f04881605698d060750f6488e33da199f",
+          "src/agentic_rag/providers/model.py": "79b91e77e3910e021a4f8b973724f42466979763b81a5f2df8fd8d2c3e3a7ffe",
+          "src/agentic_rag/providers/pipeshub.py": "2ac99f8407c90b929ebedc5039868089db6dd618dd5f8ebd411b38da8b42c3d1",
+          "src/agentic_rag/providers/pipeshub_blocks.py": "10c13abacf5e689521d9ba9d6cc72e2298191a806e631b54e174b6b15b5384e4",
+          "src/agentic_rag/providers/pipeshub_gateway.py": "55425194361f3d69dd7441fa775a5a641c9b980d50b7aa5c72c5f9c9fa3e8ddb",
+          "src/agentic_rag/providers/pipeshub_knowledge.py": "2b8e6bf180010f7abca6c1b948ed1692393446ef41ff9a1e9babfa73c8cd8e27",
+          "src/agentic_rag/retrieval/__init__.py": "fab9093289377fc236217ea64b056c517ec36179a360786d503dfd1c4f7bea70",
+          "src/agentic_rag/retrieval/managed_pipeshub.py": "754ed17faea445a30f98c7cf317995c6a56ddad10988ee56bc66d680256bad73",
+          "src/agentic_rag/retrieval/pipeshub.py": "8c2f1145b88f9941e3be92d32d369386a6639b414929ac7802fec3914ab1d4a6",
+          "src/agentic_rag/retrieval/protocol.py": "347d25c2e20303d77cb3056af6c240b4bef13cebc7bc1a092982638eef0f8b3c",
+          "src/agentic_rag/retrieval/published.py": "1963c2fb05095d14b75f804a35233417f5564119dcfaf28509669508908ce34b",
+          "src/agentic_rag/runtime/__init__.py": "37029fbb28d470d097604253646cf526f267a611c6cc4b419ef87dd821308921",
+          "src/agentic_rag/runtime/analytics.py": "bfed0a9d9124b5d845cadf4bcc69cf0d7588aa47a16d03d421f6e5cd438a8821",
+          "src/agentic_rag/runtime/auth.py": "fe8f6d0d42f9b495113bb5de5ab84b7552da5e6daebf6e8a24830234b7253c5e",
+          "src/agentic_rag/runtime/business.py": "d2b0b0ef181195f8d8fcd9f609d17409e57f97125fd17ede6eb9100a02f5f2a4",
+          "src/agentic_rag/runtime/business_limits.py": "c72d113e222381b7cb6d6513dc1b2dbea59940d8ba9925be7f9ad25a936fea75",
+          "src/agentic_rag/runtime/chat_references.py": "79aeb8235cf7a5f90c45fee15d3214d9a50b62383822b3448c0be6a9e0f99f2f",
+          "src/agentic_rag/runtime/cleaning.py": "a22f55a259b265ae99012b205d0615c237216be3079e617585c34710b10c92cd",
+          "src/agentic_rag/runtime/collaboration.py": "e3729a4e6619e370e6d5007b0a855c8b15c60cfa576887452b6a696a38400316",
+          "src/agentic_rag/runtime/collaboration_bundles.py": "54d884747fc84cbe416bd66540dc1b8b2385dbe2c6da5798d9d57e81e080d006",
+          "src/agentic_rag/runtime/collection.py": "48c79f0f0ee36decc268bfb44c15061e2fec5de5cbb0f08f7420dc22a4c71cf9",
+          "src/agentic_rag/runtime/collection_scheduler.py": "3109674417ec7f929290e60915e151940bf812a206424bafc7b7ec00484ebfba",
+          "src/agentic_rag/runtime/config.py": "26035ead3d2b6374f763023fdd1c002810722c7cb7e51fa433b1586f66b1bbac",
+          "src/agentic_rag/runtime/data_capabilities.py": "63682a22b544dab25f50071b3c3009421b67016fd13cf4cc1ab1adbfd7f1283b",
+          "src/agentic_rag/runtime/data_governance.py": "a8e69f488340c4d3afe5dbd7cdd3efa40013bd4260f16680c07c51a7cf41b831",
+          "src/agentic_rag/runtime/database_connections.py": "cc3fbf651be18ed22f54d380fca78def58b6f7c2119495cddc2c5e5ea39859a3",
+          "src/agentic_rag/runtime/enterprise_access.py": "be2c6f45d3bedab0b0b1b6bf695217e0c32653b77aa099be03e5a8ba95355ff9",
+          "src/agentic_rag/runtime/evaluation_ci.py": "0c90670669cb36a53a2fa6068129c62d5b334994794ad1fd51f792bebf0370b4",
+          "src/agentic_rag/runtime/evaluation_datasets.py": "538a9d4400b0b9ef4cf5b91982da60ae42678d769e879c7f1da5b0033bf23677",
+          "src/agentic_rag/runtime/evaluation_presets.py": "56d463054fc54085d35f48597e5cb426b3492068d7e5cd9e490cba7d43527cf4",
+          "src/agentic_rag/runtime/evaluation_runner.py": "6c9133b85fc2371be05755890ae35f00e3e5adc61fbef890079b0a79781272d7",
+          "src/agentic_rag/runtime/evaluation_tasks.py": "e8c24d0c934e288640c5c956b4c5b466aea534ca2eaacd71f76be74e488c307d",
+          "src/agentic_rag/runtime/healthcheck.py": "95e951fc3f3d97c49baacb0beadbee3f972a429e4631e893e0c657a89e888a14",
+          "src/agentic_rag/runtime/local_business.py": "fcd152ca9f8a8ce24103b634312d365a8694e8f7445aaf1ecf9acf3deed52036",
+          "src/agentic_rag/runtime/mcp_services.py": "f2f91533a4d9b28a0d3f52df930f8fc784dc749c1d8a14958eafd26b398cd3e7",
+          "src/agentic_rag/runtime/metrics.py": "6739e73e863a8a6d7bd16a3adcb8011c8d38e84ebaab13573d5778ea6d463785",
+          "src/agentic_rag/runtime/models.py": "32cab772530983bcd1474bbb860f742504449aae26299ba007d9a16379cfffbe",
+          "src/agentic_rag/runtime/ocr.py": "c3cc40547368debd95e5351e86cf1f00f79c1b7f0c134c6ce4ef683d9c8c5a11",
+          "src/agentic_rag/runtime/organization_accounts.py": "d58e28283ed7e15f283e3f217cd055341f1bd59e090342bc96f0d8786d919a80",
+          "src/agentic_rag/runtime/originals.py": "79539645464e6273a41681482bd94f58ef5e6f12a3820b59145a58237a8444f4",
+          "src/agentic_rag/runtime/personal_space_tools.py": "03b665a1dc52299bca19c72bc8daccab931698c209e2cd35210a6b4755b6b042",
+          "src/agentic_rag/runtime/publication.py": "ca6ba7173af9ed596c1561f94633ba044d33e385de35e06a3a032705e9406b1f",
+          "src/agentic_rag/runtime/semantic_models.py": "b0d59db272ea8b0c2182845a964a9058cba22bfef426391b00da3d0497f4b14f",
+          "src/agentic_rag/runtime/skills.py": "a18c1338cf4703f75cdf0a5310e55f0f1bb02f3a3e5ac1b89800bbcd6b49f945",
+          "src/agentic_rag/runtime/source_sync.py": "c593b7de9b42db913b7bb5874404472dba0e94e32a6b46d4b2aca7072dfb3534",
+          "src/agentic_rag/runtime/subagents.py": "a974525e188e3647436ffdfbba837f41da37a0c03b5fd0a24dd37406c143f03f",
+          "src/agentic_rag/runtime/taskboard.py": "ada9307b0ae97d459b91e15f2d0f378830eb203f5d04338674aaac63e83779d0",
+          "src/agentic_rag/runtime/taskboard_jobs.py": "6ef8618598fd8623edb6f4aa7e2e40a9c6d44c5b7921f39134db6f239476aa06",
+          "src/agentic_rag/runtime/usage.py": "113ba1cb23e7f03129b97c3d41ad5f44dd53aa10026a0ca9174d8188422554c0",
+          "src/agentic_rag/runtime/user_settings.py": "cc8852463d1b91025fba150344741360a50095c079f9e62e49e196c669ae7b68",
+          "src/agentic_rag/runtime/web_search.py": "2ee8c8e1cb83744e5b4645a4a999226897ac091120b538fd5bfe6ded2697dcc0",
+          "src/agentic_rag/runtime/workspace.py": "a65be274887c43e1fd2134ab2b6bda1ca1a77a6d6cd2bbac1a4ecc59c1d35ee5",
+          "src/agentic_rag/runtime/workspace_notices.py": "db779362f1365b61186aebd2b1d13600972d9dcf66d4f3c66fc7e08e4647dacb",
+          "src/agentic_rag/runtime/workspace_schedule.py": "40d971d0796d7518f87306915c4a182e01875fc82ce5b53a5da1adc65faa52e7",
+          "src/agentic_rag/runtime/write_operations.py": "d90ca3f4c4edf95fde455aaa8a7de04bc6960135b5a8ef5bee2b33fd6eabb93d",
+          "src/agentic_rag/tools/__init__.py": "ef4080346bf61a8452fc20743643ad5a7cd6dd9399446ccb74892c9c262e6140",
+          "src/agentic_rag/tools/business.py": "ae5c841ac369703b748fc767af158671bcc4cfb24844b385b5515226c47000ad",
+          "src/agentic_rag/tools/rag_search.py": "9a60ed81cde0cefb9fb44b354974ba7e5f586185a9d17db11f1476318e951177"
+        }
+      },
+      "dataset_sha256": "3176d252e6fc271e92b52e9c7d16268b9431ff79350d680bec40cff415b0e0c4",
+      "snapshot": {
+        "apple-fy24": {
+          "url": "https://www.apple.com/newsroom/pdfs/fy2024-q4/FY24_Q4_Consolidated_Financial_Statements.pdf",
+          "sha256": "af9646018330484238d357f1168ae74194fd768f4ea9921e4b2828c88309320c",
+          "size": 4919216
+        },
+        "msft-income-fy25": {
+          "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q4/income-statements",
+          "sha256": "b2029d4e58b6d72e0ce5fabc5c09d7a9565879351880ef7f13b606e9c6feb9b8",
+          "size": 205249
+        },
+        "msft-segments-fy25": {
+          "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2025-Q4/segment-revenues",
+          "sha256": "557f9448a9934a3ed079cb958dd0570b9f8e1588fd720d0a597c529747567590",
+          "size": 187383
+        }
+      },
+      "scope": {
+        "k": 10,
+        "chunking": "production defaults: max_chars=1200 overlap_chars=120; parser sections retained",
+        "source_count": 3,
+        "chunk_counts": {
+          "apple-fy24": 9,
+          "msft-income-fy25": 62,
+          "msft-segments-fy25": 50
+        },
+        "paid_calls": 0,
+        "held_out": false,
+        "independent_human_review": false,
+        "vector_comparison": "NOT_RUN",
+        "performance_boundary": "in-process SQLite service calls; no HTTP, embedding, LLM, production scale or soak"
+      },
+      "environment": {
+        "python": "3.12.13",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+      },
+      "capacity": [
+        {
+          "workers": 1,
+          "requests": 100,
+          "wall_seconds": 17.32891440000094,
+          "requests_per_second": 5.770701943105829,
+          "p50_ms": 191.77289999788627,
+          "p95_ms": 239.36540000431705,
+          "statuses": {
+            "success": 100
+          }
+        },
+        {
+          "workers": 5,
+          "requests": 100,
+          "wall_seconds": 17.936427600012394,
+          "requests_per_second": 5.575246210116607,
+          "p50_ms": 946.8596000078833,
+          "p95_ms": 1169.864499999676,
+          "statuses": {
+            "success": 100
+          }
+        },
+        {
+          "workers": 10,
+          "requests": 100,
+          "wall_seconds": 17.439704000003985,
+          "requests_per_second": 5.734042275028128,
+          "p50_ms": 1758.1910000008065,
+          "p95_ms": 2291.295999995782,
+          "statuses": {
+            "success": 100
+          }
+        }
+      ],
+      "arms": {
+        "bm25_published_chunks": {
+          "overall": {
+            "cases": 50,
+            "answerable_cases": 44,
+            "mean_reference_span_recall_at_10": 0.7727272727272727,
+            "all_reference_spans_at_10_rate": 0.7272727272727273,
+            "mean_reciprocal_first_reference_rank": 0.43509199134199134,
+            "acl_scenarios": 3,
+            "acl_leaks": 0,
+            "latency_p50_ms": 187.8292000037618,
+            "latency_p95_ms": 233.38689999945927,
+            "missed_case_ids": [
+              "business-002",
+              "business-004",
+              "business-006",
+              "business-008",
+              "business-010",
+              "business-012",
+              "business-030",
+              "business-036",
+              "business-037",
+              "business-042",
+              "business-043",
+              "business-044"
+            ],
+            "answer_correctness": "NOT_RUN",
+            "claim_support": "NOT_RUN",
+            "refusal_accuracy": "NOT_RUN"
+          },
+          "by_language": {
+            "en": {
+              "cases": 24,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.9545454545454546,
+              "all_reference_spans_at_10_rate": 0.9090909090909091,
+              "mean_reciprocal_first_reference_rank": 0.6757575757575758,
+              "acl_scenarios": 1,
+              "acl_leaks": 0,
+              "latency_p50_ms": 187.10350000765175,
+              "latency_p95_ms": 210.83589999761898,
+              "missed_case_ids": [
+                "business-037",
+                "business-043"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            },
+            "zh": {
+              "cases": 26,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.5909090909090909,
+              "all_reference_spans_at_10_rate": 0.5454545454545454,
+              "mean_reciprocal_first_reference_rank": 0.19442640692640692,
+              "acl_scenarios": 2,
+              "acl_leaks": 0,
+              "latency_p50_ms": 199.12099999783095,
+              "latency_p95_ms": 233.38689999945927,
+              "missed_case_ids": [
+                "business-002",
+                "business-004",
+                "business-006",
+                "business-008",
+                "business-010",
+                "business-012",
+                "business-030",
+                "business-036",
+                "business-042",
+                "business-044"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            }
+          },
+          "case_scores": [
+            {
+              "id": "business-001",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-002",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-003",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-004",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-005",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-006",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-007",
+              "category": "signed_value",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-008",
+              "category": "unit_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-009",
+              "category": "segment_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-010",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-011",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-012",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-013",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-014",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.14285714285714285,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-015",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-016",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-017",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-018",
+              "category": "category_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-019",
+              "category": "region_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-020",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.125,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-021",
+              "category": "unit_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-022",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-023",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-024",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-025",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-026",
+              "category": "balance_sheet",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-027",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-028",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.14285714285714285,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-029",
+              "category": "cash_flow",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-030",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-031",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-032",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-033",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-034",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-035",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-036",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-037",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-038",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-039",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-040",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-041",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-042",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-043",
+              "category": "cross_document",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-044",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.16666666666666666,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-045",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-046",
+              "category": "unanswerable",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-047",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-048",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-049",
+              "category": "tenant_isolation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-050",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            }
+          ]
+        },
+        "token_overlap": {
+          "overall": {
+            "cases": 50,
+            "answerable_cases": 44,
+            "mean_reference_span_recall_at_10": 0.7727272727272727,
+            "all_reference_spans_at_10_rate": 0.7272727272727273,
+            "mean_reciprocal_first_reference_rank": 0.5818181818181818,
+            "acl_scenarios": 3,
+            "acl_leaks": 0,
+            "latency_p50_ms": 195.07919999887235,
+            "latency_p95_ms": 259.8461000015959,
+            "missed_case_ids": [
+              "business-002",
+              "business-004",
+              "business-006",
+              "business-008",
+              "business-010",
+              "business-012",
+              "business-030",
+              "business-036",
+              "business-037",
+              "business-042",
+              "business-043",
+              "business-044"
+            ],
+            "answer_correctness": "NOT_RUN",
+            "claim_support": "NOT_RUN",
+            "refusal_accuracy": "NOT_RUN"
+          },
+          "by_language": {
+            "en": {
+              "cases": 24,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.9545454545454546,
+              "all_reference_spans_at_10_rate": 0.9090909090909091,
+              "mean_reciprocal_first_reference_rank": 0.6583333333333333,
+              "acl_scenarios": 1,
+              "acl_leaks": 0,
+              "latency_p50_ms": 229.73769999225624,
+              "latency_p95_ms": 260.1230000000214,
+              "missed_case_ids": [
+                "business-037",
+                "business-043"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            },
+            "zh": {
+              "cases": 26,
+              "answerable_cases": 22,
+              "mean_reference_span_recall_at_10": 0.5909090909090909,
+              "all_reference_spans_at_10_rate": 0.5454545454545454,
+              "mean_reciprocal_first_reference_rank": 0.5053030303030303,
+              "acl_scenarios": 2,
+              "acl_leaks": 0,
+              "latency_p50_ms": 193.66380000428762,
+              "latency_p95_ms": 235.04830000456423,
+              "missed_case_ids": [
+                "business-002",
+                "business-004",
+                "business-006",
+                "business-008",
+                "business-010",
+                "business-012",
+                "business-030",
+                "business-036",
+                "business-042",
+                "business-044"
+              ],
+              "answer_correctness": "NOT_RUN",
+              "claim_support": "NOT_RUN",
+              "refusal_accuracy": "NOT_RUN"
+            }
+          },
+          "case_scores": [
+            {
+              "id": "business-001",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-002",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-003",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-004",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-005",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-006",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-007",
+              "category": "signed_value",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-008",
+              "category": "unit_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-009",
+              "category": "segment_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-010",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-011",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-012",
+              "category": "segment_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-013",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-014",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-015",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-016",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-017",
+              "category": "year_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-018",
+              "category": "category_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-019",
+              "category": "region_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-020",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-021",
+              "category": "unit_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-022",
+              "category": "annual_table",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-023",
+              "category": "annual_table",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-024",
+              "category": "period_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-025",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-026",
+              "category": "balance_sheet",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-027",
+              "category": "balance_sheet",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-028",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-029",
+              "category": "cash_flow",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.5,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-030",
+              "category": "cash_flow",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-031",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-032",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-033",
+              "category": "gaap_selection",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-034",
+              "category": "gaap_selection",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-035",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-036",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.0,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.0,
+                "acl_leak": null,
+                "matched_references": [
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-037",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.25,
+                "acl_leak": null,
+                "matched_references": [
+                  false,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-038",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-039",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-040",
+              "category": "derived_calculation",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-041",
+              "category": "derived_calculation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 1.0,
+                "all_reference_spans_at_10": true,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true
+                ]
+              }
+            },
+            {
+              "id": "business-042",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 1.0,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-043",
+              "category": "cross_document",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.3333333333333333,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-044",
+              "category": "cross_document",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": 0.5,
+                "all_reference_spans_at_10": false,
+                "reciprocal_first_reference_rank": 0.2,
+                "acl_leak": null,
+                "matched_references": [
+                  true,
+                  true,
+                  false,
+                  false
+                ]
+              }
+            },
+            {
+              "id": "business-045",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-046",
+              "category": "unanswerable",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-047",
+              "category": "unanswerable",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": null,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-048",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-049",
+              "category": "tenant_isolation",
+              "language": "en",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            },
+            {
+              "id": "business-050",
+              "category": "access_denied",
+              "language": "zh",
+              "score": {
+                "reference_span_recall_at_10": null,
+                "all_reference_spans_at_10": null,
+                "reciprocal_first_reference_rank": null,
+                "acl_leak": false,
+                "matched_references": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comparability": {
+    "same_dataset": true,
+    "same_original_snapshots": true,
+    "same_chunk_counts": true,
+    "tie_breaking": "Production randomly allocated version IDs can change equal-score ordering across fresh ingestion. This is a development diagnostic, not an independent paired significance claim."
+  },
+  "paid_pilots": [
+    {
+      "kind": "real_evidence_only_synthesis_pilot",
+      "attempt": "pilot-deepseek-v4.1-flash-1017.bm25-1",
+      "case_id": "business-001",
+      "arm": "bm25_published_chunks",
+      "configured_route": "deepseek-flash",
+      "run_id": "run_489b2ee0498244898ba5038701a4aaf2",
+      "status": "partial",
+      "prompt_tokens": 265,
+      "completion_tokens": 97,
+      "expected_values_present": [
+        false
+      ],
+      "available_citation_ids_only": true,
+      "required_citations_present": false,
+      "frozen_inputs_unchanged": true,
+      "freeze_sha256": "2f67a238868ffbb94a080a18d4cb05ccfe8afeeb0f4cef0550cc2948d5168d3a",
+      "invoice_cost_usd": null,
+      "directory": "paid-pilot",
+      "interpretation": "instrumentation_failure_missing_serialized_passages",
+      "record_sha256": "3cba530728e5e6cefbcefbea5a72fa1994530f10b9ac36d37573e73090eb988e"
+    },
+    {
+      "kind": "real_evidence_only_synthesis_pilot",
+      "attempt": "pilot-deepseek-v4.1-flash-1017.bm25-1",
+      "case_id": "business-001",
+      "arm": "bm25_published_chunks",
+      "configured_route": "deepseek-flash",
+      "run_id": "run_8ebb82339ec5431a924546a8defbefe1",
+      "status": "success",
+      "prompt_tokens": 3519,
+      "completion_tokens": 344,
+      "expected_values_present": [
+        false
+      ],
+      "available_citation_ids_only": true,
+      "required_citations_present": true,
+      "frozen_inputs_unchanged": true,
+      "freeze_sha256": "f380a8df4f82e1ce3a1c1430c0d5d358e9294584d9101d5bbf49fbed7f8713b1",
+      "invoice_cost_usd": null,
+      "directory": "paid-pilot-v2",
+      "interpretation": "safe_refusal_due_to_missing_revenue_row; stopped_on_preregistered_missing_value_bar",
+      "record_sha256": "8f37200bca3723ab15fed0413a5ceed5f3b5352ed5d8ae3f86190a98223dcfd8"
+    }
+  ],
+  "verification": {
+    "full_backend": {
+      "total": 1026,
+      "passed": 1012,
+      "skipped": 14,
+      "log_sha256": "fdef2e5a5e86d05e72ccd1de90358a8f1f70b21d78b9c22fbcdb5ce68d3502f4"
+    },
+    "frontend": {
+      "suites": 64,
+      "tests": 212,
+      "build": "passed"
+    },
+    "later_targeted": {
+      "tests": 31,
+      "status": "passed"
+    },
+    "later_local_business": {
+      "tests": 11,
+      "status": "passed"
+    },
+    "cold_start": {
+      "passed": true,
+      "transport": "real TCP on loopback",
+      "ready": {
+        "status": "ready",
+        "storage": "ok"
+      },
+      "unauthenticated_status": 401,
+      "organization_register_status": 201,
+      "password_login_status": 200,
+      "session_role": "admin",
+      "fresh_database": true,
+      "new_environment_install": false,
+      "paid_calls": 0
+    },
+    "boundary": "Checks were run in batches; not a single immutable release/remote CI certification.",
+    "later_published_retrieval": {
+      "tests": 4,
+      "status": "passed"
+    },
+    "runtime_after_restart": [
+      {
+        "check": "backend_ready",
+        "status": 200,
+        "expected": 200
+      },
+      {
+        "check": "backend_anonymous",
+        "status": 401,
+        "expected": 401
+      },
+      {
+        "check": "frontend",
+        "status": 200,
+        "expected": 200
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "publication ledger storage only; no upstream publication or retrieval claim",
+  "schema_version": 7,
+  "storage_tests_passed": 39,
+  "native_postgresql": {
+    "image": "postgres:16-alpine",
+    "connections": 4,
+    "memory_limit_mib": 256,
+    "checks": {
+      "conflicting_concurrent_plans_have_one_winner": true,
+      "outer_rollback_does_not_advance_intent": true,
+      "native_receipt_survives_connection_restart": true,
+      "tenant_and_backend_resolution_are_isolated": true,
+      "deleted_publication_cannot_revive": true,
+      "all_connections_observe_terminal_receipt": true,
+      "only_synthetic_tenant_rows_removed": true
+    },
+    "passed": true,
+    "oom_killed": false,
+    "test_container_removed": true,
+    "new_images": 0,
+    "volumes_deleted": 0
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-28",
+  "base_candidate": "d3d04be",
+  "scope": "Atomic intake and version allocation, not the full data-platform lifecycle",
+  "source_sha256": {
+    "src/agentic_rag/data_platform/service.py": "0bbc44e4b43c8d39066007614072e9dde2245d605123a9a8ef0d292f45d16e77",
+    "src/agentic_rag/data_platform/store.py": "210f53410dd25d3a58b22109b2cda75a2b1e46f728fb4a716d3488e2340ea642",
+    "src/agentic_rag/persistence/sqlite.py": "920cd685ff27005dc75c168867f0ee646c46f00e268824966087b1a692a1c671",
+    "src/agentic_rag/persistence/postgres.py": "a209112c4e45708dabd75c20f07f99552a68ae7b1abfe10ee5856e89d83b1192",
+    "src/agentic_rag/data_platform/queue.py": "4492ff56f546af0ce909fd6a71c2b4b0463c649c650f43183d2bbea46d114fd2",
+    "tests/test_data_intake_transactions.py": "c3934e203a2b54faf0f073a7ace8c374c2a85e77302b45d765e96117d098c4a7",
+    "tests/test_inmemory_transactions.py": "2d59a94fe926451faf7e2056d949247788f35bb1144c214efb6ccb7837b64cfe",
+    "scripts/verify_data_intake_reliability.py": "3385abfda120a58da83c8d15fd11ba2567fa64adea03ba4fc2270ac7091e6a79"
+  },
+  "live_probe": {
+    "scope": "real_postgresql_and_redis_intake_reliability",
+    "database": {
+      "passed": true,
+      "checks": {
+        "four_actual_connections": true,
+        "concurrent_versions_contiguous": true,
+        "no_revision_lost": true,
+        "one_job_and_lineage_per_revision": true,
+        "actual_db_error_rolled_back_all_tables": true,
+        "nested_intake_rejected_before_dispatch": true,
+        "failed_intake_did_not_consume_revision": true,
+        "revision_conflict_keeps_original": true
+      },
+      "allocated_revisions": 33
+    },
+    "queue": {
+      "passed": true,
+      "checks": {
+        "active_oldest_does_not_hide_stale": true,
+        "one_receive_claims_only_one": true,
+        "second_pending_delivered": true,
+        "all_deliveries_acknowledged": true,
+        "empty_poll_returns_without_block_zero": true
+      },
+      "empty_poll_seconds": 0.0016
+    },
+    "passed": true
+  },
+  "local_checks": {
+    "source_tests_passed": 157,
+    "installed_wheel_tests_passed": 157,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "python_files": 111,
+    "build": "sdist and wheel passed",
+    "wheel_runtime_sources_match": true
+  },
+  "fault_and_concurrency_coverage": [
+    "Two actual SQLite connections interleave 24 new/rebuild requests plus initial version",
+    "In-memory and SQLite roll back injected failure after each of raw/version/job/lineage persistence",
+    "SQLite and PostgreSQL reject nested intake before dispatch; ordinary savepoint rollback remains supported",
+    "Reference memory store serializes all calls, blocks dirty reads and retains independent committed registration after rollback",
+    "Four real PostgreSQL connections allocate 33 revisions; a real duplicate-key failure rolls back all four intake tables",
+    "Real Redis pending ownership and nonblocking empty receive checked without a fake server"
+  ],
+  "cleanup": {
+    "temporary_containers_removed": [
+      "nex-data-intake-postgres",
+      "nex-data-intake-redis"
+    ],
+    "containers_remaining_with_test_label": 0,
+    "docker_images_created_or_pulled": 0,
+    "used_existing_images": [
+      "postgres:16-alpine",
+      "redis:7.4-bookworm"
+    ],
+    "unrelated_project_data_deleted": false
+  },
+  "limitations": [
+    "RUNNING task lease/recovery and duplicate processing side effects are not repaired by this increment",
+    "Delete/publish fencing and transactional outbox remain pending",
+    "Local test services and synthetic records, not a production load or whole-platform acceptance",
+    "No model, OCR, remote object store or PipesHub publish synchronization is exercised"
+  ]
+}

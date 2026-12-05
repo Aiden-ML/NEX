@@ -1,0 +1,2715 @@
+{
+  "MIT": [
+    {
+      "name": "@alloc/quick-lru",
+      "versions": ["5.3.0"],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/aleclarson/quick-lru#readme",
+      "description": "Simple “Least Recently Used” (LRU) cache"
+    },
+    {
+      "name": "@babel/code-frame",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-code-frame",
+      "description": "Generate errors that contain a code frame that point to source locations."
+    },
+    {
+      "name": "@babel/compat-data",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://github.com/babel/babel#readme",
+      "description": "The compat-data to determine required Babel plugins"
+    },
+    {
+      "name": "@babel/core",
+      "versions": ["7.29.13"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-core",
+      "description": "Babel compiler core."
+    },
+    {
+      "name": "@babel/generator",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-generator",
+      "description": "Turns an AST into code."
+    },
+    {
+      "name": "@babel/helper-compilation-targets",
+      "versions": ["7.29.13"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://github.com/babel/babel#readme",
+      "description": "Helper functions on Babel compilation targets"
+    },
+    {
+      "name": "@babel/helper-globals",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://github.com/babel/babel#readme",
+      "description": "A collection of JavaScript globals for Babel internal usage"
+    },
+    {
+      "name": "@babel/helper-module-imports",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-helper-module-imports",
+      "description": "Babel helper functions for inserting module loads"
+    },
+    {
+      "name": "@babel/helper-module-transforms",
+      "versions": ["7.29.14"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-helper-module-transforms",
+      "description": "Babel helper functions for implementing ES6 module transformations"
+    },
+    {
+      "name": "@babel/helper-string-parser",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-helper-string-parser",
+      "description": "A utility package to parse strings"
+    },
+    {
+      "name": "@babel/helper-validator-identifier",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://github.com/babel/babel#readme",
+      "description": "Validate identifier/keywords name"
+    },
+    {
+      "name": "@babel/helper-validator-option",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://github.com/babel/babel#readme",
+      "description": "Validate plugin/preset options"
+    },
+    {
+      "name": "@babel/helpers",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-helpers",
+      "description": "Collection of helper functions used by Babel transforms."
+    },
+    {
+      "name": "@babel/parser",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-parser",
+      "description": "A JavaScript parser"
+    },
+    {
+      "name": "@babel/runtime",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-runtime",
+      "description": "babel's modular runtime helpers"
+    },
+    {
+      "name": "@babel/template",
+      "versions": ["7.29.7"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-template",
+      "description": "Generate an AST from a string template."
+    },
+    {
+      "name": "@babel/traverse",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-traverse",
+      "description": "The Babel Traverse module maintains the overall tree state, and is responsible for replacing, removing, and adding nodes"
+    },
+    {
+      "name": "@babel/types",
+      "versions": ["7.29.15"],
+      "license": "MIT",
+      "author": "The Babel Team",
+      "homepage": "https://babel.dev/docs/en/next/babel-types",
+      "description": "Babel Types is a Lodash-esque utility library for AST nodes"
+    },
+    {
+      "name": "@codemirror/autocomplete",
+      "versions": ["6.20.4"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Autocompletion for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/commands",
+      "versions": ["6.11.1"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Collection of editing commands for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lang-css",
+      "versions": ["6.3.1"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/codemirror/lang-css#readme",
+      "description": "CSS language support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lang-html",
+      "versions": ["6.4.12"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "HTML language support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lang-javascript",
+      "versions": ["6.2.5"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/codemirror/lang-javascript#readme",
+      "description": "JavaScript language support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lang-json",
+      "versions": ["6.0.2"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/codemirror/lang-json#readme",
+      "description": "JSON language support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lang-markdown",
+      "versions": ["6.5.2"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Markdown language support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lang-python",
+      "versions": ["6.2.1"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/codemirror/lang-python#readme",
+      "description": "Python language support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/language",
+      "versions": ["6.13.1"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Language support infrastructure for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/lint",
+      "versions": ["6.9.8"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Linting support for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/search",
+      "versions": ["6.7.2"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Search functionality for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/state",
+      "versions": ["6.7.6"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Editor state data structures for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/streamparser",
+      "versions": ["6.0.0"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Types for CodeMirror-5-style stream parsers"
+    },
+    {
+      "name": "@codemirror/theme-one-dark",
+      "versions": ["6.1.3"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/codemirror/theme-one-dark#readme",
+      "description": "One Dark theme for the CodeMirror code editor"
+    },
+    {
+      "name": "@codemirror/view",
+      "versions": ["6.43.15"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "DOM view component for the CodeMirror code editor"
+    },
+    {
+      "name": "@date-fns/tz",
+      "versions": ["1.5.0"],
+      "license": "MIT",
+      "author": "Sasha Koss",
+      "homepage": "https://github.com/date-fns/date-fns#readme",
+      "description": "date-fns timezone utils"
+    },
+    {
+      "name": "@discoveryjs/json-ext",
+      "versions": ["0.5.7"],
+      "license": "MIT",
+      "author": "Roman Dvornov",
+      "homepage": "https://github.com/discoveryjs/json-ext#readme",
+      "description": "A set of utilities that extend the use of JSON"
+    },
+    {
+      "name": "@dnd-kit/accessibility",
+      "versions": ["3.1.1"],
+      "license": "MIT",
+      "author": "Claudéric Demers",
+      "homepage": "https://github.com/clauderic/dnd-kit#readme",
+      "description": "A generic toolkit to help with accessibility"
+    },
+    {
+      "name": "@dnd-kit/core",
+      "versions": ["6.3.1"],
+      "license": "MIT",
+      "author": "Claudéric Demers",
+      "homepage": "https://github.com/clauderic/dnd-kit#readme",
+      "description": "dnd kit – a lightweight React library for building performant and accessible drag and drop experiences"
+    },
+    {
+      "name": "@dnd-kit/utilities",
+      "versions": ["3.2.2"],
+      "license": "MIT",
+      "author": "Claudéric Demers",
+      "homepage": "https://github.com/clauderic/dnd-kit#readme",
+      "description": "Internal utilities to bee shared between `@dnd-kit` packages"
+    },
+    {
+      "name": "@floating-ui/core",
+      "versions": ["1.8.0"],
+      "license": "MIT",
+      "author": "atomiks",
+      "homepage": "https://floating-ui.com",
+      "description": "Positioning library for floating elements: tooltips, popovers, dropdowns, and more"
+    },
+    {
+      "name": "@floating-ui/dom",
+      "versions": ["1.8.0"],
+      "license": "MIT",
+      "author": "atomiks",
+      "homepage": "https://floating-ui.com",
+      "description": "Floating UI for the web"
+    },
+    {
+      "name": "@floating-ui/react-dom",
+      "versions": ["2.1.9"],
+      "license": "MIT",
+      "author": "atomiks",
+      "homepage": "https://floating-ui.com/docs/react-dom",
+      "description": "Floating UI for React DOM"
+    },
+    {
+      "name": "@floating-ui/utils",
+      "versions": ["0.2.12"],
+      "license": "MIT",
+      "author": "atomiks",
+      "homepage": "https://floating-ui.com",
+      "description": "Utilities for Floating UI"
+    },
+    {
+      "name": "@fullcalendar/core",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "author": "Adam Shaw",
+      "homepage": "https://fullcalendar.io",
+      "description": "FullCalendar v6 core package (v7 is current: install your framework's v7 package and import plugins from it, e.g. @fullcalendar/react/daygrid). FullCalendar core package for rendering a calendar"
+    },
+    {
+      "name": "@fullcalendar/daygrid",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "author": "Adam Shaw",
+      "homepage": "https://fullcalendar.io/docs/month-view",
+      "description": "FullCalendar v6 only (in v7, this plugin is built into each framework package, e.g. @fullcalendar/react/daygrid). Display events on a month view or \"day grid\" view"
+    },
+    {
+      "name": "@fullcalendar/interaction",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "author": "Adam Shaw",
+      "homepage": "https://fullcalendar.io/docs/editable",
+      "description": "FullCalendar v6 only (in v7, this plugin is built into each framework package, e.g. @fullcalendar/react/interaction). Calendar functionality for event drag-n-drop, event resizing, date clicking, and date selecting"
+    },
+    {
+      "name": "@fullcalendar/list",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "author": "Adam Shaw",
+      "homepage": "https://fullcalendar.io/docs/list-view",
+      "description": "FullCalendar v6 only (in v7, this plugin is built into each framework package, e.g. @fullcalendar/react/list). Display events on a calendar view that looks like a bulleted list"
+    },
+    {
+      "name": "@fullcalendar/multimonth",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "author": "Adam Shaw",
+      "homepage": "https://fullcalendar.io/docs/multimonth-grid",
+      "description": "FullCalendar v6 only (in v7, this plugin is built into each framework package, e.g. @fullcalendar/react/multimonth). Display a sequence or grid of multiple months"
+    },
+    {
+      "name": "@fullcalendar/react",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "homepage": "https://fullcalendar.io/docs/react",
+      "description": "The official React Component for FullCalendar"
+    },
+    {
+      "name": "@fullcalendar/timegrid",
+      "versions": ["6.1.22"],
+      "license": "MIT",
+      "author": "Adam Shaw",
+      "homepage": "https://fullcalendar.io/docs/timegrid-view",
+      "description": "FullCalendar v6 only (in v7, this plugin is built into each framework package, e.g. @fullcalendar/react/timegrid). Display events on time slots"
+    },
+    {
+      "name": "@img/colour",
+      "versions": ["1.1.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/lovell/colour#readme",
+      "description": "The ESM-only 'color' package made compatible for use with CommonJS runtimes"
+    },
+    {
+      "name": "@jridgewell/gen-mapping",
+      "versions": ["0.3.13"],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping",
+      "description": "Generate source maps"
+    },
+    {
+      "name": "@jridgewell/remapping",
+      "versions": ["2.3.5"],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping",
+      "description": "Remap sequential sourcemaps through transformations to point at the original source code"
+    },
+    {
+      "name": "@jridgewell/resolve-uri",
+      "versions": ["3.1.3"],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/resolve-uri#readme",
+      "description": "Resolve a URI relative to an optional base URI"
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "versions": ["1.6.0"],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec",
+      "description": "Encode/decode sourcemap mappings"
+    },
+    {
+      "name": "@jridgewell/trace-mapping",
+      "versions": ["0.3.31"],
+      "license": "MIT",
+      "author": "Justin Ridgewell",
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping",
+      "description": "Trace the original position through a source map"
+    },
+    {
+      "name": "@lezer/common",
+      "versions": ["1.5.6"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Syntax tree data structure and parser interfaces for the lezer parser"
+    },
+    {
+      "name": "@lezer/css",
+      "versions": ["1.3.9"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "lezer-based CSS grammar"
+    },
+    {
+      "name": "@lezer/highlight",
+      "versions": ["1.2.5"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Highlighting system for Lezer parse trees"
+    },
+    {
+      "name": "@lezer/html",
+      "versions": ["1.3.13"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/lezer-parser/html#readme",
+      "description": "lezer-based HTML grammar"
+    },
+    {
+      "name": "@lezer/javascript",
+      "versions": ["1.5.6"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "lezer-based JavaScript grammar"
+    },
+    {
+      "name": "@lezer/json",
+      "versions": ["1.0.3"],
+      "license": "MIT",
+      "author": "Arun Srinivasan",
+      "homepage": "https://github.com/lezer-parser/json#readme",
+      "description": "lezer-based JSON grammar"
+    },
+    {
+      "name": "@lezer/lr",
+      "versions": ["1.4.12"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Incremental parser"
+    },
+    {
+      "name": "@lezer/markdown",
+      "versions": ["1.8.1"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Incremental Markdown parser that consumes and emits Lezer trees"
+    },
+    {
+      "name": "@lezer/python",
+      "versions": ["1.1.19"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "description": "Lezer-based Python grammar"
+    },
+    {
+      "name": "@marijn/find-cluster-break",
+      "versions": ["1.0.4"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://code.haverbeke.berlin/marijn/find-cluster-break",
+      "description": "Find the position of grapheme cluster breaks in a string"
+    },
+    {
+      "name": "@next/bundle-analyzer",
+      "versions": ["16.4.6"],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel/next.js#readme"
+    },
+    {
+      "name": "@next/env",
+      "versions": ["16.4.6"],
+      "license": "MIT",
+      "author": "Next.js Team",
+      "homepage": "https://github.com/vercel/next.js#readme",
+      "description": "Next.js dotenv file loading"
+    },
+    {
+      "name": "@next/swc-win32-x64-msvc",
+      "versions": ["16.4.6"],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel/next.js#readme"
+    },
+    {
+      "name": "@polka/url",
+      "versions": ["1.0.0-next.29"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/polka#readme",
+      "description": "Super fast, memoized `req.url` parser"
+    },
+    {
+      "name": "@radix-ui/number",
+      "versions": ["1.1.3"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/primitive",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-accessible-icon",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-accordion",
+      "versions": ["1.3.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-alert-dialog",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-arrow",
+      "versions": ["1.1.17"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-aspect-ratio",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-avatar",
+      "versions": ["1.3.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-checkbox",
+      "versions": ["1.4.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-collapsible",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-collection",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-compose-refs",
+      "versions": ["1.1.5"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-context",
+      "versions": ["1.3.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-context-menu",
+      "versions": ["2.4.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "versions": ["1.3.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-direction",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-dismissable-layer",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-dropdown-menu",
+      "versions": ["2.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-focus-guards",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-focus-scope",
+      "versions": ["1.3.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-form",
+      "versions": ["0.3.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-hover-card",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-id",
+      "versions": ["1.1.4"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-label",
+      "versions": ["2.1.17"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-menu",
+      "versions": ["2.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-menubar",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-navigation-menu",
+      "versions": ["1.4.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-one-time-password-field",
+      "versions": ["0.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-password-toggle-field",
+      "versions": ["0.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-popover",
+      "versions": ["1.3.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-popper",
+      "versions": ["1.4.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-portal",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-presence",
+      "versions": ["1.1.11"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-primitive",
+      "versions": ["2.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-progress",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-radio-group",
+      "versions": ["1.5.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-roving-focus",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-scroll-area",
+      "versions": ["1.4.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-select",
+      "versions": ["2.4.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-separator",
+      "versions": ["1.2.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-slider",
+      "versions": ["1.6.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "versions": ["1.5.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-switch",
+      "versions": ["1.4.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-tabs",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-toast",
+      "versions": ["1.3.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-toggle",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-toggle-group",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-toolbar",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-tooltip",
+      "versions": ["1.4.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-callback-ref",
+      "versions": ["1.1.5"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-controllable-state",
+      "versions": ["1.3.0"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-effect-event",
+      "versions": ["0.0.5"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-escape-keydown",
+      "versions": ["1.1.6"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-is-hydrated",
+      "versions": ["0.1.3"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-layout-effect",
+      "versions": ["1.1.4"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-previous",
+      "versions": ["1.1.4"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-rect",
+      "versions": ["1.1.4"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-use-size",
+      "versions": ["1.1.5"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/react-visually-hidden",
+      "versions": ["1.2.13"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@radix-ui/rect",
+      "versions": ["1.1.3"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "@reduxjs/toolkit",
+      "versions": ["2.15.0"],
+      "license": "MIT",
+      "author": "Mark Erikson",
+      "homepage": "https://redux-toolkit.js.org",
+      "description": "The official, opinionated, batteries-included toolset for efficient Redux development"
+    },
+    {
+      "name": "@standard-schema/spec",
+      "versions": ["1.1.0"],
+      "license": "MIT",
+      "author": "Colin McDonnell",
+      "homepage": "https://standardschema.dev",
+      "description": "A family of specs for interoperable TypeScript"
+    },
+    {
+      "name": "@standard-schema/utils",
+      "versions": ["0.3.0"],
+      "license": "MIT",
+      "author": "Fabian Hiller",
+      "homepage": "https://github.com/standard-schema/standard-schema#readme",
+      "description": "The official runtime utils for Standard Schema"
+    },
+    {
+      "name": "@tailwindcss/node",
+      "versions": ["4.3.5"],
+      "license": "MIT",
+      "homepage": "https://tailwindcss.com",
+      "description": "A utility-first CSS framework for rapidly building custom user interfaces."
+    },
+    {
+      "name": "@tailwindcss/oxide",
+      "versions": ["4.3.5"],
+      "license": "MIT",
+      "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
+    },
+    {
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "versions": ["4.3.5"],
+      "license": "MIT",
+      "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
+    },
+    {
+      "name": "@tailwindcss/oxide-win32-x64-msvc",
+      "versions": ["4.3.5"],
+      "license": "MIT",
+      "homepage": "https://github.com/tailwindlabs/tailwindcss#readme"
+    },
+    {
+      "name": "@tailwindcss/postcss",
+      "versions": ["4.3.5"],
+      "license": "MIT",
+      "homepage": "https://tailwindcss.com",
+      "description": "PostCSS plugin for Tailwind CSS, a utility-first CSS framework for rapidly building custom user interfaces"
+    },
+    {
+      "name": "@tanstack/react-table",
+      "versions": ["8.21.3"],
+      "license": "MIT",
+      "author": "Tanner Linsley",
+      "homepage": "https://tanstack.com/table",
+      "description": "Headless UI for building powerful tables & datagrids for React."
+    },
+    {
+      "name": "@tanstack/table-core",
+      "versions": ["8.21.3"],
+      "license": "MIT",
+      "author": "Tanner Linsley",
+      "homepage": "https://tanstack.com/table",
+      "description": "Headless UI for building powerful tables & datagrids for TS/JS."
+    },
+    {
+      "name": "@types/d3-array",
+      "versions": ["3.2.2"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-array",
+      "description": "TypeScript definitions for d3-array"
+    },
+    {
+      "name": "@types/d3-color",
+      "versions": ["3.1.3"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-color",
+      "description": "TypeScript definitions for d3-color"
+    },
+    {
+      "name": "@types/d3-ease",
+      "versions": ["3.0.2"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-ease",
+      "description": "TypeScript definitions for d3-ease"
+    },
+    {
+      "name": "@types/d3-interpolate",
+      "versions": ["3.0.4"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-interpolate",
+      "description": "TypeScript definitions for d3-interpolate"
+    },
+    {
+      "name": "@types/d3-path",
+      "versions": ["3.1.1"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-path",
+      "description": "TypeScript definitions for d3-path"
+    },
+    {
+      "name": "@types/d3-scale",
+      "versions": ["4.0.9"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-scale",
+      "description": "TypeScript definitions for d3-scale"
+    },
+    {
+      "name": "@types/d3-shape",
+      "versions": ["3.2.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-shape",
+      "description": "TypeScript definitions for d3-shape"
+    },
+    {
+      "name": "@types/d3-time",
+      "versions": ["3.0.4"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-time",
+      "description": "TypeScript definitions for d3-time"
+    },
+    {
+      "name": "@types/d3-timer",
+      "versions": ["3.0.2"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/d3-timer",
+      "description": "TypeScript definitions for d3-timer"
+    },
+    {
+      "name": "@types/debug",
+      "versions": ["4.1.13"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/debug",
+      "description": "TypeScript definitions for debug"
+    },
+    {
+      "name": "@types/estree",
+      "versions": ["1.0.10"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree",
+      "description": "TypeScript definitions for estree"
+    },
+    {
+      "name": "@types/estree-jsx",
+      "versions": ["1.0.5"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/estree-jsx",
+      "description": "TypeScript definitions for estree-jsx"
+    },
+    {
+      "name": "@types/hast",
+      "versions": ["3.0.5"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/hast",
+      "description": "TypeScript definitions for hast"
+    },
+    {
+      "name": "@types/mdast",
+      "versions": ["4.0.4"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/mdast",
+      "description": "TypeScript definitions for mdast"
+    },
+    {
+      "name": "@types/ms",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/ms",
+      "description": "TypeScript definitions for ms"
+    },
+    {
+      "name": "@types/react",
+      "versions": ["19.3.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react",
+      "description": "TypeScript definitions for react"
+    },
+    {
+      "name": "@types/unist",
+      "versions": ["2.0.11", "3.0.3"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/unist",
+      "description": "TypeScript definitions for unist"
+    },
+    {
+      "name": "@types/use-sync-external-store",
+      "versions": ["0.0.6"],
+      "license": "MIT",
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/use-sync-external-store",
+      "description": "TypeScript definitions for use-sync-external-store"
+    },
+    {
+      "name": "@uiw/codemirror-extensions-basic-setup",
+      "versions": ["4.25.13"],
+      "license": "MIT",
+      "author": "kenny wong",
+      "homepage": "https://uiwjs.github.io/react-codemirror/#/extensions/basic-setup",
+      "description": "Basic configuration for the CodeMirror6 code editor."
+    },
+    {
+      "name": "@uiw/react-codemirror",
+      "versions": ["4.25.13"],
+      "license": "MIT",
+      "author": "kenny wong",
+      "homepage": "https://uiwjs.github.io/react-codemirror",
+      "description": "CodeMirror component for React."
+    },
+    {
+      "name": "acorn",
+      "versions": ["8.19.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/acornjs/acorn",
+      "description": "ECMAScript parser"
+    },
+    {
+      "name": "acorn-walk",
+      "versions": ["8.3.5"],
+      "license": "MIT",
+      "homepage": "https://github.com/acornjs/acorn",
+      "description": "ECMAScript (ESTree) AST walker"
+    },
+    {
+      "name": "aria-hidden",
+      "versions": ["1.2.6"],
+      "license": "MIT",
+      "author": "Anton Korzunov",
+      "homepage": "https://github.com/theKashey/aria-hidden#readme",
+      "description": "Cast aria-hidden to everything, except..."
+    },
+    {
+      "name": "bail",
+      "versions": ["2.0.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/bail#readme",
+      "description": "Throw a given error"
+    },
+    {
+      "name": "browserslist",
+      "versions": ["4.29.6"],
+      "license": "MIT",
+      "author": "Andrey Sitnik",
+      "homepage": "https://github.com/browserslist/browserslist#readme",
+      "description": "Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-env-preset"
+    },
+    {
+      "name": "ccount",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/ccount#readme",
+      "description": "Count how often a character (or substring) is used in a string"
+    },
+    {
+      "name": "character-entities",
+      "versions": ["2.0.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/character-entities#readme",
+      "description": "Map of named character references"
+    },
+    {
+      "name": "character-entities-html4",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/character-entities-html4#readme",
+      "description": "Map of named character references from HTML 4"
+    },
+    {
+      "name": "character-entities-legacy",
+      "versions": ["3.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/character-entities-legacy#readme",
+      "description": "List of legacy HTML named character references that don’t need a trailing semicolon"
+    },
+    {
+      "name": "character-reference-invalid",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/character-reference-invalid#readme",
+      "description": "Map of invalid numeric character references to their replacements, according to HTML"
+    },
+    {
+      "name": "client-only",
+      "versions": ["0.0.1"],
+      "license": "MIT",
+      "homepage": "https://reactjs.org/",
+      "description": "This is a marker package to indicate that a module can only be used in Client Components."
+    },
+    {
+      "name": "clsx",
+      "versions": ["2.1.1"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/clsx#readme",
+      "description": "A tiny (239B) utility for constructing className strings conditionally."
+    },
+    {
+      "name": "cmdk",
+      "versions": ["1.1.1"],
+      "license": "MIT",
+      "author": "Paco",
+      "homepage": "https://github.com/pacocoursey/cmdk#readme"
+    },
+    {
+      "name": "codemirror",
+      "versions": ["6.0.2"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/codemirror/basic-setup#readme",
+      "description": "Basic configuration for the CodeMirror code editor"
+    },
+    {
+      "name": "comma-separated-tokens",
+      "versions": ["2.0.3"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/comma-separated-tokens#readme",
+      "description": "Parse and stringify comma-separated tokens"
+    },
+    {
+      "name": "commander",
+      "versions": ["7.2.0"],
+      "license": "MIT",
+      "author": "TJ Holowaychuk",
+      "homepage": "https://github.com/tj/commander.js#readme",
+      "description": "the complete solution for node.js command-line programs"
+    },
+    {
+      "name": "convert-source-map",
+      "versions": ["2.0.0"],
+      "license": "MIT",
+      "author": "Thorsten Lorenz",
+      "homepage": "https://github.com/thlorenz/convert-source-map",
+      "description": "Converts a source-map from/to  different formats and allows adding/changing properties."
+    },
+    {
+      "name": "crelt",
+      "versions": ["1.0.7"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://code.haverbeke.berlin/marijn/crelt",
+      "description": "Tiny DOM-element-creation utility"
+    },
+    {
+      "name": "csstype",
+      "versions": ["3.2.4"],
+      "license": "MIT",
+      "author": "Fredrik Nicol",
+      "homepage": "https://github.com/frenic/csstype#readme",
+      "description": "Strict TypeScript and Flow types for style based on MDN data"
+    },
+    {
+      "name": "date-fns",
+      "versions": ["4.4.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/date-fns/date-fns#readme",
+      "description": "Modern JavaScript date utility library"
+    },
+    {
+      "name": "dayjs",
+      "versions": ["1.11.23"],
+      "license": "MIT",
+      "author": "iamkun",
+      "homepage": "https://day.js.org",
+      "description": "2KB immutable date time library alternative to Moment.js with the same modern API "
+    },
+    {
+      "name": "debounce",
+      "versions": ["1.2.1"],
+      "license": "MIT",
+      "homepage": "https://github.com/component/debounce#readme",
+      "description": "Creates and returns a new debounced version of the passed function that will postpone its execution until after wait milliseconds have elapsed since the last time it was invoked"
+    },
+    {
+      "name": "debug",
+      "versions": ["4.4.3"],
+      "license": "MIT",
+      "author": "Josh Junon",
+      "homepage": "https://github.com/debug-js/debug#readme",
+      "description": "Lightweight debugging utility for Node.js and the browser"
+    },
+    {
+      "name": "decimal.js-light",
+      "versions": ["2.5.1"],
+      "license": "MIT",
+      "author": "Michael Mclaughlin",
+      "homepage": "https://github.com/MikeMcl/decimal.js-light#readme",
+      "description": "An arbitrary-precision Decimal type for JavaScript."
+    },
+    {
+      "name": "decode-named-character-reference",
+      "versions": ["1.3.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/decode-named-character-reference#readme",
+      "description": "Decode named character references"
+    },
+    {
+      "name": "dequal",
+      "versions": ["2.0.3"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/dequal#readme",
+      "description": "A tiny (304B to 489B) utility for check for deep equality"
+    },
+    {
+      "name": "detect-node-es",
+      "versions": ["1.1.0"],
+      "license": "MIT",
+      "author": "Ilya Kantor",
+      "homepage": "https://github.com/thekashey/detect-node",
+      "description": "Detect Node.JS (as opposite to browser environment). ESM modification"
+    },
+    {
+      "name": "devlop",
+      "versions": ["1.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/devlop#readme",
+      "description": "Do things in development and nothing otherwise"
+    },
+    {
+      "name": "duplexer",
+      "versions": ["0.1.2"],
+      "license": "MIT",
+      "author": "Raynos",
+      "homepage": "https://github.com/Raynos/duplexer",
+      "description": "Creates a duplex stream"
+    },
+    {
+      "name": "enhanced-resolve",
+      "versions": ["5.27.0"],
+      "license": "MIT",
+      "author": "Tobias Koppers @sokra",
+      "homepage": "https://github.com/webpack/enhanced-resolve#readme",
+      "description": "Offers a async require.resolve function. It's highly configurable."
+    },
+    {
+      "name": "es-toolkit",
+      "versions": ["1.53.2"],
+      "license": "MIT",
+      "homepage": "https://es-toolkit.dev",
+      "description": "A state-of-the-art, high-performance JavaScript utility library with a small bundle size and strong type annotations."
+    },
+    {
+      "name": "escalade",
+      "versions": ["3.2.0"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/escalade#readme",
+      "description": "A tiny (183B to 210B) and fast utility to ascend parent directories"
+    },
+    {
+      "name": "escape-string-regexp",
+      "versions": ["4.0.0", "5.0.0"],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/escape-string-regexp#readme",
+      "description": "Escape RegExp special characters"
+    },
+    {
+      "name": "estree-util-is-identifier-name",
+      "versions": ["3.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/estree-util-is-identifier-name#readme",
+      "description": "Check if something can be an ecmascript (javascript) identifier name"
+    },
+    {
+      "name": "eventemitter3",
+      "versions": ["5.0.4"],
+      "license": "MIT",
+      "author": "Arnout Kazemier",
+      "homepage": "https://github.com/primus/eventemitter3#readme",
+      "description": "EventEmitter3 focuses on performance while maintaining a Node.js AND browser compatible interface."
+    },
+    {
+      "name": "extend",
+      "versions": ["3.0.2"],
+      "license": "MIT",
+      "author": "Stefan Thomas",
+      "homepage": "https://github.com/justmoon/node-extend#readme",
+      "description": "Port of jQuery.extend for node.js and the browser"
+    },
+    {
+      "name": "gensync",
+      "versions": ["1.0.0-beta.2"],
+      "license": "MIT",
+      "author": "Logan Smyth",
+      "homepage": "https://github.com/loganfsmyth/gensync",
+      "description": "Allows users to use generators in order to write common functions that can be both sync or async."
+    },
+    {
+      "name": "get-nonce",
+      "versions": ["1.0.1"],
+      "license": "MIT",
+      "author": "Anton Korzunov",
+      "homepage": "https://github.com/theKashey/get-nonce",
+      "description": "returns nonce"
+    },
+    {
+      "name": "gzip-size",
+      "versions": ["6.0.0"],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/gzip-size#readme",
+      "description": "Get the gzipped size of a string or buffer"
+    },
+    {
+      "name": "has-flag",
+      "versions": ["4.0.0"],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/has-flag#readme",
+      "description": "Check if argv has a specific flag"
+    },
+    {
+      "name": "hast-util-to-jsx-runtime",
+      "versions": ["2.3.7"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/hast-util-to-jsx-runtime#readme",
+      "description": "hast utility to transform to preact, react, solid, svelte, vue, etc"
+    },
+    {
+      "name": "hast-util-whitespace",
+      "versions": ["3.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/hast-util-whitespace#readme",
+      "description": "hast utility to check if a node is inter-element whitespace"
+    },
+    {
+      "name": "html-escaper",
+      "versions": ["2.0.2"],
+      "license": "MIT",
+      "author": "Andrea Giammarchi",
+      "homepage": "https://github.com/WebReflection/html-escaper",
+      "description": "fast and safe way to escape and unescape &<>'\" chars"
+    },
+    {
+      "name": "html-url-attributes",
+      "versions": ["3.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/rehypejs/rehype-minify/tree/main#readme",
+      "description": "Map of URL attributes in HTML"
+    },
+    {
+      "name": "immer",
+      "versions": ["10.2.0", "11.2.10"],
+      "license": "MIT",
+      "author": "Michel Weststrate",
+      "homepage": "https://github.com/immerjs/immer#readme",
+      "description": "Create your next immutable state by mutating the current one"
+    },
+    {
+      "name": "inline-style-parser",
+      "versions": ["0.2.9"],
+      "license": "MIT",
+      "homepage": "https://github.com/remarkablemark/inline-style-parser#readme",
+      "description": "An inline style parser."
+    },
+    {
+      "name": "is-alphabetical",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/is-alphabetical#readme",
+      "description": "Check if a character is alphabetical"
+    },
+    {
+      "name": "is-alphanumerical",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/is-alphanumerical#readme",
+      "description": "Check if a character is alphanumerical"
+    },
+    {
+      "name": "is-decimal",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/is-decimal#readme",
+      "description": "Check if a character is decimal"
+    },
+    {
+      "name": "is-hexadecimal",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/is-hexadecimal#readme",
+      "description": "Check if a character is hexadecimal"
+    },
+    {
+      "name": "is-plain-obj",
+      "versions": ["4.1.0"],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/sindresorhus/is-plain-obj#readme",
+      "description": "Check if a value is a plain object"
+    },
+    {
+      "name": "is-plain-object",
+      "versions": ["5.1.0"],
+      "license": "MIT",
+      "author": "Jon Schlinkert",
+      "homepage": "https://github.com/jonschlinkert/is-plain-object",
+      "description": "Returns true if an object was created by the `Object` constructor, or Object.create(null)."
+    },
+    {
+      "name": "jiti",
+      "versions": ["2.7.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/unjs/jiti#readme",
+      "description": "Runtime typescript and ESM support for Node.js"
+    },
+    {
+      "name": "js-tokens",
+      "versions": ["4.0.0"],
+      "license": "MIT",
+      "author": "Simon Lydell",
+      "homepage": "https://github.com/lydell/js-tokens#readme",
+      "description": "A regex that tokenizes JavaScript."
+    },
+    {
+      "name": "jsesc",
+      "versions": ["3.1.0"],
+      "license": "MIT",
+      "author": "Mathias Bynens",
+      "homepage": "https://mths.be/jsesc",
+      "description": "Given some data, jsesc returns the shortest possible stringified & ASCII-safe representation of that data."
+    },
+    {
+      "name": "json5",
+      "versions": ["2.2.3"],
+      "license": "MIT",
+      "author": "Aseem Kishore",
+      "homepage": "http://json5.org/",
+      "description": "JSON for Humans"
+    },
+    {
+      "name": "longest-streak",
+      "versions": ["3.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/longest-streak#readme",
+      "description": "Count the longest repeating streak of a substring"
+    },
+    {
+      "name": "magic-string",
+      "versions": ["1.4.5"],
+      "license": "MIT",
+      "author": "Rich Harris",
+      "homepage": "https://github.com/Rich-Harris/magic-string#readme",
+      "description": "Modify strings, generate sourcemaps"
+    },
+    {
+      "name": "markdown-table",
+      "versions": ["3.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/markdown-table#readme",
+      "description": "Generate a markdown (GFM) table"
+    },
+    {
+      "name": "mdast-util-find-and-replace",
+      "versions": ["3.0.5"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-find-and-replace#readme",
+      "description": "mdast utility to find and replace text in a tree"
+    },
+    {
+      "name": "mdast-util-from-markdown",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-from-markdown#readme",
+      "description": "mdast utility to parse markdown"
+    },
+    {
+      "name": "mdast-util-gfm",
+      "versions": ["3.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-gfm#readme",
+      "description": "mdast extension to parse and serialize GFM (GitHub Flavored Markdown)"
+    },
+    {
+      "name": "mdast-util-gfm-autolink-literal",
+      "versions": ["2.1.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-gfm-autolink-literal#readme",
+      "description": "mdast extension to parse and serialize GFM autolink literals"
+    },
+    {
+      "name": "mdast-util-gfm-footnote",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-gfm-footnote#readme",
+      "description": "mdast extension to parse and serialize GFM footnotes"
+    },
+    {
+      "name": "mdast-util-gfm-strikethrough",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-gfm-strikethrough#readme",
+      "description": "mdast extension to parse and serialize GFM strikethrough"
+    },
+    {
+      "name": "mdast-util-gfm-table",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-gfm-table#readme",
+      "description": "mdast extension to parse and serialize GFM tables"
+    },
+    {
+      "name": "mdast-util-gfm-task-list-item",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-gfm-task-list-item#readme",
+      "description": "mdast extension to parse and serialize GFM task list items"
+    },
+    {
+      "name": "mdast-util-mdx-expression",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-mdx-expression#readme",
+      "description": "mdast extension to parse and serialize MDX (or MDX.js) expressions"
+    },
+    {
+      "name": "mdast-util-mdx-jsx",
+      "versions": ["3.2.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-mdx-jsx#readme",
+      "description": "mdast extension to parse and serialize MDX or MDX.js JSX"
+    },
+    {
+      "name": "mdast-util-mdxjs-esm",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-mdxjs-esm#readme",
+      "description": "mdast extension to parse and serialize MDX.js ESM (import/exports)"
+    },
+    {
+      "name": "mdast-util-phrasing",
+      "versions": ["4.1.0"],
+      "license": "MIT",
+      "author": "Victor Felder",
+      "homepage": "https://github.com/syntax-tree/mdast-util-phrasing#readme",
+      "description": "mdast utility to check if a node is phrasing content"
+    },
+    {
+      "name": "mdast-util-to-hast",
+      "versions": ["13.2.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-to-hast#readme",
+      "description": "mdast utility to transform to hast"
+    },
+    {
+      "name": "mdast-util-to-markdown",
+      "versions": ["2.2.4"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-to-markdown#readme",
+      "description": "mdast utility to serialize markdown"
+    },
+    {
+      "name": "mdast-util-to-string",
+      "versions": ["4.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/mdast-util-to-string#readme",
+      "description": "mdast utility to get the plain text content of a node"
+    },
+    {
+      "name": "micromark",
+      "versions": ["4.0.3"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "small commonmark compliant markdown parser with positional info and concrete tokens"
+    },
+    {
+      "name": "micromark-core-commonmark",
+      "versions": ["2.0.4"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "The CommonMark markdown constructs"
+    },
+    {
+      "name": "micromark-extension-gfm",
+      "versions": ["3.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm#readme",
+      "description": "micromark extension to support GFM (GitHub Flavored Markdown)"
+    },
+    {
+      "name": "micromark-extension-gfm-autolink-literal",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm-autolink-literal#readme",
+      "description": "micromark extension to support GFM autolink literals"
+    },
+    {
+      "name": "micromark-extension-gfm-footnote",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm-footnote#readme",
+      "description": "micromark extension to support GFM footnotes"
+    },
+    {
+      "name": "micromark-extension-gfm-strikethrough",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm-strikethrough#readme",
+      "description": "micromark extension to support GFM strikethrough"
+    },
+    {
+      "name": "micromark-extension-gfm-table",
+      "versions": ["2.1.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm-table#readme",
+      "description": "micromark extension to support GFM tables"
+    },
+    {
+      "name": "micromark-extension-gfm-tagfilter",
+      "versions": ["2.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm-tagfilter#readme",
+      "description": "micromark extension to support GFM tagfilter"
+    },
+    {
+      "name": "micromark-extension-gfm-task-list-item",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark-extension-gfm-task-list-item#readme",
+      "description": "micromark extension to support GFM task list items"
+    },
+    {
+      "name": "micromark-factory-destination",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark factory to parse destinations (found in resources, definitions)"
+    },
+    {
+      "name": "micromark-factory-label",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark factory to parse labels (found in media, definitions)"
+    },
+    {
+      "name": "micromark-factory-space",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark factory to parse markdown space (found in lots of places)"
+    },
+    {
+      "name": "micromark-factory-title",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark factory to parse markdown titles (found in resources, definitions)"
+    },
+    {
+      "name": "micromark-factory-whitespace",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark factory to parse markdown whitespace (found in lots of places)"
+    },
+    {
+      "name": "micromark-util-character",
+      "versions": ["2.1.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to handle character codes"
+    },
+    {
+      "name": "micromark-util-chunked",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to splice and push with giant arrays"
+    },
+    {
+      "name": "micromark-util-classify-character",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to classify whether a character is whitespace or punctuation"
+    },
+    {
+      "name": "micromark-util-combine-extensions",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to combine syntax or html extensions"
+    },
+    {
+      "name": "micromark-util-decode-numeric-character-reference",
+      "versions": ["2.0.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to decode numeric character references"
+    },
+    {
+      "name": "micromark-util-decode-string",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to decode markdown strings"
+    },
+    {
+      "name": "micromark-util-edit-map",
+      "versions": ["1.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to batch changes to lists of events"
+    },
+    {
+      "name": "micromark-util-encode",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to encode dangerous html characters"
+    },
+    {
+      "name": "micromark-util-html-tag-name",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility with list of html tag names"
+    },
+    {
+      "name": "micromark-util-normalize-identifier",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility normalize identifiers (as found in references, definitions)"
+    },
+    {
+      "name": "micromark-util-resolve-all",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to resolve subtokens"
+    },
+    {
+      "name": "micromark-util-sanitize-uri",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to sanitize urls"
+    },
+    {
+      "name": "micromark-util-subtokenize",
+      "versions": ["2.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility to tokenize subtokens"
+    },
+    {
+      "name": "micromark-util-symbol",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility with symbols"
+    },
+    {
+      "name": "micromark-util-types",
+      "versions": ["2.0.3"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/micromark/micromark/tree/main#readme",
+      "description": "micromark utility with a couple of typescript types"
+    },
+    {
+      "name": "mrmime",
+      "versions": ["2.0.1"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/mrmime#readme",
+      "description": "A tiny (2.8kB) and fast utility for getting a MIME type from an extension or filename"
+    },
+    {
+      "name": "ms",
+      "versions": ["2.1.3"],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel/ms#readme",
+      "description": "Tiny millisecond conversion utility"
+    },
+    {
+      "name": "nanoid",
+      "versions": ["3.3.20"],
+      "license": "MIT",
+      "author": "Andrey Sitnik",
+      "homepage": "https://github.com/ai/nanoid#readme",
+      "description": "A tiny (116 bytes), secure URL-friendly unique string ID generator"
+    },
+    {
+      "name": "next",
+      "versions": ["16.4.6"],
+      "license": "MIT",
+      "homepage": "https://nextjs.org",
+      "description": "The React Framework"
+    },
+    {
+      "name": "next-themes",
+      "versions": ["0.4.6"],
+      "license": "MIT",
+      "homepage": "https://github.com/pacocoursey/next-themes#readme"
+    },
+    {
+      "name": "node-releases",
+      "versions": ["2.0.65"],
+      "license": "MIT",
+      "author": "Sergey Rubanov",
+      "homepage": "https://github.com/chicoxyzzy/node-releases#readme",
+      "description": "Node.js releases data"
+    },
+    {
+      "name": "parse-entities",
+      "versions": ["4.0.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/parse-entities#readme",
+      "description": "Parse HTML character references"
+    },
+    {
+      "name": "postcss",
+      "versions": ["8.5.23", "8.5.33"],
+      "license": "MIT",
+      "author": "Andrey Sitnik",
+      "homepage": "https://postcss.org/",
+      "description": "Tool for transforming styles with JS plugins"
+    },
+    {
+      "name": "preact",
+      "versions": ["10.12.1"],
+      "license": "MIT",
+      "homepage": "https://preactjs.com",
+      "description": "Fast 3kb React-compatible Virtual DOM library."
+    },
+    {
+      "name": "property-information",
+      "versions": ["7.2.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/property-information#readme",
+      "description": "Info on the properties and attributes of the web platform"
+    },
+    {
+      "name": "radix-ui",
+      "versions": ["1.8.1"],
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives"
+    },
+    {
+      "name": "react",
+      "versions": ["19.3.1"],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "React is a JavaScript library for building user interfaces."
+    },
+    {
+      "name": "react-day-picker",
+      "versions": ["10.0.2"],
+      "license": "MIT",
+      "author": "Giampaolo Bellavite",
+      "homepage": "https://daypicker.dev",
+      "description": "Customizable Date Picker for React"
+    },
+    {
+      "name": "react-dom",
+      "versions": ["19.3.1"],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "React package for working with the DOM."
+    },
+    {
+      "name": "react-is",
+      "versions": ["19.3.1"],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "Brand checking of React Elements."
+    },
+    {
+      "name": "react-markdown",
+      "versions": ["10.1.0"],
+      "license": "MIT",
+      "author": "Espen Hovlandsdal",
+      "homepage": "https://github.com/remarkjs/react-markdown#readme",
+      "description": "React component to render markdown"
+    },
+    {
+      "name": "react-redux",
+      "versions": ["9.3.1"],
+      "license": "MIT",
+      "author": "Dan Abramov",
+      "homepage": "https://github.com/reduxjs/react-redux",
+      "description": "Official React bindings for Redux"
+    },
+    {
+      "name": "react-remove-scroll",
+      "versions": ["2.7.2"],
+      "license": "MIT",
+      "author": "Anton Korzunov",
+      "homepage": "https://github.com/theKashey/react-remove-scroll#readme",
+      "description": "Disables scroll outside of `children` node."
+    },
+    {
+      "name": "react-remove-scroll-bar",
+      "versions": ["2.3.8"],
+      "license": "MIT",
+      "author": "Anton Korzunov",
+      "homepage": "https://github.com/theKashey/react-remove-scroll-bar#readme",
+      "description": "Removes body scroll without content _shake_"
+    },
+    {
+      "name": "react-style-singleton",
+      "versions": ["2.2.3"],
+      "license": "MIT",
+      "author": "Anton Korzunov",
+      "homepage": "https://github.com/theKashey/react-style-singleton#readme",
+      "description": "Just create a single stylesheet..."
+    },
+    {
+      "name": "recharts",
+      "versions": ["3.8.0"],
+      "license": "MIT",
+      "author": "recharts group",
+      "homepage": "https://github.com/recharts/recharts",
+      "description": "React charts"
+    },
+    {
+      "name": "redux",
+      "versions": ["5.0.1"],
+      "license": "MIT",
+      "homepage": "http://redux.js.org",
+      "description": "Predictable state container for JavaScript apps"
+    },
+    {
+      "name": "redux-thunk",
+      "versions": ["3.1.0"],
+      "license": "MIT",
+      "author": "Dan Abramov",
+      "homepage": "https://github.com/reduxjs/redux-thunk",
+      "description": "Thunk middleware for Redux."
+    },
+    {
+      "name": "remark-gfm",
+      "versions": ["4.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/remarkjs/remark-gfm#readme",
+      "description": "remark plugin to support GFM (autolink literals, footnotes, strikethrough, tables, tasklists)"
+    },
+    {
+      "name": "remark-parse",
+      "versions": ["11.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://remark.js.org",
+      "description": "remark plugin to add support for parsing markdown input"
+    },
+    {
+      "name": "remark-rehype",
+      "versions": ["11.1.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/remarkjs/remark-rehype#readme",
+      "description": "remark plugin that turns markdown into HTML to support rehype"
+    },
+    {
+      "name": "remark-stringify",
+      "versions": ["11.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://remark.js.org",
+      "description": "remark plugin to add support for serializing markdown"
+    },
+    {
+      "name": "reselect",
+      "versions": ["5.1.1"],
+      "license": "MIT",
+      "homepage": "https://github.com/reduxjs/reselect#readme",
+      "description": "Selectors for Redux."
+    },
+    {
+      "name": "scheduler",
+      "versions": ["0.28.0"],
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "description": "Cooperative scheduler for the browser environment."
+    },
+    {
+      "name": "sirv",
+      "versions": ["2.0.4"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/sirv#readme",
+      "description": "The optimized & lightweight middleware for serving requests to static assets"
+    },
+    {
+      "name": "sonner",
+      "versions": ["2.0.8"],
+      "license": "MIT",
+      "author": "Emil Kowalski",
+      "homepage": "https://sonner.emilkowal.ski/",
+      "description": "An opinionated toast component for React."
+    },
+    {
+      "name": "space-separated-tokens",
+      "versions": ["2.0.2"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/space-separated-tokens#readme",
+      "description": "Parse and stringify space separated tokens"
+    },
+    {
+      "name": "stringify-entities",
+      "versions": ["4.0.5"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/stringify-entities#readme",
+      "description": "Serialize (encode) HTML character references"
+    },
+    {
+      "name": "style-mod",
+      "versions": ["4.1.5"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://code.haverbeke.berlin/marijn/style-mod",
+      "description": "A minimal CSS module shim"
+    },
+    {
+      "name": "style-to-object",
+      "versions": ["2.0.2"],
+      "license": "MIT",
+      "author": "Mark",
+      "homepage": "https://github.com/remarkablemark/style-to-object#readme",
+      "description": "Parse CSS inline style to JavaScript object."
+    },
+    {
+      "name": "styled-jsx",
+      "versions": ["5.1.6"],
+      "license": "MIT",
+      "homepage": "https://github.com/vercel/styled-jsx#readme",
+      "description": "Full CSS support for JSX without compromises"
+    },
+    {
+      "name": "supports-color",
+      "versions": ["8.1.1"],
+      "license": "MIT",
+      "author": "Sindre Sorhus",
+      "homepage": "https://github.com/chalk/supports-color#readme",
+      "description": "Detect whether a terminal supports color"
+    },
+    {
+      "name": "tailwind-merge",
+      "versions": ["3.7.1"],
+      "license": "MIT",
+      "author": "Dany Castillo",
+      "homepage": "https://github.com/dcastil/tailwind-merge",
+      "description": "Merge Tailwind CSS classes without style conflicts"
+    },
+    {
+      "name": "tailwindcss",
+      "versions": ["4.3.5"],
+      "license": "MIT",
+      "homepage": "https://tailwindcss.com",
+      "description": "A utility-first CSS framework for rapidly building custom user interfaces."
+    },
+    {
+      "name": "tapable",
+      "versions": ["2.3.4"],
+      "license": "MIT",
+      "author": "Tobias Koppers @sokra",
+      "homepage": "https://github.com/webpack/tapable",
+      "description": "Just a little module for plugins."
+    },
+    {
+      "name": "tiny-invariant",
+      "versions": ["1.3.3"],
+      "license": "MIT",
+      "author": "Alex Reardon",
+      "homepage": "https://github.com/alexreardon/tiny-invariant#readme",
+      "description": "A tiny invariant function"
+    },
+    {
+      "name": "totalist",
+      "versions": ["3.0.1"],
+      "license": "MIT",
+      "author": "Luke Edwards",
+      "homepage": "https://github.com/lukeed/totalist#readme",
+      "description": "A tiny (195B to 220B) utility to recursively list all (total) files in a directory"
+    },
+    {
+      "name": "trim-lines",
+      "versions": ["3.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/trim-lines#readme",
+      "description": "Remove spaces and tabs around line-breaks"
+    },
+    {
+      "name": "trough",
+      "versions": ["2.2.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/trough#readme",
+      "description": "`trough` is middleware"
+    },
+    {
+      "name": "tw-animate-css",
+      "versions": ["1.4.0"],
+      "license": "MIT",
+      "author": "Luca Bosin",
+      "homepage": "https://github.com/Wombosvideo/tw-animate-css#readme",
+      "description": "TailwindCSS v4.0 compatible replacement for `tailwindcss-animate`."
+    },
+    {
+      "name": "unified",
+      "versions": ["11.0.5"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://unifiedjs.com",
+      "description": "parse, inspect, transform, and serialize content through syntax trees"
+    },
+    {
+      "name": "unist-util-is",
+      "versions": ["6.0.1"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/unist-util-is#readme",
+      "description": "unist utility to check if a node passes a test"
+    },
+    {
+      "name": "unist-util-position",
+      "versions": ["5.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/unist-util-position#readme",
+      "description": "unist utility to get the position of a node"
+    },
+    {
+      "name": "unist-util-stringify-position",
+      "versions": ["4.0.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/unist-util-stringify-position#readme",
+      "description": "unist utility to serialize a node, position, or point as a human readable location"
+    },
+    {
+      "name": "unist-util-visit",
+      "versions": ["5.2.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/unist-util-visit#readme",
+      "description": "unist utility to visit nodes"
+    },
+    {
+      "name": "unist-util-visit-parents",
+      "versions": ["6.1.0"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/syntax-tree/unist-util-visit-parents#readme",
+      "description": "unist utility to recursively walk over nodes, with ancestral information"
+    },
+    {
+      "name": "update-browserslist-db",
+      "versions": ["1.4.0"],
+      "license": "MIT",
+      "author": "Andrey Sitnik",
+      "homepage": "https://github.com/browserslist/update-db#readme",
+      "description": "CLI tool to update caniuse-lite to refresh target browsers from Browserslist config"
+    },
+    {
+      "name": "use-callback-ref",
+      "versions": ["1.3.3"],
+      "license": "MIT",
+      "author": "theKashey",
+      "description": "The same useRef, but with callback"
+    },
+    {
+      "name": "use-sidecar",
+      "versions": ["1.1.3"],
+      "license": "MIT",
+      "author": "theKashey",
+      "homepage": "https://github.com/theKashey/use-sidecar",
+      "description": "Sidecar code splitting utils"
+    },
+    {
+      "name": "use-sync-external-store",
+      "versions": ["1.7.0"],
+      "license": "MIT",
+      "homepage": "https://github.com/react/react#readme",
+      "description": "Backwards compatible shim for React's useSyncExternalStore. Works with any React that supports hooks."
+    },
+    {
+      "name": "vfile",
+      "versions": ["6.0.3"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/vfile/vfile#readme",
+      "description": "Virtual file format for text processing"
+    },
+    {
+      "name": "vfile-message",
+      "versions": ["4.0.4"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/vfile/vfile-message#readme",
+      "description": "vfile utility to create a virtual message"
+    },
+    {
+      "name": "w3c-keyname",
+      "versions": ["2.2.8"],
+      "license": "MIT",
+      "author": "Marijn Haverbeke",
+      "homepage": "https://github.com/marijnh/w3c-keyname#readme",
+      "description": "Get a KeyboardEvent.key-style string from an event"
+    },
+    {
+      "name": "webpack-bundle-analyzer",
+      "versions": ["4.10.1"],
+      "license": "MIT",
+      "author": "Yury Grunin",
+      "homepage": "https://github.com/webpack-contrib/webpack-bundle-analyzer",
+      "description": "Webpack plugin and CLI utility that represents bundle content as convenient interactive zoomable treemap"
+    },
+    {
+      "name": "ws",
+      "versions": ["7.5.14"],
+      "license": "MIT",
+      "author": "Einar Otto Stangvik",
+      "homepage": "https://github.com/websockets/ws",
+      "description": "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js"
+    },
+    {
+      "name": "zod",
+      "versions": ["4.6.7"],
+      "license": "MIT",
+      "author": "Colin McDonnell",
+      "homepage": "https://zod.dev",
+      "description": "TypeScript-first schema declaration and validation library with static type inference"
+    },
+    {
+      "name": "zwitch",
+      "versions": ["2.0.4"],
+      "license": "MIT",
+      "author": "Titus Wormer",
+      "homepage": "https://github.com/wooorm/zwitch#readme",
+      "description": "Handle values based on a property"
+    }
+  ],
+  "OFL-1.1": [
+    {
+      "name": "@fontsource-variable/noto-sans-sc",
+      "versions": ["5.3.1"],
+      "license": "OFL-1.1",
+      "author": "Google Inc.",
+      "homepage": "https://fontsource.org/fonts/noto-sans-sc",
+      "description": "Self-host the Noto Sans SC font in a neatly bundled NPM package."
+    }
+  ],
+  "Apache-2.0 AND LGPL-3.0-or-later": [
+    {
+      "name": "@img/sharp-win32-x64",
+      "versions": ["0.35.5"],
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "author": "Lovell Fuller",
+      "homepage": "https://sharp.pixelplumbing.com",
+      "description": "Prebuilt sharp for use with Windows x64"
+    }
+  ],
+  "Apache-2.0": [
+    {
+      "name": "@playwright/test",
+      "versions": ["1.65.1"],
+      "license": "Apache-2.0",
+      "author": "Microsoft Corporation",
+      "homepage": "https://playwright.dev",
+      "description": "A high-level API to automate web browsers"
+    },
+    {
+      "name": "@swc/helpers",
+      "versions": ["0.5.23"],
+      "license": "Apache-2.0",
+      "author": "강동윤",
+      "homepage": "https://swc.rs",
+      "description": "External helpers for the swc project."
+    },
+    {
+      "name": "baseline-browser-mapping",
+      "versions": ["2.11.39"],
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/web-platform-dx/baseline-browser-mapping#readme",
+      "description": "A library for obtaining browser versions with their maximum supported Baseline feature set and Widely Available status."
+    },
+    {
+      "name": "class-variance-authority",
+      "versions": ["0.7.1"],
+      "license": "Apache-2.0",
+      "author": "Joe Bell",
+      "homepage": "https://github.com/joe-bell/cva#readme",
+      "description": "Class Variance Authority 🧬"
+    },
+    {
+      "name": "detect-libc",
+      "versions": ["2.1.2"],
+      "license": "Apache-2.0",
+      "author": "Lovell Fuller",
+      "homepage": "https://github.com/lovell/detect-libc#readme",
+      "description": "Node.js module to detect the C standard library (libc) implementation family and version"
+    },
+    {
+      "name": "playwright",
+      "versions": ["1.65.1"],
+      "license": "Apache-2.0",
+      "author": "Microsoft Corporation",
+      "homepage": "https://playwright.dev",
+      "description": "A high-level API to automate web browsers"
+    },
+    {
+      "name": "playwright-core",
+      "versions": ["1.65.1"],
+      "license": "Apache-2.0",
+      "author": "Microsoft Corporation",
+      "homepage": "https://playwright.dev",
+      "description": "A high-level API to automate web browsers"
+    },
+    {
+      "name": "sharp",
+      "versions": ["0.35.5"],
+      "license": "Apache-2.0",
+      "author": "Lovell Fuller",
+      "homepage": "https://sharp.pixelplumbing.com",
+      "description": "High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, GIF, AVIF and TIFF images"
+    }
+  ],
+  "ISC": [
+    {
+      "name": "@ungap/structured-clone",
+      "versions": ["1.4.0"],
+      "license": "ISC",
+      "author": "Andrea Giammarchi",
+      "homepage": "https://github.com/ungap/structured-clone#readme",
+      "description": "A structuredClone polyfill"
+    },
+    {
+      "name": "d3-array",
+      "versions": ["3.2.5"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-array/",
+      "description": "Array manipulation, ordering, searching, summarizing, etc."
+    },
+    {
+      "name": "d3-color",
+      "versions": ["3.1.1"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-color/",
+      "description": "Color spaces! RGB, HSL, Cubehelix, Lab and HCL (Lch)."
+    },
+    {
+      "name": "d3-format",
+      "versions": ["3.1.3"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-format/",
+      "description": "Format numbers for human consumption."
+    },
+    {
+      "name": "d3-interpolate",
+      "versions": ["3.0.2"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-interpolate/",
+      "description": "Interpolate numbers, colors, strings, arrays, objects, whatever!"
+    },
+    {
+      "name": "d3-path",
+      "versions": ["3.1.1"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-path/",
+      "description": "Serialize Canvas path commands to SVG."
+    },
+    {
+      "name": "d3-scale",
+      "versions": ["4.0.3"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-scale/",
+      "description": "Encodings that map abstract data to visual representation."
+    },
+    {
+      "name": "d3-shape",
+      "versions": ["3.2.1"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-shape/",
+      "description": "Graphical primitives for visualization, such as lines and areas."
+    },
+    {
+      "name": "d3-time",
+      "versions": ["3.1.1"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-time/",
+      "description": "A calculator for humanity’s peculiar conventions of time."
+    },
+    {
+      "name": "d3-time-format",
+      "versions": ["4.1.1"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-time-format/",
+      "description": "A JavaScript time formatter and parser inspired by strftime and strptime."
+    },
+    {
+      "name": "d3-timer",
+      "versions": ["3.0.2"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-timer/",
+      "description": "An efficient queue capable of managing thousands of concurrent animations."
+    },
+    {
+      "name": "electron-to-chromium",
+      "versions": ["1.5.494"],
+      "license": "ISC",
+      "author": "Kilian Valkhof",
+      "homepage": "https://github.com/Kilian/electron-to-chromium#readme",
+      "description": "Provides a list of electron-to-chromium version mappings"
+    },
+    {
+      "name": "internmap",
+      "versions": ["2.0.3"],
+      "license": "ISC",
+      "author": "Mike Bostock",
+      "homepage": "https://github.com/mbostock/internmap/",
+      "description": "Map and Set with automatic key interning"
+    },
+    {
+      "name": "lru-cache",
+      "versions": ["5.1.1"],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/node-lru-cache#readme",
+      "description": "A cache object that deletes the least-recently-used items."
+    },
+    {
+      "name": "lucide-react",
+      "versions": ["1.79.0"],
+      "license": "ISC",
+      "author": "Eric Fennis",
+      "homepage": "https://lucide.dev",
+      "description": "A Lucide icon library package for React applications."
+    },
+    {
+      "name": "picocolors",
+      "versions": ["1.1.1"],
+      "license": "ISC",
+      "author": "Alexey Raspopov",
+      "homepage": "https://github.com/alexeyraspopov/picocolors#readme",
+      "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors"
+    },
+    {
+      "name": "semver",
+      "versions": ["6.3.2", "7.8.6"],
+      "license": "ISC",
+      "author": "GitHub Inc.",
+      "homepage": "https://github.com/npm/node-semver#readme",
+      "description": "The semantic version parser used by npm."
+    },
+    {
+      "name": "yallist",
+      "versions": ["3.1.1"],
+      "license": "ISC",
+      "author": "Isaac Z. Schlueter",
+      "homepage": "https://github.com/isaacs/yallist#readme",
+      "description": "Yet Another Linked List"
+    }
+  ],
+  "CC-BY-4.0": [
+    {
+      "name": "caniuse-lite",
+      "versions": ["1.0.30001828"],
+      "license": "CC-BY-4.0",
+      "author": "Ben Briggs",
+      "homepage": "https://github.com/browserslist/caniuse-lite#readme",
+      "description": "A smaller version of caniuse-db, with only the essentials!"
+    }
+  ],
+  "BSD-3-Clause": [
+    {
+      "name": "d3-ease",
+      "versions": ["3.0.2"],
+      "license": "BSD-3-Clause",
+      "author": "Mike Bostock",
+      "homepage": "https://d3js.org/d3-ease/",
+      "description": "Easing functions for smooth animation."
+    },
+    {
+      "name": "source-map-js",
+      "versions": ["1.2.4"],
+      "license": "BSD-3-Clause",
+      "author": "Valentin 7rulnik Semirulnik",
+      "homepage": "https://github.com/7rulnik/source-map-js",
+      "description": "Generates and consumes source maps"
+    }
+  ],
+  "BlueOak-1.0.0": [
+    {
+      "name": "graceful-fs",
+      "versions": ["4.2.12"],
+      "license": "BlueOak-1.0.0",
+      "homepage": "https://github.com/isaacs/node-graceful-fs#readme",
+      "description": "A drop-in replacement for fs, making various improvements."
+    }
+  ],
+  "MPL-2.0": [
+    {
+      "name": "lightningcss",
+      "versions": ["1.33.0"],
+      "license": "MPL-2.0",
+      "homepage": "https://github.com/parcel-bundler/lightningcss#readme",
+      "description": "A CSS parser, transformer, and minifier written in Rust"
+    },
+    {
+      "name": "lightningcss-win32-x64-msvc",
+      "versions": ["1.33.0"],
+      "license": "MPL-2.0",
+      "homepage": "https://github.com/parcel-bundler/lightningcss#readme",
+      "description": "A CSS parser, transformer, and minifier written in Rust"
+    }
+  ],
+  "(WTFPL OR MIT)": [
+    {
+      "name": "opener",
+      "versions": ["1.5.2"],
+      "license": "(WTFPL OR MIT)",
+      "author": "Domenic Denicola",
+      "homepage": "https://github.com/domenic/opener#readme",
+      "description": "Opens stuff, like webpages and files and executables, cross-platform"
+    }
+  ],
+  "0BSD": [
+    {
+      "name": "tslib",
+      "versions": ["2.9.1"],
+      "license": "0BSD",
+      "author": "Microsoft Corp.",
+      "homepage": "https://www.typescriptlang.org/",
+      "description": "Runtime library for TypeScript helper functions"
+    }
+  ],
+  "MIT AND ISC AND BSD-3-Clause": [
+    {
+      "name": "victory-vendor",
+      "versions": ["37.4.1"],
+      "license": "MIT AND ISC AND BSD-3-Clause",
+      "author": "Formidable",
+      "homepage": "https://commerce.nearform.com/open-source/victory",
+      "description": "Vendored dependencies for Victory"
+    }
+  ]
+}

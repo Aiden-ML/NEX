@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-27",
+  "candidate": "05d5fd6f2a90036e221b29158b38b2916d34bd9c",
+  "verifier": "scripts/verify_pipeshub_business.py",
+  "verifier_sha256": "5c2c7777481ccfb5fce5aaaa1dd2a78afdb3262f06a0e186dba181632ae07106",
+  "scope": "Live PipesHub APIs, synthetic private documents, real remote models, platform executor and authenticated ASGI Agent",
+  "overall_business_acceptance_passed": false,
+  "internal_integration_checks_passed": true,
+  "upstream_image": "pipeshubai/pipeshub-ai@sha256:afe697d596d39cc1c840e1196e264e72ac776ca0be72445bf2f8fb11d8b46839",
+  "models": {
+    "llm": "deepseek-flash",
+    "embedding": "@cf/baai/bge-m3",
+    "dimension": 1024,
+    "bundled_embedding_service_started": false
+  },
+  "test_data": {
+    "kind": "synthetic_acceptance_documents",
+    "user_count": 2,
+    "private_document_count": 2,
+    "public_company_facts_verified": false
+  },
+  "observed_owner_record_stages": {
+    "parsing": "COMPLETED",
+    "indexing": "COMPLETED",
+    "stages": [
+      {
+        "stage": "embed",
+        "status": "COMPLETED"
+      },
+      {
+        "stage": "entities",
+        "status": "SKIPPED"
+      },
+      {
+        "stage": "classify",
+        "status": "FAILED"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "capability": "rag_search",
+      "integration_checks_passed": true,
+      "checks": {
+        "evidence_present": true,
+        "record_identity_preserved": true,
+        "trace_correlation": true,
+        "random_canary_found": true
+      },
+      "status": "success",
+      "warnings": [],
+      "run_id": "run_5f6b5919a4244d739232803bad2d516c",
+      "evidence_count": 3,
+      "upstream_conversation_id": null
+    },
+    {
+      "capability": "deep_search",
+      "integration_checks_passed": true,
+      "checks": {
+        "evidence_present": true,
+        "record_identity_preserved": true,
+        "trace_correlation": true,
+        "random_canary_found": true
+      },
+      "status": "success",
+      "warnings": [],
+      "run_id": "run_1c85b567b0484ba5b49431fbe93e0651",
+      "evidence_count": 2,
+      "upstream_conversation_id": "6b08ec89a4a8e08f544b49e1"
+    },
+    {
+      "capability": "research",
+      "integration_checks_passed": true,
+      "checks": {
+        "evidence_present": true,
+        "record_identity_preserved": true,
+        "trace_correlation": true
+      },
+      "status": "success",
+      "warnings": [],
+      "run_id": "run_ebc420e7ad1f4c438dd2aeddb9832c6d",
+      "evidence_count": 4,
+      "upstream_conversation_id": "6b08ecaca4a8e08f544b49e6"
+    },
+    {
+      "capability": "industry_research",
+      "integration_checks_passed": true,
+      "checks": {
+        "evidence_present": true,
+        "record_identity_preserved": true,
+        "trace_correlation": true
+      },
+      "status": "success",
+      "warnings": [],
+      "run_id": "run_2ed655becc304d3ab7596022a69f7e6d",
+      "evidence_count": 4,
+      "upstream_conversation_id": "6b08ecd0a4a8e08f544b49ed"
+    },
+    {
+      "capability": "annual_report_analysis",
+      "integration_checks_passed": true,
+      "checks": {
+        "evidence_present": true,
+        "record_identity_preserved": true,
+        "trace_correlation": true
+      },
+      "status": "partial",
+      "warnings": [
+        "Source titles do not verify the company and requested annual-report year."
+      ],
+      "run_id": "run_b3fe97341e1f40be8f8c077223fe0785",
+      "evidence_count": 3,
+      "upstream_conversation_id": "6b08ec5aa4a8e08f544b49db"
+    },
+    {
+      "capability": "competitor_analysis",
+      "integration_checks_passed": true,
+      "checks": {
+        "evidence_present": true,
+        "record_identity_preserved": true,
+        "trace_correlation": true
+      },
+      "status": "success",
+      "warnings": [],
+      "run_id": "run_a94a1fd0e85f41f8a535bcd97e7382a6",
+      "evidence_count": 4,
+      "upstream_conversation_id": "6b08ecf4a4a8e08f544b49f4"
+    }
+  ],
+  "acl_and_agent": {
+    "scope": "live_pipeshub_private_records",
+    "checks": {
+      "owner_positive_control": true,
+      "other_positive_control": true,
+      "other_cannot_read_owner": true,
+      "explicit_private_record_denied": true,
+      "caller_token_cannot_override_binding": true,
+      "authenticated_agent_composition": true
+    },
+    "agent": {
+      "passed": true,
+      "checks": {
+        "expected_tools_called": true,
+        "all_tools_succeeded": true,
+        "expected_fact_answered": true,
+        "each_tool_cited": true,
+        "shared_run_id": true,
+        "completed": true
+      },
+      "run_id": "run_f3c4da2529504f8d8464a9e2f0ecfd33",
+      "tool_names": [
+        "rag_search",
+        "competitor_analysis"
+      ],
+      "evidence_count": 7
+    },
+    "passed": true
+  },
+  "limitations": [
+    "Annual-report fixture title does not prove a complete report for the company and year; partial is expected.",
+    "Native classification rejected DeepSeek response_format=json_schema. Classification failed while parsing and embedding completed.",
+    "Native keyword-pattern generation logged provider bad-request errors. Successful semantic retrieval does not prove full keyword-search quality.",
+    "Web-provider setup failed: local DNS resolved search hosts to 198.18.*. A temporary public DNS mapping exposed a second refusal: DuckDuckGo blocked automated traffic. Mapping removed; no web provider saved.",
+    "ASGI acceptance does not prove a deployed platform HTTP server or independent content-quality review.",
+    "Internal PipesHub model token usage remains unobserved. No overall laptop resource qualification claimed.",
+    "Native finance data gaps remain as documented in the financial acceptance matrix."
+  ]
+}

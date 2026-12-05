@@ -1,0 +1,91 @@
+{
+  "recorded_at": "2026-11-27T17:12:20.740155+00:00",
+  "source_commit": "ee1854f5ea7a84082e62b77d9b89bd89737d2e14",
+  "scope": "document execution leases, worker acknowledgement, migration and deletion tombstones",
+  "local": {
+    "source_tests": 219,
+    "installed_wheel_tests": 219,
+    "new_tests": 62,
+    "ruff_check": "passed",
+    "ruff_format_files": 117,
+    "sdist_and_wheel_build": "passed",
+    "wheel_contains_lifecycle": true,
+    "wheel_excludes_private_paths": true,
+    "configured_secrets_scan": "passed"
+  },
+  "native_services": {
+    "postgresql_image": "postgres:16-alpine",
+    "redis_image": "redis:7.4-bookworm",
+    "qdrant_image": "qdrant/qdrant:v1.13.6",
+    "postgresql_connections": 2,
+    "embedding_model": "@cf/baai/bge-m3",
+    "embedding_location": "remote Cloudflare API; no local model weights",
+    "result": {
+      "passed": true,
+      "checks": {
+        "v1_to_v2_preserves_running_job": true,
+        "active_execution_delivery_stays_pending": true,
+        "expired_running_recovers_and_acks": true,
+        "duplicate_success_does_not_duplicate_index_or_chunks": true,
+        "deleted_document_old_delivery_cannot_republish": true,
+        "two_pg_connections_fence_stale_parser": true,
+        "pg_tombstone_during_parse_cancels_processing": true
+      },
+      "embedding_dimension": 1024
+    }
+  },
+  "resource_bounds": {
+    "postgresql_memory_mib": 256,
+    "redis_memory_mib": 64,
+    "qdrant_memory_mib": 256,
+    "qdrant_tmpfs_mib": 256,
+    "images_pulled": 0,
+    "images_built": 0,
+    "temporary_containers_removed": [
+      "nex-data-intake-postgres",
+      "nex-data-intake-redis",
+      "nex-data-intake-qdrant"
+    ],
+    "unrelated_containers_modified": false,
+    "capacity_test": false
+  },
+  "initial_failed_setup": {
+    "qdrant_tmpfs_mib": 64,
+    "observed": "HTTP 500 during vector operations; recovery check failed",
+    "subsequent_configuration": "256 MiB tmpfs; all seven native checks passed"
+  },
+  "sqlite": {
+    "real_process_mutual_exclusion": "passed",
+    "lock_released_after_abrupt_termination": "passed",
+    "stale_owner_and_delete_publish_races": "passed"
+  },
+  "verifier": {
+    "path": "scripts/verify_data_lifecycle.py",
+    "sha256": "ce44202b1dfc8597b405ab5cb2d40d1037c95708b6a8be9d3573e00ef85def94",
+    "input": "JSON on stdin, disposable PostgreSQL/Redis/Qdrant endpoints and embedding configuration",
+    "synthetic_text_only": true,
+    "destructive_migration_probe_requires_isolated_test_database": true
+  },
+  "artifacts": {
+    "agentic_rag_backend-0.1.0-py3-none-any.whl": {
+      "sha256": "9f0b2959aedc6eee0b0331440d89cc838e4bd222a2cea965b033484bc125d910",
+      "bytes": 123621
+    },
+    "agentic_rag_backend-0.1.0.tar.gz": {
+      "sha256": "a9ce35fd3bb732104511f394ef3a98ef1194705c0cbc40720daf29f04435368e",
+      "bytes": 151339
+    }
+  },
+  "not_proven": [
+    "whole data-platform enterprise acceptance",
+    "atomic delivery across database commit and Redis enqueue (outbox absent)",
+    "cross-store distributed transaction or external write fencing under arbitrary network partition",
+    "periodic execution lease renewal",
+    "resource-level ACL beyond tenant isolation",
+    "remote original-object storage",
+    "PipesHub ingestion-to-rag_search synchronization",
+    "Word/Excel/table/OCR connectors",
+    "Data-Juicer operator service integration",
+    "laptop capacity and sustained load"
+  ]
+}

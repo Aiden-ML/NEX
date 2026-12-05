@@ -1,0 +1,129 @@
+{
+  "recorded_at": "2026-11-28T04:03:26.525708+00:00",
+  "source_commit": "5a2e57816f200edd5a96435682639e8256541568",
+  "scope": "PipesHub knowledge API client and actual private KB/upload/read/reader-grant/revoke/delete access; not local publisher or RAG integration",
+  "passed": true,
+  "whole_platform_enterprise_acceptance": false,
+  "local": {
+    "source_tests": 604,
+    "installed_wheel_tests": 604,
+    "new_wire_contract_tests": 14,
+    "ruff_check": "passed",
+    "ruff_format_files": 173,
+    "build": "sdist and wheel passed",
+    "runtime_files_match_source": 98,
+    "compatible_installed_dependencies": 199,
+    "new_runtime_dependencies": 0,
+    "compose_config": "passed with synthetic values, not deployed",
+    "configured_secret_scan": "passed",
+    "artifact_sha256": {
+      "agentic_rag_backend-0.1.0-py3-none-any.whl": "ba9aed6216072e1735166c457d2a0d60a4e087ca727896cee99443b2b68f8a84",
+      "agentic_rag_backend-0.1.0.tar.gz": "6f0db18192960492defb770ac42949e63486169441991f0637f0a9842e39d914"
+    }
+  },
+  "native_batch": {
+    "new_images": 0,
+    "volumes_deleted": 0,
+    "api_health": true,
+    "connectors_health": true,
+    "verifier": {
+      "passed": true,
+      "checks": {
+        "private_kb_created": true,
+        "other_user_denied": true,
+        "real_upload_transport_accepted": true,
+        "record_identity_confirmed": true,
+        "reader_grant_reaches_native_acl": true,
+        "revoked_user_denied": true,
+        "record_delete_accepted": true,
+        "only_new_kb_deleted": true,
+        "completed": true
+      }
+    },
+    "verifier_exit": 0,
+    "containers_removed": 6,
+    "all_created_containers_removed": true,
+    "container_states": {
+      "connectors": {
+        "oom_killed": false,
+        "memory_limit": 805306368,
+        "running": true
+      },
+      "api": {
+        "oom_killed": false,
+        "memory_limit": 402653184,
+        "running": true
+      },
+      "qdrant": {
+        "oom_killed": false,
+        "memory_limit": 134217728,
+        "running": true
+      },
+      "neo4j": {
+        "oom_killed": false,
+        "memory_limit": 805306368,
+        "running": true
+      },
+      "redis": {
+        "oom_killed": false,
+        "memory_limit": 100663296,
+        "running": true
+      },
+      "mongo": {
+        "oom_killed": false,
+        "memory_limit": 402653184,
+        "running": true
+      }
+    },
+    "passed": true
+  },
+  "upstream_instance": {
+    "image_id": "sha256:afe697d596d39cc1c840e1196e264e72ac776ca0be72445bf2f8fb11d8b46839",
+    "existing_images_only": true,
+    "retained_acceptance_volumes_reused": true,
+    "api_connectors_and_stores_started": true,
+    "query_or_indexing_service_started": false,
+    "docling_or_embedding_service_started": false,
+    "model_api_calls": 0,
+    "old_accounts_and_data_retained": true,
+    "only_new_KB_named_in_verifier_targeted_for_cleanup": true
+  },
+  "resources": {
+    "new_images": 0,
+    "containers_removed": 6,
+    "data_volumes_deleted": 0,
+    "temporary_environment_copies_removed": true,
+    "preexisting_qdrant_cassandra_bookie_untouched": true,
+    "observed_earlier_same_profile_sample_mib": {
+      "connectors": 749.1,
+      "api": 321,
+      "qdrant": 57.38,
+      "neo4j": 647.1,
+      "redis": 5.797,
+      "mongo": 199.7
+    },
+    "sample_is_not_peak_or_laptop_capacity_acceptance": true
+  },
+  "earlier_harness_attempts": [
+    {
+      "outcome": "Docker rejected logging options before any container started",
+      "cause": "local driver compression cannot use max-file=1",
+      "repair": "use max-file=2"
+    },
+    {
+      "outcome": "Create KB returned 503 with uncertain=True",
+      "repair": "Filter Neo4j server/auth environment and wait for connector health, not API liveness alone",
+      "write_result_automatically_reconciled": false,
+      "client_did_not_retry_the_unknown_create": true,
+      "note": "Durable unknown-write reconciliation is still required in the future publisher"
+    }
+  ],
+  "remaining_goal_requirements": [
+    "Durable tenant/document/version/chunk to upstream account/KB/record mapping and publication intent",
+    "Uncertain-create/upload reconciliation, partial-write recovery and native indexing completion",
+    "Source/document ACL inheritance, grants/revocations and deletion synchronized with native resources",
+    "Local published-state/tombstone/current-ACL filtering plus original citation normalization on retrieved managed records",
+    "Actual upload-to-native-index-to-rag_search permission-consistent lifecycle acceptance",
+    "Remote OCR, cross-document deduplication, enterprise/database/Web collection and whole-platform production acceptance"
+  ]
+}

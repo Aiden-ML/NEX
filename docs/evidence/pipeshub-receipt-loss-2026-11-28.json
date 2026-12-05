@@ -1,0 +1,92 @@
+{
+  "recorded_at": "2026-11-28T07:21:09.5467378Z",
+  "source_base": "4185870fe544ff89075df4625152d7149cbd8b88",
+  "scope": "Real PipesHub connector commits and replies 201, the loopback relay drops the response, and authenticated retry gets unchanged for the same record and saves the receipt. Native indexing remains QUEUED.",
+  "evidence": {
+    "mode": "receipt",
+    "health": {
+      "api": true,
+      "connectors": true
+    },
+    "passed": true,
+    "embedding_config": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true
+      },
+      "passed": true
+    },
+    "parent_verifier": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true,
+        "real_owner_login": true,
+        "kb_push_enabled": true,
+        "parent_completed": true,
+        "original_encrypted_settings_restored": true
+      },
+      "parent": {
+        "checks": {
+          "real_pdf_intake": true,
+          "raw_original_preserved": true,
+          "native_record_exists_after_dropped_creation_reply": true,
+          "lost_reply_preserves_pushing_intent_and_hides_evidence": true,
+          "lost_reply_replay_reuses_original_intent_and_native_record": true,
+          "submitted_receipt_stays_draft_and_hides_evidence": true,
+          "local_fixture_cleanup": true,
+          "native_fixture_kb_removed": true
+        },
+        "mode": "receipt_only",
+        "initial_process_seconds": 15.78,
+        "last_native_index_state": "QUEUED",
+        "passed": true
+      },
+      "passed": true
+    },
+    "container_states": {
+      "connectors": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "api": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 402653184
+      },
+      "seed-blobs": {
+        "running": false,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 134217728
+      },
+      "qdrant": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 134217728
+      },
+      "neo4j": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 805306368
+      },
+      "redis": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 100663296
+      },
+      "mongo": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 402653184
+      }
+    },
+    "containers_removed": 7,
+    "all_created_containers_removed": true,
+    "unrelated_container_states_preserved": true
+  }
+}

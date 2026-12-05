@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "scope": "Isolated query-container DNS relay only; host DNS unchanged",
+  "run_id": "run_2e7949cecc544be0aeca03b051cfbccd",
+  "checks": {
+    "has_official_web_evidence": true,
+    "expected_dimension": true,
+    "expected_model": true,
+    "no_internal_records": true,
+    "native_fetch_succeeded": true,
+    "native_completed": false
+  },
+  "status": "partial",
+  "web_evidence_count": 8,
+  "native_tool_count": 12,
+  "successful_fetches": 9,
+  "failed_fetches": 1,
+  "url_safety_checks_enabled": true,
+  "production_dns_acceptance": false,
+  "full_web_workflow_passed": false
+}

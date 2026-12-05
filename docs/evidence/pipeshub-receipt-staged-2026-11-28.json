@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-28",
+  "scope": "PipesHub availability preflight on the laptop and HTTPS relay verification against a synthetic connector contract",
+  "native_attempt": {
+    "reused_existing_docker_images": true,
+    "api_ready": true,
+    "remote_embedding_configuration_matches_fixture": true,
+    "stopped_at": "connector_startup",
+    "host_available_memory_mib_at_guard": 413,
+    "connector_oom_killed": false,
+    "containers_removed": 7,
+    "unrelated_container_states_preserved": true,
+    "native_index_and_search_after_receipt_loss_verified": false
+  },
+  "relay_checks": {
+    "real_tls_rejects_untrusted_certificate": true,
+    "real_verified_tls_replays_same_synthetic_record": true,
+    "real_loopback_rejects_another_owner_token": true,
+    "managed_publication_and_relay_tests_passed": 36
+  }
+}

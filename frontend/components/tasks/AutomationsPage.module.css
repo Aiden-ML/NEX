@@ -1,0 +1,255 @@
+.planList {
+  display: grid;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.plan {
+  display: grid;
+  grid-template-columns: 124px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid var(--nex-border);
+  border-radius: 16px;
+  background: var(--nex-surface);
+  transition: border-color var(--motion-control);
+}
+
+.schedule {
+  align-self: stretch;
+  display: grid;
+  justify-items: start;
+  align-content: center;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--nex-subtle);
+  color: var(--nex-muted);
+}
+
+.schedule strong {
+  font-size: 26px;
+  font-weight: 550;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  color: var(--nex-text);
+}
+
+.schedule span {
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.planTitle {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--nex-text);
+  font: inherit;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.planContent {
+  min-width: 0;
+}
+
+.planContent p {
+  margin: 9px 0 16px;
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--nex-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.planState {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--nex-muted);
+  font-size: 11px;
+}
+
+.planState > span {
+  width: 6px;
+  height: 6px;
+  background: var(--nex-muted);
+  border-radius: 50%;
+}
+
+.planState > span[data-enabled='true'] {
+  background: var(--nex-accent);
+}
+
+.planActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 258px;
+  column-gap: 28px;
+  row-gap: 24px;
+}
+
+.instructions {
+  min-width: 0;
+}
+
+.contentLabel {
+  display: grid;
+  gap: 6px;
+  margin: 24px 0 12px;
+}
+
+.contentLabel strong {
+  font-size: 13px;
+  font-weight: 550;
+}
+
+.contentLabel span {
+  font-size: 12px;
+  color: var(--nex-muted);
+}
+
+.scheduleEditor {
+  border-radius: 14px;
+  background: var(--nex-subtle);
+  padding: 20px;
+}
+
+.scheduleEditor h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 24px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.scheduleSummary {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 24px 0 0;
+  font-size: 11px;
+  line-height: 1.8;
+  color: var(--nex-muted);
+}
+
+.scheduleSummary svg {
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.editorFooter {
+  position: sticky;
+  bottom: -28px;
+  z-index: 2;
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--nex-border);
+  background: var(--nex-surface);
+}
+
+.editorFooter > span {
+  font-size: 11px;
+  color: var(--nex-muted);
+}
+
+.editorFooter > div {
+  display: flex;
+  gap: 10px;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 80px 24px;
+  color: var(--nex-muted);
+  text-align: center;
+}
+
+.empty strong {
+  color: var(--nex-text);
+  font-size: 16px;
+  font-weight: 550;
+}
+
+.empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+@media (hover: hover) {
+  .plan:hover {
+    border-color: color-mix(in srgb, var(--nex-accent) 25%, var(--nex-border));
+  }
+
+  .planTitle:hover {
+    color: var(--nex-accent);
+  }
+}
+
+@media (width <= 900px) {
+  .plan {
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .planActions {
+    grid-column: 2;
+  }
+}
+
+@media (width <= 740px) {
+  .editor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .editorFooter {
+    align-items: flex-end;
+  }
+
+  .editorFooter > span {
+    max-width: 12em;
+    line-height: 1.8;
+  }
+}
+
+@media (width <= 650px) {
+  .plan {
+    padding: 18px;
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .schedule {
+    padding: 12px;
+  }
+
+  .schedule strong {
+    font-size: 21px;
+  }
+
+  .editorFooter {
+    bottom: -20px;
+    padding-block: 14px 0;
+    flex-wrap: wrap;
+  }
+}

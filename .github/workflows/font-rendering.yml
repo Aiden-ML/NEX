@@ -1,0 +1,55 @@
+name: Chinese font rendering
+
+on:
+  pull_request:
+    paths:
+      - 'frontend/app/globals.css'
+      - 'frontend/app/layout.tsx'
+      - 'frontend/components/platform/SignInRobot.tsx'
+      - 'frontend/next.config.mjs'
+      - 'frontend/package.json'
+      - 'frontend/pnpm-lock.yaml'
+      - 'frontend/playwright.config.mjs'
+      - 'frontend/public/brand/sign-in-robot*'
+      - 'frontend/tests/production/font-rendering.spec.mjs'
+      - 'frontend/tests/production/sign-in-robot.spec.mjs'
+      - '.github/workflows/font-rendering.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: font-rendering-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  font-rendering:
+    name: Chrome font rendering (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15]
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - name: Enable Corepack
+        run: corepack enable
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version-file: frontend/.nvmrc
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - name: Install locked dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Build production frontend
+        run: pnpm build
+      - name: Check the fonts used to render Chinese text
+        run: pnpm test:fonts:browser
+      - name: Verify the login robot sandbox and offline fallback
+        run: pnpm test:robot:browser

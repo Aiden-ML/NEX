@@ -1,0 +1,261 @@
+{
+  "recorded_at": "2026-11-28T03:46:40.351704+00:00",
+  "source_commit": "b35ce641ab33f69a3e9ccd452d7b049fdf7cf2ab",
+  "scope": "Bounded native DOCX/XLSX/CSV parsing and actual pinned Data-Juicer CPU operators over a dedicated TCP service, integrated with original/ACL/Redis/SQL index lifecycle",
+  "passed": true,
+  "whole_platform_enterprise_acceptance": false,
+  "schema_version": 6,
+  "upstream": {
+    "repository": "datajuicer/data-juicer",
+    "revision": "2ee5b0f6b71105ffa4fe19c8604fae254cc4d44f",
+    "version": "1.6.2",
+    "worktree_modified": false,
+    "operators": [
+      "fix_unicode_mapper",
+      "whitespace_normalization_mapper"
+    ],
+    "profile": "unicode-whitespace-v1",
+    "normal_import_and_real_mapper_process_called": true,
+    "no_copied_or_substituted_operator": true
+  },
+  "local": {
+    "source_tests": 590,
+    "installed_wheel_tests": 590,
+    "actual_office_and_lifecycle_tests": 16,
+    "remote_http_contract_tests": 22,
+    "runtime_composition_tests": 5,
+    "actual_deadline_child_killed_and_reaped": true,
+    "ruff_check": "passed",
+    "ruff_format_files": 170,
+    "build": "sdist and wheel passed",
+    "wheel_runtime_files_match_source": 97,
+    "compatible_backend_dependencies": 199,
+    "new_backend_dependencies": {
+      "python-docx": "1.2.0",
+      "openpyxl": "3.1.5",
+      "defusedxml": "0.7.1",
+      "et-xmlfile": "2.0.0"
+    },
+    "compose_config": "passed with synthetic required inputs; no deploy",
+    "configured_secret_scan": "passed",
+    "artifact_sha256": {
+      "agentic_rag_backend-0.1.0-py3-none-any.whl": "7121777f6a9722d29d823461557ba9fdc5c326db3e17e4fc5333d85adf69864a",
+      "agentic_rag_backend-0.1.0.tar.gz": "9a0ec50da034ea13d7ab009a1ed52942b501b72b3dfe5a7b6027edc7655b2d51"
+    }
+  },
+  "native_batch": {
+    "new_images": 0,
+    "native_gateway_ready": {
+      "ready": true,
+      "engine": "data-juicer",
+      "version": "1.6.2",
+      "profile": "unicode-whitespace-v1",
+      "model_modules_loaded": 0,
+      "ray_cluster_started": false
+    },
+    "pipeline": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "real_tcp_native_operators_then_local_pii_and_quality": true,
+          "gateway_authentication_and_no_arbitrary_recipe": true,
+          "docx_real_http_raw_worker_provenance_index": true,
+          "xlsx_real_http_raw_worker_provenance_index": true,
+          "csv_real_http_raw_worker_provenance_index": true,
+          "restart_rebuild_repeats_real_operators_and_reuses_raw": true,
+          "all_real_redis_messages_acknowledged": true,
+          "stream_cleaned": true,
+          "schema_cleaned": true,
+          "completed": true
+        },
+        "counts": {
+          "docx_chunks": 2,
+          "xlsx_chunks": 2,
+          "csv_chunks": 2,
+          "worker_messages": 6
+        }
+      }
+    },
+    "catalog": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "v5_to_v6_preserves_real_catalog_and_acl": true,
+          "native_acl_before_pagination_binary_order_and_literal_filters": true,
+          "native_sql_never_selects_bodies_or_full_quality_report": true,
+          "real_worker_quality_rejection_report_and_no_index_leak": true,
+          "real_worker_forged_marker_cannot_hide_pii_or_enter_index": true,
+          "native_latest_tombstone_never_resurrects_old_published_revision": true,
+          "native_check_rolls_back_quality_report_lineage_and_job_finish": true,
+          "revocation_and_quality_report_survive_restart": true,
+          "stream_cleaned": true,
+          "schema_cleaned": true,
+          "completed": true
+        },
+        "counts": {
+          "http_assertions": 15,
+          "bounded_real_sql_reads": 3,
+          "worker_messages": 9
+        }
+      }
+    },
+    "acl": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "v3_to_v4_preserves_six_real_row_types": true,
+          "legacy_default_deny": true,
+          "explicit_bootstrap_dry_run_apply_audit_immutable_owner": true,
+          "signed_identity_default_deny_cross_tenant_and_forged_system": true,
+          "owner_immutable_and_put_metadata_cannot_escalate": true,
+          "reader_read_only": true,
+          "editor_processes_rebuilds_and_inherits_owner_without_management": true,
+          "manager_and_explicit_document_grant": true,
+          "native_audit_check_rolls_back_grant_and_event": true,
+          "inheritance_disabled_survives_restart": true,
+          "source_revocation_survives_restart": true,
+          "real_worker_completes_revoked_submitter_task_with_sql_index": true,
+          "audit_contains_only_safe_fields_and_types": true,
+          "stream_cleaned": true,
+          "schema_cleaned": true,
+          "completed": true
+        },
+        "counts": {
+          "migration_preserved_rows": 7,
+          "http_assertions": 90,
+          "native_check_violations": 1,
+          "worker_messages": 3,
+          "sql_index_chunks": 1,
+          "audit_events": 16
+        }
+      }
+    },
+    "outbox": {
+      "exit": 0,
+      "report": {
+        "passed": true,
+        "checks": {
+          "requires_isolated_disposable_database": true,
+          "v2_to_current_preserves_job_and_lease": true,
+          "kill_after_commit_before_enqueue": true,
+          "crash_worker_replays_and_acks": true,
+          "native_enqueue_marker_rollback": true,
+          "duplicate_once_and_acked": true,
+          "two_pg_connections_one_dispatch": true,
+          "parallel_dispatch_processed_and_acked": true,
+          "controlled_queue_fault_backoff": true,
+          "backoff_skips_probe_without_job_retry": true,
+          "real_redis_restored_worker_replays": true,
+          "same_worker_recovers_after_native_redis_pause": true,
+          "outbox_database_error_rolls_back_entire_intake": true,
+          "cleanup_completed": true
+        },
+        "counts_before_cleanup": {
+          "parallel_dispatches": 1,
+          "redis_loop_network_errors": 11,
+          "processing_outbox": 5,
+          "processing_leases": 1,
+          "index_records": 5,
+          "chunks": 5,
+          "lineage_events": 10,
+          "processing_jobs": 6,
+          "document_versions": 5,
+          "raw_objects": 5,
+          "original_uploads": 0,
+          "data_sources": 1
+        }
+      }
+    },
+    "intake": {
+      "exit": 0,
+      "report": {
+        "scope": "real_postgresql_and_redis_intake_reliability",
+        "database": {
+          "passed": true,
+          "checks": {
+            "four_actual_connections": true,
+            "concurrent_versions_contiguous": true,
+            "no_revision_lost": true,
+            "one_job_and_lineage_per_revision": true,
+            "actual_db_error_rolled_back_all_tables": true,
+            "nested_intake_rejected_before_dispatch": true,
+            "failed_intake_did_not_consume_revision": true,
+            "revision_conflict_keeps_original": true
+          },
+          "allocated_revisions": 33
+        },
+        "queue": {
+          "passed": true,
+          "checks": {
+            "active_oldest_does_not_hide_stale": true,
+            "one_receive_claims_only_one": true,
+            "second_pending_delivered": true,
+            "all_deliveries_acknowledged": true,
+            "empty_poll_returns_without_block_zero": true
+          },
+          "empty_poll_seconds": 0.0009
+        },
+        "passed": true
+      }
+    },
+    "actual_gateway_outage_no_local_fallback_raw_retained": true,
+    "gateway_peak_commit_bytes": 161763328,
+    "gateway_stopped": true,
+    "containers_removed": 2,
+    "all_created_containers_removed": true,
+    "gateway_memory_limit_bytes": 536870912,
+    "passed": true
+  },
+  "clean_service_environment": {
+    "fresh_venv": true,
+    "include_system_site_packages": false,
+    "compatible_dependencies": 78,
+    "requirements": "deploy/data-juicer/requirements.txt",
+    "backend_environment_received_data_juicer_dependencies": false,
+    "ray_python_package_imported": true,
+    "ray_cluster_started": false,
+    "local_model_packages_or_weights_installed": false
+  },
+  "initial_probe": {
+    "normal_upstream_operator_initialization_requested_missing_ray_dependency": true,
+    "implicit_install_prevented_by_python_audit_hook": true,
+    "ray_then_explicitly_installed_in_isolated_service_environment": true,
+    "normal_upstream_operator_process_probe_passed": true
+  },
+  "first_native_batch": {
+    "passed": false,
+    "real_pipeline_and_all_regressions_passed": true,
+    "outage_error_was_rewrapped_as_quality_error": true,
+    "fix": "Propagate CleaningDependencyError; preserve 503 and infrastructure-failure semantics instead of content-quality rejection",
+    "resources_cleaned": true,
+    "peak_commit_bytes": 232374272
+  },
+  "resources": {
+    "new_images": 0,
+    "temporary_containers_removed": 2,
+    "postgres_memory_limit_bytes": 268435456,
+    "redis_memory_limit_bytes": 67108864,
+    "gateway_memory_limit_bytes": 536870912,
+    "metric": "Windows Job process committed-memory peak, not RSS or whole-platform capacity",
+    "temporary_credentials_removed": true,
+    "model_api_calls": 0,
+    "model_weights_downloaded": 0,
+    "preexisting_qdrant_cassandra_bookie_untouched": true,
+    "intermediate_dependency_directory_cleanup": "Automatic policy review rejected recursive deletion; ignored directory retained",
+    "isolated_service_environment_retained_for_reuse": true
+  },
+  "boundaries": [
+    "Actual generated DOCX/XLSX/CSV fixtures and real libraries; not an external financial Office corpus or malicious-file certification",
+    "Backend HTTP uses ASGI; cleaning uses loopback TCP; no remote host, proxy/TLS or production load acceptance",
+    "Office limits and deadline are not an operating-system memory sandbox",
+    "Legacy binary Office, macros, encryption, drawings/images/charts/embedded objects, mathematical/field/revision/footnote content fail closed rather than claiming full extraction",
+    "XLSX formulas are not executed; cached values are explicitly unverified",
+    "Dedicated gateway Python audit hook is not an operating-system sandbox against malicious dependencies",
+    "No remote OCR, enterprise/database/Web collection, cross-document deduplication or PipesHub/rag_search permission synchronization in this batch",
+    "Native original S3 network gate was not repeated; existing runtime/transaction regression tests passed",
+    "No end-to-end production backup/restore, multi-replica network partition or whole-platform laptop capacity acceptance"
+  ]
+}

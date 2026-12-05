@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-27",
+  "scope": "Read-only diagnosis of the one failed fetch in the existing isolated-DNS real research run; no replay or new model invocation",
+  "prior_evidence": "pipeshub-web-dns-2026-11-27.json",
+  "native_record": {
+    "native_record": true,
+    "collection": "chatSessionMessages",
+    "session_id": "6b08f44fda2b07ab6e41d38c",
+    "tool_call_id": "call_00_yAcp5ymWYnwjJt1ZBTri1521",
+    "tool_name": "dynamic__fetch_url",
+    "status": "failed",
+    "url_without_query_or_fragment": "https://developers.cloudflare.com/ai-search/reference/supported-models/index.md",
+    "result_keys": [
+      "ok",
+      "error_type",
+      "error",
+      "retryable",
+      "hint"
+    ],
+    "fields": [
+      {
+        "path": "resultPreview.error_type",
+        "value": "upstream_error"
+      },
+      {
+        "path": "resultPreview.error",
+        "markers": {
+          "unsafe_url": false,
+          "private_ip": false,
+          "timeout": false,
+          "http403": false,
+          "http404": true,
+          "http429": false,
+          "dns": false,
+          "ssrf": false
+        }
+      },
+      {
+        "path": "resultPreview.retryable",
+        "value": "false"
+      }
+    ]
+  },
+  "interpretation": "Native result reports upstream_error; its error text contains HTTP 404, not unsafe_url, timeout or a private-IP rejection. The URL is unavailable in this run. The original result remains partial.",
+  "http_status_evidence": "404 appears in native error text; there was no separate structured HTTP status field",
+  "record_source": "Persisted chatSessionMessages document in the existing labelled acceptance Mongo database; matched sessionId and toolCallId",
+  "safety": {
+    "url_query_and_fragment_removed": true,
+    "raw_error_omitted": true,
+    "credentials_omitted": true,
+    "new_model_calls": 0,
+    "dns_changed": false,
+    "url_safety_disabled": false
+  },
+  "cleanup": {
+    "stopped_acceptance_containers_removed": 10,
+    "container_filter": "label=nex.business.acceptance=true plus exact name allowlist and stopped-state check",
+    "persistent_volumes_preserved": [
+      "nex-business-acceptance-blobs",
+      "nex-business-acceptance-mongo-data",
+      "nex-business-acceptance-neo4j-data",
+      "nex-business-acceptance-qdrant-data",
+      "nex-business-acceptance-redis-data"
+    ],
+    "base_images_preserved_for_reuse": true,
+    "unrelated_containers_touched": false
+  },
+  "limitations": [
+    "This diagnoses one historical failed fetch, not a new successful end-to-end web run",
+    "The earlier ordinary-network private-IP/DNS failure remains separate",
+    "The webpage open attempt through the web tool was inaccessible; native record is the basis of this diagnosis"
+  ]
+}

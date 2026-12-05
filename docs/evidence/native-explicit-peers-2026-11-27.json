@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-27",
+  "base_candidate": "74b5681",
+  "scope": "Explicit native peer parameter integration through the normal capability executor and full FinRobot pipeline with actual providers and remote model",
+  "source_sha256": {
+    "src/agentic_rag/capabilities/finance.py": "81cb6bad2617292e9153e9a6ebd876ea25d6842b5bc10fde43843d5e8bb1b25e",
+    "src/agentic_rag/capabilities/finrobot.py": "2ba1573eb75f5c5d304f597c44c94dd761408e67471d9a78dc1d4fe8b066931a",
+    "src/agentic_rag/financial_data/native_peers.py": "60883b6f027c6152843bd027720e7812f9149b9a33bb88396f603d19166115b9",
+    "tests/test_native_peer_comparison.py": "2cc718d2c9ff337030308fe4d05841c66c651af8c4a28c2f69c9b4142509d6bb",
+    "scripts/verify_finrobot_runtime.py": "b6969960dc949cd35d4bf743106e1410ab02b5337f4c050a38fd1bf15a20764e"
+  },
+  "live_probe": {
+    "event": "matrix_finished",
+    "passed": false,
+    "reports": [
+      {
+        "pipeline_returned": true,
+        "capability": "peer_comparison",
+        "status": "partial",
+        "structured_keys": [
+          "historical_metrics",
+          "price_session",
+          "statistical_bench",
+          "target_data"
+        ],
+        "output_contract_checks": {
+          "observed_peers": true,
+          "only_requested_peers": true
+        },
+        "warnings": [
+          "Target effective tax rate unavailable; core P/E uses substitute rate 21.0%"
+        ],
+        "summary_length": 19362,
+        "financial_acceptance": "output_contract_only",
+        "requested_peers": [
+          "PEP",
+          "MNST",
+          "KDP"
+        ],
+        "observed_peers": [
+          "PEP",
+          "MNST",
+          "KDP"
+        ],
+        "run_id": "run_3f13af9842f04ab6a6e310c68bbea954"
+      }
+    ]
+  },
+  "integration_checks_passed": true,
+  "complete_business_acceptance_passed": false,
+  "versions": {
+    "fast_agent": "0.10.66",
+    "finrobot": "2.0.0",
+    "pydantic_ai": "2.66.0",
+    "google_genai": "3.4.0",
+    "edgartools": "5.31.5",
+    "yfinance": "1.8.0"
+  },
+  "local_checks": {
+    "tests_passed": 122,
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "python_files": 99,
+    "installed_dependency_compatibility": "uv pip check passed"
+  },
+  "limitations": [
+    "Result is partial because target effective tax rate is unavailable and upstream uses a 21 percent substitute",
+    "No independent review of peer industry comparability, financial accuracy or substituted assumptions",
+    "Native auto-selection, earnings coverage and full equity research are not claimed repaired by this parameter change",
+    "This probe covers capability execution; authenticated API and typed Agent tool argument routing were checked by tests"
+  ]
+}

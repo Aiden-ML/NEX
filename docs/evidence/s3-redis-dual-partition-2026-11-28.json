@@ -1,0 +1,87 @@
+{
+  "recorded_at": "2026-11-28T07:16:33.2456717Z",
+  "scope": "Simultaneous application TCP partitions to real S3 and Redis, staggered recovery, and exactly one delivery to the PostgreSQL reference index",
+  "evidence": {
+    "passed": true,
+    "new_images": 0,
+    "originals": {
+      "passed": true,
+      "checks": {
+        "native_app_startup_gate": true,
+        "http_202_committed_remote_bytes_empty_pg_content": true,
+        "manager_only_upload_status_no_object_key": true,
+        "first_worker_parsed_cleaned_sql_indexed": true,
+        "first_worker_read_real_s3_and_acknowledged": true,
+        "restarted_worker_parsed_cleaned_sql_indexed": true,
+        "restart_rebuild_same_raw_zero_real_puts": true,
+        "soft_delete_retains_committed_original": true,
+        "native_pg_check_failure_after_put": true,
+        "spawned_put_crash_durable_pending": true,
+        "pending_orphans_retired_and_really_deleted": true,
+        "late_put_repeated_recheck_really_deletes": true,
+        "real_stream_drained_after_restart": true,
+        "redis_partition_marks_api_unready": true,
+        "s3_partition_retains_failed_reservation_without_new_job": true,
+        "same_api_recovers_s3_and_preserves_original": true,
+        "s3_recovers_first_and_redis_outbox_keeps_draft": true,
+        "readiness_recovers_after_both_links": true,
+        "redis_after_s3_partition_parsed_cleaned_sql_indexed": true,
+        "restored_redis_delivers_and_acks_exactly_once": true,
+        "s3_prefix_cleaned": true,
+        "stream_cleaned": true,
+        "schema_cleaned": true,
+        "completed": true
+      },
+      "counts": {
+        "http_assertions": 18,
+        "worker_messages": 3,
+        "sql_index_chunks": 3,
+        "native_check_violations": 1,
+        "spawned_post_put_crashes": 1,
+        "orphan_deletion_attempts": 4,
+        "cleanup_s3_objects": 2
+      }
+    },
+    "postgres_and_redis": {
+      "scope": "real_postgresql_and_redis_intake_reliability",
+      "database": {
+        "passed": true,
+        "checks": {
+          "four_actual_connections": true,
+          "concurrent_versions_contiguous": true,
+          "no_revision_lost": true,
+          "one_job_and_lineage_per_revision": true,
+          "actual_db_error_rolled_back_all_tables": true,
+          "nested_intake_rejected_before_dispatch": true,
+          "failed_intake_did_not_consume_revision": true,
+          "revision_conflict_keeps_original": true
+        },
+        "allocated_revisions": 33
+      },
+      "queue": {
+        "passed": true,
+        "checks": {
+          "active_oldest_does_not_hide_stale": true,
+          "one_receive_claims_only_one": true,
+          "second_pending_delivered": true,
+          "all_deliveries_acknowledged": true,
+          "empty_poll_returns_without_block_zero": true
+        },
+        "empty_poll_seconds": 0.0012
+      },
+      "recovery": {
+        "passed": true,
+        "checks": {
+          "readiness_before_disconnect": true,
+          "readiness_surfaces_the_first_session_loss": true,
+          "same_api_recovers_with_new_backend_pid": true,
+          "transaction_loss_surfaces_and_reopens_between_operations": true,
+          "guard_loss_surfaces_and_reopens_between_operations": true,
+          "uncommitted_and_unpinned_writes_absent": true
+        }
+      },
+      "passed": true
+    },
+    "containers_removed": true
+  }
+}

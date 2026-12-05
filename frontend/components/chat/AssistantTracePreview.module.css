@@ -1,0 +1,187 @@
+.veraTraceWrap {
+  margin-bottom: 10px;
+}
+
+.veraMetaToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 0;
+  color: var(--nex-muted);
+  font-size: 12.5px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: color 80ms ease;
+}
+
+.veraMetaToggle:hover {
+  color: var(--nex-text);
+}
+
+.veraMetaSummary {
+  line-height: 1.4;
+}
+
+.veraDotStrip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.veraDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--nex-muted);
+}
+
+.veraDot[data-state='done'] {
+  background: #22c55e;
+}
+
+.veraDot[data-state='error'] {
+  background: #f59e0b;
+}
+
+.veraChevron {
+  transition: transform 140ms ease;
+}
+
+.veraChevron[data-open='true'] {
+  transform: rotate(90deg);
+}
+
+.veraMetaBody {
+  margin: 6px 0 6px 6px;
+  padding-left: 12px;
+  border-left: 1.5px solid var(--nex-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.veraDetailRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.veraDetailTrigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 2px 0;
+  color: var(--nex-muted);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.veraDetailTrigger:hover {
+  color: var(--nex-text);
+}
+
+.veraDetailLabel {
+  font-weight: 600;
+}
+
+.veraToolName {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 600;
+  color: var(--nex-text);
+  flex-shrink: 0;
+}
+
+.veraToolSummary {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  color: var(--nex-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.veraThinkingText {
+  padding: 6px 0 4px 10px;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--nex-muted);
+  white-space: pre-wrap;
+}
+
+.veraToolDetail {
+  padding: 4px 0 6px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.veraCode {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--nex-subtle);
+  color: var(--nex-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  line-height: 1.55;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.veraToolOutput {
+  font-size: 12px;
+  color: var(--nex-muted);
+  line-height: 1.6;
+}
+
+.veraSubagentList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.veraSubagentRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px 8px;
+  margin-left: -8px;
+  border-radius: 7px;
+  color: var(--nex-text);
+  font-size: 12.5px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background-color 80ms ease;
+}
+
+.veraSubagentRow:hover {
+  background: color-mix(in srgb, var(--nex-text) 6%, transparent);
+}
+
+.veraSubagentName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.veraSubagentPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 450;
+  color: var(--nex-muted);
+  flex-shrink: 0;
+}
+
+.veraSubagentPill i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+}

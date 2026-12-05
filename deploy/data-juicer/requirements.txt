@@ -1,0 +1,33 @@
+# Dedicated CPU-only service dependencies. No torch, model weights or backend
+# business runtime. Mount the clean pinned upstream checkout separately.
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+httpx>=0.27,<1
+datasets>=4.7,<5
+fsspec>=2026.1.0
+pandas>=2,<4
+numpy>=1.26.4,<3
+pyarrow>=17
+loguru>=0.7,<1
+ftfy>=6,<7
+jsonargparse[signatures]>=4,<5
+jsonlines>=4,<5
+multiprocess==0.70.16
+dill==0.3.8
+psutil>=6,<8
+uv>=0.9,<1
+emoji==2.2.0
+tabulate>=0.9,<1
+beautifulsoup4>=4,<5
+requests>=2,<3
+wget==3.2
+Pillow>=11,<13
+mwparserfromhell>=0.7,<1
+regex>=2025.1
+tomli>=2,<3
+tomli-w>=1,<2
+gitpython>=3.1,<4
+dep-logic>=0.5,<1
+zstandard>=0.23,<1
+lz4>=4,<5
+ray==2.52.0

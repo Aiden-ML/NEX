@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-28",
+  "scope": "Installed backend wheel and operator CLI on SQLite and real PostgreSQL 16.16. PostgreSQL export runs with a temporary SELECT-only role while a writer commits records during export.",
+  "checks": {
+    "explicit_tenant_export_omits_other_tenants": true,
+    "committed_concurrent_writes_are_absent_from_both_zip_entries": true,
+    "concurrent_deliveries_and_events_remain_in_the_live_database": true,
+    "sqlite_uses_a_single_read_snapshot_across_both_tables": true,
+    "stored_values_match_database_rows": true,
+    "ndjson_counts_byte_sizes_and_sha256_are_verified": true,
+    "valid_zip_crc_with_modified_payload_fails_manifest_verification": true,
+    "existing_destination_survives_early_and_late_collisions": true,
+    "incomplete_or_over_budget_export_leaves_no_archive_or_temp_file": true,
+    "stdout_contains_counts_or_safe_error_type": true,
+    "temporary_postgres_schema_role_and_container_removed": true
+  },
+  "verification": {
+    "audit_tests_passed": 9,
+    "combined_installed_wheel_tests_passed": 41,
+    "docker_images_created": 0
+  },
+  "repeat": {
+    "suite": "python -m unittest discover -s tests -p test_outbox_audit*.py -v",
+    "postgres_environment": "TEST_OUTBOX_AUDIT_POSTGRES_DSN",
+    "requirements": "Set PYTHONPATH to src or install the wheel. Native tests use only a disposable database and require permission to create a schema and role."
+  },
+  "passed": true
+}

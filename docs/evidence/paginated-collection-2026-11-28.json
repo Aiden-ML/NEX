@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-28",
+  "scope": "Actual loopback HTTP endpoint, SQLite and PostgreSQL 16.16, bounded parsing subprocess, platform cleaning and SQL reference publication. Native PipesHub payload is checked locally.",
+  "checks": {
+    "unauthorized_user_sends_no_upstream_request": true,
+    "same_endpoint_receives_encoded_cursor_and_snapshot_header": true,
+    "exact_csv_page_bytes_are_retained_in_one_deterministic_original": true,
+    "pii_cleaning_preserves_content_and_page_local_line_range": true,
+    "native_payload_carries_archive_entry_and_record_row": true,
+    "same_pages_with_a_new_server_snapshot_id_reuse_version_and_job": true,
+    "different_server_snapshot_on_a_later_page_creates_no_version": true,
+    "changed_page_content_creates_new_version_and_job": true,
+    "well_formed_archive_with_inconsistent_csv_header_remains_unpublished": true,
+    "temporary_schema_and_container_removed": true,
+    "native_pipeshub_calls": 0,
+    "new_docker_images": 0
+  },
+  "repeat": {
+    "suite": "python -m unittest discover -s tests -p test_paginated_collection.py -v",
+    "postgres_environment": "TEST_PAGINATED_COLLECTION_POSTGRES_DSN",
+    "requirements": "Set PYTHONPATH to src or install the backend wheel. PostgreSQL verification uses a disposable database with permission to create a temporary schema."
+  },
+  "passed": true
+}

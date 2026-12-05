@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-27",
+  "candidate_base": "6688fef409623b3eca26f1be6ae69c092ee1cf21",
+  "scope": "Real China financial data API and normalization only; business and Agent routing pending",
+  "provider_sha256": "270113897ade00aebc13f3d95bdbcb11faa47b43d9450bb08bb80a3b80c5b6d2",
+  "normalizer_sha256": "57ae0e2a9f4b1322f6a82b61a5c698d9205ca817dfd1b77650b70a565b1c3a4e",
+  "upstream_versions": {
+    "akshare": "1.20.70",
+    "aktools": "0.1.13"
+  },
+  "live_probe": {
+    "passed": true,
+    "scope": "real_china_statement_api",
+    "ticker": "600519.SH",
+    "source": "akshare_sina",
+    "fetched_at": "2026-11-27T03:21:11.011550+00:00",
+    "period_end": "2026-09-30",
+    "period_bases": {
+      "income": "year_to_date",
+      "balance": "point_in_time",
+      "cashflow": "year_to_date"
+    },
+    "rows": {
+      "income": 104,
+      "balance": 104,
+      "cashflow": 100
+    },
+    "checks": {
+      "three_common_period_statements": true,
+      "source_values_present": true,
+      "cny_consolidated": true
+    },
+    "fmp_or_sec_required": false
+  },
+  "tests": {
+    "passed": 81
+  },
+  "paid_financial_api_used": false,
+  "local_model_loaded": false,
+  "business_capability_acceptance": false
+}

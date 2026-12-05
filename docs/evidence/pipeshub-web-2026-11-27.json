@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-27",
+  "candidate_base": "6ecf968e1db14b189debd8384627d4d059a323f6",
+  "provider_sha256": "83bf138fa2c36807318fd7dc75d60d790cd22011860617a692e7ca62b59b806b",
+  "provider_file": "src/agentic_rag/providers/pipeshub.py",
+  "scope": "Real Tavily setup and public deep-search call; replay captured native response against failure-state fix",
+  "tavily_native_health_check_passed": true,
+  "original_live_run_id": "run_4c358be8e5bd44f48f1cfe0eaddc9b49",
+  "original_live_status_before_failure_state_fix": "success",
+  "upstream_conversation_id": "6b08eefba4a8e08f544b4a02",
+  "native_tool_status_counts": {
+    "completed": 11,
+    "failed": 5
+  },
+  "native_tools": [
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_sdNNbN74qe2QmE3qSTSH1309"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_XTSPLn6ELg6XdT6FdARX9292"
+    },
+    {
+      "tool_name": "dynamic__fetch_url",
+      "status": "failed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_fXE60BSzCMW2n66W8TS96696"
+    },
+    {
+      "tool_name": "dynamic__fetch_url",
+      "status": "failed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_nVBCUYfvcQcLFaXf709g6877"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_csjOpG3WqV5ZWTOUvoym7582"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_4sCLt6pLvAoIPr3IDqxp2595"
+    },
+    {
+      "tool_name": "dynamic__fetch_url",
+      "status": "failed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_avzSNItHD4LL6eXpyw9B5458"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_TXFoU7FZi1zfdKBorbLY1938"
+    },
+    {
+      "tool_name": "dynamic__fetch_url",
+      "status": "failed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_u7Ta0Y6CDx1u18bmkMTm7686"
+    },
+    {
+      "tool_name": "dynamic__fetch_url",
+      "status": "failed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_ezlryHqgLqnmLkKv1cZ82735"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_a9xv9J6uOoCy2mCx31bx9590"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_qz1P3lQnBaSMiGugp86p8548"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_VNS41Kj1KRT95TKp7XzA0327"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_1BW5rUlD1TUmvuu8p0T56747"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_00_22wiG67E0FYuN8xVDdFI6479"
+    },
+    {
+      "tool_name": "dynamic__web_search",
+      "status": "completed",
+      "run_id": "ab02be43-b507-4997-848c-30593d96131d",
+      "tool_call_id": "call_01_DiuMHJaFL7aOBS0epxBD6298"
+    }
+  ],
+  "evidence_count": 12,
+  "sources": [
+    {
+      "url": "https://developers.cloudflare.com/workers-ai/models/bge-m3#:~:text=Skip%20to%20content,truncate%5C_inputs",
+      "characters": 1355
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing#:~:text=Model%20%7C%20Price%20in%20Tokens,per%20M%20input%20tokens",
+      "characters": 1398
+    },
+    {
+      "url": "https://developers.cloudflare.com/ai-search/configuration/models/supported-models#:~:text=Provider%20%7C%20Alias%20%7C%20Vector%20dims,models%20marked%20for%20end%2Dof%2Dlife",
+      "characters": 966
+    },
+    {
+      "url": "https://developers.cloudflare.com/changelog/post/2025-03-17-new-workers-ai-models#:~:text=cf%2Fbaai%2Fbge%2Dm3%20%2D%20a%20multi%2Dlingual%20embeddings,by%20reranking%20the%20outputs",
+      "characters": 981
+    },
+    {
+      "url": "https://huggingface.co/BAAI/bge-m3#:~:text=Model%20Name%20%7C%20Dimension%20%7C%20Sequence,use%20Vespa%20and%20Milvus",
+      "characters": 1382
+    },
+    {
+      "url": "https://bge-model.com/bge/bge_m3.html#:~:text=Model%20%7C%20Language%20%7C%20Parameters%20%7C%20Model,Sparse%20Retrieval",
+      "characters": 1360
+    },
+    {
+      "url": "https://docs.api.nvidia.com/nim/reference/baai-bge-m3#:~:text=Model%20Name%20%7C%20Dimension%20%7C%20Sequence,retrieval%20pipeline%20in%20RAG",
+      "characters": 1153
+    },
+    {
+      "url": "https://openrouter.ai/baai/bge-m3#:~:text=BAAI%3A%20bge%2Dm3,Embeddings%240.01%2FM%20tokens",
+      "characters": 1199
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers-ai/models/bge-base-en-v1.5#:~:text=Model%20ID,data",
+      "characters": 1434
+    },
+    {
+      "url": "https://developers.cloudflare.com/workers-ai/models/bge-large-en-v1.5#:~:text=Model%20ID,import%20requests%20ACCOUNT_ID%20%3D%20%22your%2Daccount%2Did",
+      "characters": 1323
+    },
+    {
+      "url": "https://custom.typingmind.com/tools/estimate-llm-usage-costs/cloudflare-workers-ai/bge-m3#:~:text=BGE%20M3%20is%20a,is%20this%20cost%20estimation",
+      "characters": 1142
+    },
+    {
+      "url": "https://community.cloudflare.com/t/workers-ai-bge-m3-multi-functionality/827650#:~:text=Feedback,parameters%20for%20bge%2Dm3%20model",
+      "characters": 369
+    }
+  ],
+  "normalization_replay": {
+    "status": "partial",
+    "warnings": [
+      "One or more upstream tools failed or did not finish."
+    ],
+    "checks": {
+      "official_source_present": true,
+      "all_sources_are_web_urls": true,
+      "no_private_fixture_records": true,
+      "expected_dimension_answered": true,
+      "expected_model_answered": true,
+      "failed_tool_state_preserved": true,
+      "incomplete_workflow_is_partial": true
+    },
+    "passed": true
+  },
+  "internal_asgi_recheck_after_fix": {
+    "scope": "live_pipeshub_private_records",
+    "checks": {
+      "owner_positive_control": true,
+      "other_positive_control": true,
+      "other_cannot_read_owner": true,
+      "explicit_private_record_denied": true,
+      "caller_token_cannot_override_binding": true,
+      "authenticated_agent_composition": true
+    },
+    "agent": {
+      "passed": true,
+      "checks": {
+        "expected_tools_called": true,
+        "all_tools_succeeded": true,
+        "expected_fact_answered": true,
+        "each_tool_cited": true,
+        "shared_run_id": true,
+        "completed": true
+      },
+      "run_id": "run_712c80b650be430d9fd444b3fb7878ed",
+      "tool_names": [
+        "rag_search",
+        "competitor_analysis"
+      ],
+      "evidence_count": 7
+    },
+    "passed": true
+  },
+  "tests": {
+    "unit_tests_passed": 74,
+    "changed_python_lint_and_format_passed": true
+  },
+  "full_public_web_workflow_accepted": false,
+  "remaining_issue": "Page hosts resolve to 198.18.* under the current local network. Native fetch_url refuses these non-public addresses. URL safety checks remain enabled.",
+  "not_verified": [
+    "Full page-fetch success",
+    "Independent factual correctness of the model answer",
+    "Production HTTP deployment"
+  ]
+}

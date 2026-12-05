@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-27",
+  "historical_snapshot": true,
+  "scope_candidate": "fe19037",
+  "superseded_by": ["financial-matrix-2026-11-27.json", "financial-composition-2026-11-27.json"],
+  "model": "deepseek-flash",
+  "agent_tool_smoke": {
+    "passed": true,
+    "retrieval": "explicit_test_fixture",
+    "run_id": "run_73913103a9ca4d5c86bb0505202fb7a4",
+    "tool_calls": 1,
+    "status": "success",
+    "stop_reason": "endTurn",
+    "prompt_tokens": 1476,
+    "completion_tokens": 258,
+    "assertions": ["random fixture answer returned", "actual rag_search invocation", "fixture:1 citation returned"],
+    "does_not_prove": ["live PipesHub retrieval", "cross-user upstream ACL isolation"]
+  },
+  "authenticated_agent_api_smoke": {
+    "passed": true,
+    "entrypoint": "/v1/agent/chat (ASGI)",
+    "retrieval": "explicit_test_fixture",
+    "run_id": "run_a30904d597b94a2b802e8321c79a0df1",
+    "tool_calls": 1,
+    "status": "success",
+    "stop_reason": "endTurn",
+    "prompt_tokens": 1454,
+    "completion_tokens": 96,
+    "does_not_prove": ["deployed HTTP server", "live PipesHub retrieval"]
+  },
+  "finrobot_sub_agent_smoke": {
+    "passed": true,
+    "native_sub_agents": ["analysis", "data", "modeling", "report", "synthesis"],
+    "inference_role": "analysis",
+    "expected_response": "NATIVE_READY"
+  },
+  "finrobot_pipeline_smoke": {
+    "pipeline_returned": true,
+    "capability": "valuation_analysis",
+    "ticker": "AAPL",
+    "status": "success",
+    "structured_keys": ["dcf_calc", "historical_data", "historical_metrics", "price_session"],
+    "numeric_contract_checks": {
+      "wacc": true,
+      "implied_price": true,
+      "enterprise_value": true,
+      "equity_value": true
+    },
+    "warnings": [],
+    "provider_log_notices": ["forward_estimates unavailable", "FMP not configured; yfinance fallback", "SEC identity not configured"],
+    "summary_length": 30162,
+    "data_source": "yfinance",
+    "financial_acceptance": "numeric_contract_only",
+    "does_not_prove": ["independent financial correctness", "remaining six financial pipelines"]
+  },
+  "execution_environment": {
+    "agent": "existing fast-agent Python 3.12 virtual environment",
+    "finrobot": "existing agentic-rag-backend:validation image with current platform source mounted read-only",
+    "container_memory_limit_mib": 1536,
+    "container_cpu_limit": 2,
+    "container_limits_are_not_measured_resource_usage": true
+  },
+  "remaining_acceptance": [
+    "live PipesHub retrieval and native research",
+    "live PipesHub cross-user authorization",
+    "remaining financial pipelines and source completeness",
+    "real multi-capability Agent orchestration"
+  ]
+}

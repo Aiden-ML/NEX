@@ -1,0 +1,165 @@
+{
+  "recorded_at": "2026-11-28T02:17:01.711923+00:00",
+  "source_commit": "17752a6cc1ebcf669d74df6be502be5278b2964f",
+  "scope": "Data-platform source/document ACLs, tenant isolation, role boundaries, safe legacy bootstrap and transactional permission audit",
+  "passed": true,
+  "whole_platform_enterprise_acceptance": false,
+  "local": {
+    "source_tests": 417,
+    "installed_wheel_tests": 417,
+    "acl_storage_tests": 52,
+    "acl_service_tests": 12,
+    "acl_api_tests": 5,
+    "legacy_bootstrap_tests": 3,
+    "s3_port_tests": 63,
+    "ruff_check": "passed",
+    "ruff_format_files": 139,
+    "build": "sdist and wheel passed",
+    "wheel_runtime_files_match_source": 78,
+    "all_installed_dependencies_compatible": true,
+    "configured_secret_scan": "passed"
+  },
+  "native_acl": {
+    "passed": true,
+    "checks": {
+      "v3_to_v4_preserves_six_real_row_types": true,
+      "legacy_default_deny": true,
+      "explicit_bootstrap_dry_run_apply_audit_immutable_owner": true,
+      "signed_identity_default_deny_cross_tenant_and_forged_system": true,
+      "owner_immutable_and_put_metadata_cannot_escalate": true,
+      "reader_read_only": true,
+      "editor_processes_rebuilds_and_inherits_owner_without_management": true,
+      "manager_and_explicit_document_grant": true,
+      "native_audit_check_rolls_back_grant_and_event": true,
+      "inheritance_disabled_survives_restart": true,
+      "source_revocation_survives_restart": true,
+      "real_worker_completes_revoked_submitter_task_with_sql_index": true,
+      "audit_contains_only_safe_fields_and_types": true,
+      "stream_cleaned": true,
+      "schema_cleaned": true,
+      "completed": true
+    },
+    "counts": {
+      "migration_preserved_rows": 7,
+      "http_assertions": 90,
+      "native_check_violations": 1,
+      "worker_messages": 3,
+      "sql_index_chunks": 1,
+      "audit_events": 16
+    }
+  },
+  "outbox_regression": {
+    "passed": true,
+    "checks": {
+      "requires_isolated_disposable_database": true,
+      "v2_to_current_preserves_job_and_lease": true,
+      "kill_after_commit_before_enqueue": true,
+      "crash_worker_replays_and_acks": true,
+      "native_enqueue_marker_rollback": true,
+      "duplicate_once_and_acked": true,
+      "two_pg_connections_one_dispatch": true,
+      "parallel_dispatch_processed_and_acked": true,
+      "controlled_queue_fault_backoff": true,
+      "backoff_skips_probe_without_job_retry": true,
+      "real_redis_restored_worker_replays": true,
+      "same_worker_recovers_after_native_redis_pause": true,
+      "outbox_database_error_rolls_back_entire_intake": true,
+      "cleanup_completed": true
+    },
+    "counts_before_cleanup": {
+      "parallel_dispatches": 1,
+      "redis_loop_network_errors": 11,
+      "processing_outbox": 5,
+      "processing_leases": 1,
+      "index_records": 5,
+      "chunks": 5,
+      "lineage_events": 10,
+      "processing_jobs": 6,
+      "document_versions": 5,
+      "raw_objects": 5,
+      "data_sources": 1
+    }
+  },
+  "intake_regression": {
+    "scope": "real_postgresql_and_redis_intake_reliability",
+    "database": {
+      "passed": true,
+      "checks": {
+        "four_actual_connections": true,
+        "concurrent_versions_contiguous": true,
+        "no_revision_lost": true,
+        "one_job_and_lineage_per_revision": true,
+        "actual_db_error_rolled_back_all_tables": true,
+        "nested_intake_rejected_before_dispatch": true,
+        "failed_intake_did_not_consume_revision": true,
+        "revision_conflict_keeps_original": true
+      },
+      "allocated_revisions": 33
+    },
+    "queue": {
+      "passed": true,
+      "checks": {
+        "active_oldest_does_not_hide_stale": true,
+        "one_receive_claims_only_one": true,
+        "second_pending_delivered": true,
+        "all_deliveries_acknowledged": true,
+        "empty_poll_returns_without_block_zero": true
+      },
+      "empty_poll_seconds": 0.0012
+    },
+    "passed": true
+  },
+  "authorization_contract": {
+    "source_owner": "authenticated creator",
+    "new_document_owner": "source owner, not uploading editor",
+    "document_identity": "tenant logical key across revisions with immutable source parent",
+    "roles": [
+      "reader",
+      "editor",
+      "manager"
+    ],
+    "missing_legacy_policy": "default deny; exact operator-selected offline bootstrap only",
+    "worker": "server-only is_system flag; never parsed from bearer claims or request headers",
+    "queued_work_after_submitter_revocation": "internal worker may complete already accepted work; user reads remain denied",
+    "revocation_bound": "new checks and user publication recheck; already-started external writes may finish",
+    "audit": "application append-only, mutation and event share database transaction"
+  },
+  "resources": {
+    "postgresql_image": "postgres:16-alpine",
+    "redis_image": "redis:7.4-bookworm",
+    "postgresql_memory_limit_mib": 256,
+    "redis_memory_limit_mib": 64,
+    "test_containers_removed": [
+      "nex-data-intake-postgres",
+      "nex-data-intake-redis"
+    ],
+    "images_pulled_or_built": 0,
+    "unrelated_services_modified": false,
+    "no_models_called": true,
+    "capacity_acceptance": false
+  },
+  "verifier": {
+    "path": "scripts/verify_data_access.py",
+    "sha256": "3ff8fe0fb44cd014ef136ad292ce2ce0ece1e69b26c4299c09e2fb1acf88d634",
+    "requires_empty_disposable_database_and_isolated_redis": true,
+    "credentials_on_stdin_only": true,
+    "synthetic_content_and_identities": true
+  },
+  "artifacts": {
+    "agentic_rag_backend-0.1.0-py3-none-any.whl": {
+      "sha256": "a6bd50cd0c4a5aa978116b9a58e77e903a940a5c312ac7076c046fc67591317c",
+      "bytes": 149878
+    },
+    "agentic_rag_backend-0.1.0.tar.gz": {
+      "sha256": "44ce59530d45ac1fd0bf9b867d3e489579d4e50811f9f0ca609942188f3e2058",
+      "bytes": 200075
+    }
+  },
+  "remaining": [
+    "Remote originals are still stored inline in the current intake/worker flow",
+    "Object locations/upload commit and orphan recovery not implemented",
+    "PipesHub ingestion and retrieval permission mapping not integrated",
+    "Catalog and connector/cleaning/parser extensions remain open",
+    "Full network-partition, load and laptop capacity acceptance remains open"
+  ]
+}

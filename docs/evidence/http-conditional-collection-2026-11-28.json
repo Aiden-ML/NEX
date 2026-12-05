@@ -1,0 +1,36 @@
+{
+  "recorded_at": "2026-11-28T07:51:08Z",
+  "scope": "Installed backend wheel, actual loopback HTTP fixture, SQLite and PostgreSQL 16.16, two independent API instances. The fixture uses synthetic data and plain loopback HTTP. This is source collection verification.",
+  "checks": {
+    "sqlite_v7_source_survives_v8_schema_upgrade": true,
+    "postgres_v7_source_survives_v8_schema_upgrade": true,
+    "first_collection_stores_exact_original_bytes": true,
+    "restarted_api_reuses_original_version_and_job_with_zero_response_body_bytes": true,
+    "weak_304_triggers_unconditional_fetch": true,
+    "weak_200_clears_the_prior_validator": true,
+    "changed_content_creates_new_version_and_job": true,
+    "in_flight_source_grant_revocation_returns_403": true,
+    "in_flight_document_inheritance_change_returns_403": true,
+    "in_flight_tombstone_triggers_full_fetch_and_new_version": true,
+    "changed_binding_url_does_not_send_prior_etag": true,
+    "etag_absent_from_public_collection_responses": true,
+    "disabled_mode_uses_unconditional_requests": true,
+    "postgres_redis_outbox_regression_passed": true,
+    "isolated_schemas_and_temporary_containers_removed": true
+  },
+  "verification": {
+    "source_tests_discovered": 818,
+    "source_tests_passed": 817,
+    "source_tests_skipped": 1,
+    "installed_wheel_tests_passed": 267,
+    "native_postgres_case_included_in_wheel_run": true,
+    "new_docker_images": 0,
+    "model_calls": 0
+  },
+  "repeat": {
+    "suite": "python -m unittest discover -s tests -p test_http_collection_checkpoint.py -v",
+    "native_postgres_env": "TEST_HTTP_COLLECTION_POSTGRES_DSN",
+    "requirements": "Use an isolated PostgreSQL test database with permission to create a temporary schema. Set PYTHONPATH to src in a source checkout or use an installed wheel."
+  },
+  "passed": true
+}

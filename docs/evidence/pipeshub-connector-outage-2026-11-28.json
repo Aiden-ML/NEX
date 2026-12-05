@@ -1,0 +1,123 @@
+{
+  "recorded_at": "2026-11-28T07:08:46.6038969Z",
+  "source_base": "16dbad979d0086a85001fef11d2f6be4987409d0",
+  "scope": "Real PipesHub connector transport cut before sending a publication. Authenticated API retries the same durable publication after the connection returns.",
+  "passed": true,
+  "host_available_memory_mib_single_observation": 40,
+  "evidence": {
+    "mode": "verify",
+    "health": {
+      "api": true,
+      "connectors": true,
+      "query": true,
+      "indexing": true
+    },
+    "passed": true,
+    "embedding_config": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true
+      },
+      "passed": true
+    },
+    "remote_embedding": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true,
+        "native_query_embedding": true
+      },
+      "embedding_dimension": 1024,
+      "passed": true
+    },
+    "parent_verifier": {
+      "checks": {
+        "configured_remote_embedding_matches_fixture": true,
+        "real_owner_login": true,
+        "kb_push_enabled": true,
+        "parent_completed": true,
+        "original_encrypted_settings_restored": true
+      },
+      "parent": {
+        "checks": {
+          "real_pdf_intake": true,
+          "raw_original_preserved": true,
+          "connector_outage_preserves_draft_and_hides_evidence": true,
+          "draft_hidden_while_native_index_pending": true,
+          "replay_after_connector_outage_reuses_original_intent": true,
+          "production_adapter_native_index_completed": true,
+          "owner_query_returns_exact_cleaned_page": true,
+          "ungranted_reader_has_no_evidence": true,
+          "foreign_tenant_has_no_evidence": true,
+          "granted_reader_gets_same_citation": true,
+          "revocation_removes_citation": true,
+          "published_lineage_has_stable_chunks": true,
+          "tombstone_removes_owner_evidence": true,
+          "tombstone_preserves_original": true,
+          "local_fixture_cleanup": true,
+          "native_fixture_kb_removed": true
+        },
+        "initial_process_seconds": 49.58,
+        "last_native_index_state": "COMPLETED",
+        "passed": true
+      },
+      "passed": true
+    },
+    "container_states": {
+      "indexing": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "query": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "connectors": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 1610612736
+      },
+      "api": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 402653184
+      },
+      "seed-blobs": {
+        "running": false,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 134217728
+      },
+      "qdrant": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 134217728
+      },
+      "neo4j": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 805306368
+      },
+      "redis": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 100663296
+      },
+      "mongo": {
+        "running": true,
+        "oom_killed": false,
+        "exit_code": 0,
+        "memory_limit": 402653184
+      }
+    },
+    "containers_removed": 9,
+    "all_created_containers_removed": true,
+    "unrelated_container_states_preserved": true
+  }
+}

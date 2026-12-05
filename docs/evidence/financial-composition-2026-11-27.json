@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "scope": "real_financial_capability_composition",
+  "checks": {
+    "both_native_capabilities": true,
+    "all_tools_succeeded": true,
+    "shared_run_id": true,
+    "two_computation_snapshots": true,
+    "all_snapshots_cited": true,
+    "normal_completion": true
+  },
+  "run_id": "run_53fbbc4574b94181a7039988166aefea",
+  "status": "success",
+  "tools": [
+    {
+      "name": "valuation_analysis",
+      "status": "success",
+      "evidence_ids": [
+        "finance:4251fc9e73464ddc8a31465621e022f5"
+      ]
+    },
+    {
+      "name": "dividend_valuation",
+      "status": "success",
+      "evidence_ids": [
+        "finance:a17032368b664042bc574836d9d9957d"
+      ]
+    }
+  ],
+  "prompt_tokens": 14562,
+  "completion_tokens": 1019,
+  "warnings": [],
+  "answer": "两个工具都已成功返回。以下是结果对比。\n\n## KO 每股估值对比：DCF vs. 股利折现（DDM）\n\n| 项目 | DCF（valuation_analysis） | 股利折现（dividend_valuation） |\n|---|---|---|\n| 每股内在价值 | **$71.54** | **$54.41** |\n| 对比现价 $97.59 | −26.7%（现价高于估值） | −44.3%（现价高于估值） |\n| 折现率 | WACC **6.74%**（权益成本 7.01%） | 权益成本 **7.01%** |\n| 永续增长率 | 3.0% | 3.0% |\n| 阶段结构 | 10 年明确预测期 + 终值 | 10 年明确股利增长 + Gordon 终值 |\n| 企业价值 / 权益价值 | EV $333.7B；权益 $307.8B | 权益/股 $54.41（PV 股利 $17.28 + PV 终值 $37.12） |\n| 敏感性区间 | $39 – $163 | $33 – $139 |\n| 计算快照 | [证据:finance:4251fc9e73464ddc8a31465621e022f5] | [证据:finance:a17032368b664042bc574836d9d9957d] |\n\n### 各自依赖的关键假设\n\n**DCF（[证据:finance:4251fc9e73464ddc8a31465621e022f5]）**\n- 收入基数：最新 TTM 收入 $51.05B；增速从近 4 年营收 CAGR 3.7% 线性衰减至第 10 年 3.0%\n- EBITDA 利润率 34.1%（近 3 年 EBITDA 利润率中位数）；CapEx/收入 4.4%、D&A/收入 2.3%（近 3 年中位数）\n- 税率 19.75%（软饮行业有效税率，因报表无可用税项）；NWC 占收入 2.0%（原始 13.2% 因含一次性项目被下调/截断）\n- Beta 0.64（行业杠杆 beta）、无风险利率 4.3%、ERP 4.2%、债务成本 5.0%、债务比率 9.2%（净债 $25.88B）\n- 敏感性极宽（$39–163），说明结果对 WACC 与永续增长高度敏感；模型自身也标注利润率高/低摆动对应 $66–$77\n\n**DDM（[证据:finance:a17032368b664042bc574836d9d9957d]）**\n- 起点 DPS $2.12（provider 报告的年度化股利），派息率 62.0%\n- 股利增速在 10 年内固定为 3.0%，之后永续 3.0%——因账面价值失真（ROE×留存率不可靠）且缺乏股利增长历史，未使用可持续增长率推算\n- 派息率在永续期保持不变（非金融企业，回购/再投资不转化为未来股利）\n- 同样采用 Beta 0.64、无风险利率 4.3%、ERP 4.2%，权益成本 7.01%\n\n### 结论与差异解读\n- 两种方法均显示美股现价高于模型内在价值，但幅度差异大（DCF −27% vs. DDM −44%）。\n- **差异根源**：DCF 通过完整 FCF（含回购/再投资/债务效应）捕获全部股东回报；DDM 仅计入现金股利，忽略 KO 大量以回购形式返还的资本，因此结构性偏低。这属于方法固有偏差，而非计算错误。\n- **证据质量提示**：两工具数据源均为 yfinance，且均带 `period_basis_unknown` 降级标记，`period_end`、`ttm_quarter_ends`、P/E 滞后季度、Beta 原始值均为空；DCF 的 Beta/税率/Beta 等采用行业代理值而非公司披露值。因此上述估值应视为方向性参考，不宜当作精确目标价。\n\n两项任务均已完成，无工具失败。",
+  "date": "2026-11-27",
+  "ticker": "KO",
+  "source_candidate": "7ee0066",
+  "model": "deepseek-flash",
+  "extra_body": {
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "independent_financial_correctness": "not_assessed",
+  "token_scope": "outer_fast_agent_only"
+}

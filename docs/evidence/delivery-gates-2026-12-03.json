@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-03",
+  "status": "LOCAL_GATES_PASS_WITH_EXTERNAL_SKIPS",
+  "pre_commit_head": "cc342c3df3b3db5c7d053949418aeff7d9163af9",
+  "product_files": 708,
+  "product_file_bytes_sha256": "b233d25250b7fdd29a9573c6f3c393d6911fddc95f157b32be8ed4829a15023b",
+  "fingerprint_paths": [
+    "src",
+    "tests",
+    "scripts",
+    "evals",
+    "frontend",
+    "pyproject.toml",
+    "Dockerfile"
+  ],
+  "backend": {
+    "command": "python -m unittest discover -s tests -v",
+    "total": 1048,
+    "passed": 1034,
+    "skipped": 14,
+    "failed": 0
+  },
+  "backend_lint": {
+    "command": "ruff check src tests scripts",
+    "passed": true
+  },
+  "backend_format": {
+    "command": "ruff format --check src tests scripts",
+    "files": 356,
+    "passed": true
+  },
+  "frontend": {
+    "command": "pnpm test",
+    "suites": 64,
+    "tests": 212,
+    "passed": true
+  },
+  "frontend_build": {
+    "command": "pnpm build",
+    "passed": true
+  },
+  "raw_logs": {
+    "ship-backend-final.log": {
+      "local_path": "data/qa-runtime/ship-backend-final.log",
+      "sha256": "dae87c548ffe2689306c8cc66f9110defa6adc35d9bcdbb9a574dc3001f88509"
+    },
+    "ship-backend-lint.log": {
+      "local_path": "data/qa-runtime/ship-backend-lint.log",
+      "sha256": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0"
+    },
+    "ship-backend-format.log": {
+      "local_path": "data/qa-runtime/ship-backend-format.log",
+      "sha256": "96beb46882cf0ae91ed615e69559cf524e64997efe2ec68356cd7a75f13c6c65"
+    },
+    "ship-frontend-final-test.log": {
+      "local_path": "data/qa-runtime/ship-frontend-final-test.log",
+      "sha256": "448099f9baf4121835e9e8c3924142b38c42d3695de8bd897338c2fdfccace43"
+    },
+    "ship-frontend-final-build.log": {
+      "local_path": "data/qa-runtime/ship-frontend-final-build.log",
+      "sha256": "b5a0278c0ea6e8f3773af7cfc1a82db80a89d70aede3ab02a11521879510890a"
+    }
+  },
+  "limits": [
+    "Local gates are not remote CI or production acceptance.",
+    "External-service skips remain unverified.",
+    "Financial answer quality is not accepted.",
+    "Raw logs are local ignored artifacts, not committed."
+  ]
+}

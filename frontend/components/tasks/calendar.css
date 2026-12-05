@@ -1,0 +1,99 @@
+.nex-calendar {
+  --fc-border-color: var(--nex-border);
+  --fc-page-bg-color: var(--nex-surface);
+  --fc-neutral-bg-color: var(--nex-subtle);
+  --fc-today-bg-color: color-mix(in srgb, var(--nex-accent) 5%, transparent);
+  --fc-list-event-hover-bg-color: var(--nex-subtle);
+  padding: 16px;
+  font-size: 12px;
+}
+
+.nex-calendar-toolbar,
+.nex-calendar-date-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nex-calendar-toolbar {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.nex-calendar-date-nav h2 {
+  min-width: 100px;
+  margin: 0 8px;
+  font-size: 16px;
+  font-weight: 550;
+}
+
+.nex-calendar-views [role='tab'] {
+  min-width: 36px;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.nex-calendar-views [aria-selected='true'] {
+  background: var(--nex-subtle);
+  color: var(--nex-text);
+}
+
+.nex-calendar .fc {
+  color: var(--nex-text);
+  font-family: inherit;
+}
+
+.nex-calendar .fc-event {
+  padding: 2px 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.nex-calendar .fc-col-header-cell-cushion {
+  padding-block: 12px;
+  font-weight: 500;
+}
+
+.nex-calendar-day {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.nex-calendar .fc-day-today .nex-calendar-day {
+  background: var(--nex-text);
+  color: var(--nex-surface);
+}
+
+.nex-calendar .fc-multimonth-title {
+  font-size: 14px;
+  font-weight: 550;
+}
+
+@media (width <= 650px) {
+  .nex-calendar {
+    padding: 8px;
+  }
+
+  .nex-calendar .fc-timegrid {
+    overflow-x: auto;
+  }
+
+  .nex-calendar .fc-timegrid > table {
+    min-width: 600px;
+  }
+
+  .nex-calendar-day {
+    width: 24px;
+    height: 24px;
+  }
+}

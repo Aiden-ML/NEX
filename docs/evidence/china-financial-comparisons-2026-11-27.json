@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-27",
+  "candidate_base": "f9724f2bbf607bc56a431492c9048ab9d213303f",
+  "scope": "Current and comparative statement evidence through authenticated ASGI API and real Fast Agent",
+  "sha256": {
+    "src/agentic_rag/capabilities/china_finance.py": "d6cec0701c3c8d4e7204aa4f4e5a24009dffa6169059b9bcb5624c6e0feb4e9f",
+    "scripts/verify_china_financial_business.py": "cb78a0c2c472a42ae011d434231c4ea40df846f841e73098acd5cc1a3bad9d50"
+  },
+  "live_probe": {
+    "scope": "live_chinese_financial_business_api",
+    "checks": {
+      "exact_period": true,
+      "cny_mainland_security": true,
+      "three_original_sources": true,
+      "finite_computed_values": true,
+      "growth_comparison_sources_reproduce_values": true,
+      "liabilities_ratio_matches_source": true,
+      "source_trace_correlation": true,
+      "complete_output": true,
+      "real_agent": true
+    },
+    "capability_run_id": "run_8f4784f8a9c84edc900196ea2561362a",
+    "report_date": "2024-12-31",
+    "ticker": "600519.SH",
+    "currency": "CNY",
+    "source_evidence_count": 5,
+    "comparison_source_evidence_count": 2,
+    "growth_metrics": {
+      "revenue_growth_yoy": 0.15711951294790794,
+      "net_profit_growth_yoy": 0.15238682640365275,
+      "revenue_cagr_3y_same_period": 0.17188560107883522
+    },
+    "fmp_or_sec_used": false,
+    "agent": {
+      "passed": true,
+      "checks": {
+        "financial_tool_called": true,
+        "all_tools_succeeded": true,
+        "valid_source_citations": true,
+        "shared_run_id": true,
+        "completed": true
+      },
+      "run_id": "run_1f6b4a7720de46c980c622608a16ff00",
+      "tool_calls": 1,
+      "evidence_count": 6,
+      "answer_review": "unreviewed_acceptance_artifact",
+      "prompt_tokens": 5737,
+      "completion_tokens": 1753,
+      "answer_sha256": "67da87ff7f4a96cb240c6555e1ec03b5e12e7a018f864ea38b337004cd426d3c"
+    },
+    "passed": true
+  },
+  "local_tests": {
+    "passed": 95,
+    "ruff_check": "passed",
+    "ruff_format": "passed"
+  },
+  "limitations": [
+    "Growth values are reproduced from the returned source snapshots; issuer records are not independently audited",
+    "A-share valuation and full equity-research methods remain unadapted",
+    "This check covers ASGI request execution, not deployment networking"
+  ]
+}
