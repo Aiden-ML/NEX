@@ -2,18 +2,6 @@ name: Chinese font rendering
 
 on:
   pull_request:
-    paths:
-      - 'frontend/app/globals.css'
-      - 'frontend/app/layout.tsx'
-      - 'frontend/components/platform/SignInRobot.tsx'
-      - 'frontend/next.config.mjs'
-      - 'frontend/package.json'
-      - 'frontend/pnpm-lock.yaml'
-      - 'frontend/playwright.config.mjs'
-      - 'frontend/public/brand/sign-in-robot*'
-      - 'frontend/tests/production/font-rendering.spec.mjs'
-      - 'frontend/tests/production/sign-in-robot.spec.mjs'
-      - '.github/workflows/font-rendering.yml'
 
 permissions:
   contents: read
