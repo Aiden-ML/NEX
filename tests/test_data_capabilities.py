@@ -167,6 +167,29 @@ class DataCapabilityTests(unittest.IsolatedAsyncioTestCase):
             await self.execute("query_database", {"source_id": self.source.id})
         self.assertEqual("data_access_denied", denied.exception.code)
 
+    async def test_connection_config_validation_returns_a_fixed_detail(self):
+        app = FastAPI()
+        app.include_router(
+            create_database_connections_router(self.connections, lambda: self.owner)
+        )
+        path = f"/v1/data/sources/{self.source.id}"
+        async with httpx.AsyncClient(
+            transport=httpx.ASGITransport(app=app), base_url="http://test"
+        ) as client:
+            saved = await client.get(path + "/connection")
+            self.assertEqual(200, saved.status_code)
+            invalid = await client.put(path + "/connection", json={"columns": []})
+            self.assertEqual(422, invalid.status_code)
+            self.assertEqual(
+                {"detail": "Invalid database connection or configured columns"},
+                invalid.json(),
+            )
+            unchanged = await client.get(path + "/connection")
+            self.assertEqual(saved.json(), unchanged.json())
+            query = await client.post(path + "/query", json={"limit": 201})
+            self.assertEqual(422, query.status_code)
+            self.assertEqual(["body", "limit"], query.json()["detail"][0]["loc"])
+
     async def test_http_queries_reject_a_connection_change_without_using_the_new_view(
         self,
     ):

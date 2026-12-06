@@ -3,11 +3,10 @@
 from collections.abc import Callable
 from typing import Annotated, Literal
 
-from fastapi import APIRouter, Depends, HTTPException, Request
-from fastapi.exceptions import RequestValidationError
-from fastapi.routing import APIRoute
+from fastapi import APIRouter, Depends
 from pydantic import BaseModel, ConfigDict, Field, SecretStr, StrictBool
 
+from agentic_rag.api.json_body import RedactedValidationRoute
 from agentic_rag.contracts import Principal
 from agentic_rag.runtime.web_search import WebSearch, WebSearchInput
 
@@ -42,21 +41,10 @@ class SearchProbe(WebSearchInput):
     engine_id: str | None = Field(default=None, pattern=r"^search_[a-f0-9]{32}$")
 
 
-class _SearchRoute(APIRoute):
+class _SearchRoute(RedactedValidationRoute):
     """Do not reflect credentials through validation input details."""
 
-    def get_route_handler(self):
-        handler = super().get_route_handler()
-
-        async def handle(request: Request):
-            try:
-                return await handler(request)
-            except RequestValidationError:
-                raise HTTPException(
-                    422, "Invalid search configuration or query"
-                ) from None
-
-        return handle
+    validation_detail = "Invalid search configuration or query"
 
 
 def create_web_search_router(
