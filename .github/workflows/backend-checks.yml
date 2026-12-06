@@ -2,23 +2,6 @@ name: Backend checks
 
 on:
   pull_request:
-    paths:
-      - 'src/**'
-      - 'tests/**'
-      - 'scripts/**'
-      - 'examples/**'
-      - 'pyproject.toml'
-      - 'uv.lock'
-      - 'Dockerfile'
-      - '.dockerignore'
-      - 'LICENSE'
-      - 'NOTICE'
-      - 'THIRD_PARTY_NOTICES.md'
-      - 'docs/licenses/**'
-      - 'docs/api-endpoints.csv'
-      - 'docs/api.md'
-      - 'deploy/nginx/nginx.conf'
-      - '.github/workflows/backend-checks.yml'
   push:
     branches: [dev, 'feat/-platform-integration']
     paths:

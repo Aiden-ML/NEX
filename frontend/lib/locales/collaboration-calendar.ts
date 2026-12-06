@@ -186,6 +186,8 @@ export const collaborationCalendarEnglish: Record<string, string> = {
     'Extracted {value0} subtasks and saved their parent links.',
   '提取{value0}：{value1}': 'Extraction {value0}: {value1}',
   从议题提取子任务: 'Extract subtasks from issue',
+  '上次提取未完成。请先核对执行记录和已有子任务。':
+    'The previous extraction is incomplete. Check its run history and existing subtasks first.',
   '实际执行结果：{value0}{value1}。': 'Execution result: {value0}{value1}.',
   认领并执行此待办: 'Claim and execute todo',
   自动从等待认领队列获取任务: 'Automatically claim tasks from the waiting queue',

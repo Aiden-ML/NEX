@@ -9,7 +9,10 @@ from pydantic import BaseModel, ConfigDict, Field, StrictBool
 from agentic_rag.api.file_body import read_file_body
 from agentic_rag.contracts import Principal
 from agentic_rag.runtime.taskboard import TaskboardGateway, TaskboardUnavailable
-from agentic_rag.runtime.taskboard_jobs import TaskboardJobs
+from agentic_rag.runtime.taskboard_jobs import (
+    TaskboardExtractionConflict,
+    TaskboardJobs,
+)
 
 
 class ImportProject(BaseModel):
@@ -79,7 +82,10 @@ def create_taskboard_router(
 
     @router.post("/issues/{task_id}/extract")
     async def extract(task_id: str, payload: ExtractTasks, principal: Caller):
-        return await jobs.extract(principal, task_id, enqueue=payload.enqueue)
+        try:
+            return await jobs.extract(principal, task_id, enqueue=payload.enqueue)
+        except TaskboardExtractionConflict as error:
+            raise HTTPException(409, str(error)) from error
 
     @router.post("/issues/{task_id}/execute")
     async def execute(task_id: str, principal: Caller):

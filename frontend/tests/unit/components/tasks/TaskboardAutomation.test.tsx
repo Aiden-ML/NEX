@@ -75,4 +75,29 @@ describe('NEX board operations', () => {
     expect(screen.queryByText('自动处理运行中')).not.toBeInTheDocument();
     expect(changed).not.toHaveBeenCalled();
   });
+
+  it('asks users to check existing subtasks after an incomplete extraction', async () => {
+    const originalFetch = globalThis.fetch;
+    const conflict = jest.fn().mockResolvedValue({
+      ok: false,
+      status: 409,
+      headers: new Headers(),
+      json: async () => ({ detail: 'Check the previous extraction and existing child issues' }),
+    });
+    globalThis.fetch = conflict;
+    post.mockImplementationOnce(backendApi.post);
+    try {
+      show();
+      fireEvent.click(await screen.findByRole('combobox', { name: '待处理议题' }));
+      fireEvent.click(await screen.findByRole('option', { name: 'QA-1 · Waiting for review' }));
+      fireEvent.click(screen.getByRole('button', { name: '从议题提取子任务' }));
+      expect(
+        await screen.findByText('上次提取未完成。请先核对执行记录和已有子任务。')
+      ).toBeInTheDocument();
+      expect(conflict).toHaveBeenCalledTimes(1);
+      expect(changed).not.toHaveBeenCalled();
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
 });
