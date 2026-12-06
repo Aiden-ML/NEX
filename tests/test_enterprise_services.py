@@ -326,6 +326,43 @@ class EnterpriseServiceTests(unittest.IsolatedAsyncioTestCase):
         )
         self.assertFalse(child.json()["can_run"])
 
+    async def test_shared_subagent_history_belongs_to_each_caller(self):
+        await self.role()
+        path = f"/v1/workspace/subagents/{self.child['id']}/runs"
+        callers = [self.headers(), self.headers("member")]
+        execution = AgentExecution(
+            "synthetic-run", AgentResponse("Synthetic result", [], []), "success", 1
+        )
+        run_ids = []
+        with patch.object(AgentService, "_run", new_callable=AsyncMock) as generate:
+            generate.return_value = execution
+            for headers in callers:
+                created = await self.client.post(
+                    path, headers=headers, json={"task": "Review synthetic input"}
+                )
+                self.assertEqual(201, created.status_code, created.text)
+                run = created.json()
+                self.assertEqual("succeeded", run["status"])
+                run_ids.append(run["id"])
+            self.assertEqual(2, generate.await_count)
+        self.assertNotEqual(run_ids[0], run_ids[1])
+
+        for headers, run_id in zip(callers, run_ids, strict=True):
+            history = await self.client.get(path, headers=headers)
+            self.assertEqual(200, history.status_code, history.text)
+            self.assertEqual([run_id], [run["id"] for run in history.json()])
+
+        next_page = await self.client.get(
+            path, headers=callers[1], params={"limit": 1, "offset": 1}
+        )
+        self.assertEqual(200, next_page.status_code, next_page.text)
+        self.assertEqual([], next_page.json())
+
+        other_tenant = await self.client.get(
+            path, headers=self.headers("member", tenant="other-org")
+        )
+        self.assertEqual(404, other_tenant.status_code)
+
     async def test_enterprise_management_follows_the_current_administrator_roster(self):
         mcp_path = "/v1/workspace/mcp"
         child_path = "/v1/workspace/subagents"
