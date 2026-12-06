@@ -40,11 +40,11 @@ nex-api,POST,/v1/data/semantic-models/{model_id}/query,query,src/agentic_rag/api
 nex-api,GET,/v1/data/sources,list_sources,src/agentic_rag/api/app.py:724,_principal,state.data_service.list_sources_with_roles; state.enterprise_access.source_ids,frontend/components/collaboration/ConnectedChannels.tsx; frontend/components/workspace/ConnectedCapabilities.tsx; frontend/components/workspace/DataGovernanceManager.tsx; frontend/components/workspace/SemanticWorkbench.tsx; frontend/components/workspace/SourceSyncManager.tsx
 nex-api,POST,/v1/data/sources,register_source,src/agentic_rag/api/app.py:709,_principal,payload.model_dump; state.data_service.register_source; state.enterprise_access.require_admin; state.enterprise_access.set_source; state.enterprise_access.store.transaction,frontend/components/collaboration/ConnectedChannels.tsx; frontend/components/workspace/ConnectedCapabilities.tsx; frontend/components/workspace/DataGovernanceManager.tsx; frontend/components/workspace/SemanticWorkbench.tsx; frontend/components/workspace/SourceSyncManager.tsx
 nex-api,POST,/v1/data/sources/{source_id}/collect,collect_source,src/agentic_rag/api/source_collection.py:21,principal_dependency,collection.collect; result.pop,
-nex-api,GET,/v1/data/sources/{source_id}/connection,inspect,src/agentic_rag/api/database_connections.py:67,principal_dependency,service.inspect,frontend/components/workspace/SemanticWorkbench.tsx
-nex-api,PUT,/v1/data/sources/{source_id}/connection,configure,src/agentic_rag/api/database_connections.py:72,principal_dependency,payload.model_dump; payload.password.get_secret_value; service.configure,frontend/components/workspace/SemanticWorkbench.tsx
-nex-api,POST,/v1/data/sources/{source_id}/connection/test,test,src/agentic_rag/api/database_connections.py:99,principal_dependency,service.inspect,
+nex-api,GET,/v1/data/sources/{source_id}/connection,inspect,src/agentic_rag/api/database_connections.py:82,principal_dependency,service.inspect,frontend/components/workspace/SemanticWorkbench.tsx
+nex-api,PUT,/v1/data/sources/{source_id}/connection,configure,src/agentic_rag/api/database_connections.py:86,principal_dependency,payload.model_dump; payload.password.get_secret_value; service.configure,frontend/components/workspace/SemanticWorkbench.tsx
+nex-api,POST,/v1/data/sources/{source_id}/connection/test,test,src/agentic_rag/api/database_connections.py:119,principal_dependency,service.inspect,
 nex-api,GET,/v1/data/sources/{source_id}/delivery-backlog,inspect_source_delivery_backlog,src/agentic_rag/api/data_files.py:192,principal_dependency,service.get_source_delivery_backlog,
-nex-api,POST,/v1/data/sources/{source_id}/query,query,src/agentic_rag/api/database_connections.py:110,principal_dependency,,
+nex-api,POST,/v1/data/sources/{source_id}/query,query,src/agentic_rag/api/database_connections.py:130,principal_dependency,,
 nex-api,GET,/v1/data/sources/{source_id}/sync,inspect,src/agentic_rag/api/source_sync.py:27,principal_dependency,service.inspect,frontend/components/workspace/SourceSyncManager.tsx
 nex-api,PUT,/v1/data/sources/{source_id}/sync,save,src/agentic_rag/api/source_sync.py:31,principal_dependency,service.save,frontend/components/workspace/SourceSyncManager.tsx
 nex-api,POST,/v1/data/sources/{source_id}/sync/run,run,src/agentic_rag/api/source_sync.py:44,principal_dependency,service.execute; service.inspect,
@@ -183,26 +183,26 @@ nex-api,GET,/v1/workspace/subagents/{subagent_id},get,src/agentic_rag/api/subage
 nex-api,PUT,/v1/workspace/subagents/{subagent_id},edit,src/agentic_rag/api/subagents.py:65,principal_dependency,payload.model_dump; service.save,
 nex-api,GET,/v1/workspace/subagents/{subagent_id}/runs,runs,src/agentic_rag/api/subagents.py:77,principal_dependency,service.runs,
 nex-api,POST,/v1/workspace/subagents/{subagent_id}/runs,run,src/agentic_rag/api/subagents.py:86,principal_dependency,service.run,
-nex-api,DELETE,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:95,principal_dependency,headers.update; service.bridge,
-nex-api,GET,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:95,principal_dependency,headers.update; service.bridge,
-nex-api,HEAD,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:95,principal_dependency,headers.update; service.bridge,
-nex-api,PATCH,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:95,principal_dependency,headers.update; service.bridge,
-nex-api,POST,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:95,principal_dependency,headers.update; service.bridge,
-nex-api,PUT,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:95,principal_dependency,headers.update; service.bridge,
-nex-api,POST,/v1/workspace/taskboard/issues/{task_id}/execute,execute,src/agentic_rag/api/taskboard.py:85,principal_dependency,jobs.execute,
-nex-api,POST,/v1/workspace/taskboard/issues/{task_id}/extract,extract,src/agentic_rag/api/taskboard.py:81,principal_dependency,jobs.extract,
-nex-api,GET,/v1/workspace/taskboard/projects,projects,src/agentic_rag/api/taskboard.py:48,principal_dependency,service.json; service.projects,
-nex-api,POST,/v1/workspace/taskboard/projects/import,import_project,src/agentic_rag/api/taskboard.py:89,principal_dependency,service.import_project,
-nex-api,GET,/v1/workspace/taskboard/projects/{project_id}/issues,issues,src/agentic_rag/api/taskboard.py:58,principal_dependency,service.json; service.require_project,
-nex-api,GET,/v1/workspace/taskboard/projects/{project_id}/policy,policy,src/agentic_rag/api/taskboard.py:73,principal_dependency,jobs.policy,
-nex-api,PUT,/v1/workspace/taskboard/projects/{project_id}/policy,save_policy,src/agentic_rag/api/taskboard.py:77,principal_dependency,jobs.save_policy; payload.model_dump,
-nex-api,GET,/v1/workspace/taskboard/projects/{project_id}/runs,runs,src/agentic_rag/api/taskboard.py:69,principal_dependency,jobs.runs,
+nex-api,DELETE,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:101,principal_dependency,headers.update; service.bridge,
+nex-api,GET,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:101,principal_dependency,headers.update; service.bridge,
+nex-api,HEAD,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:101,principal_dependency,headers.update; service.bridge,
+nex-api,PATCH,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:101,principal_dependency,headers.update; service.bridge,
+nex-api,POST,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:101,principal_dependency,headers.update; service.bridge,
+nex-api,PUT,/v1/workspace/taskboard/bridge/{path:path},bridge,src/agentic_rag/api/taskboard.py:101,principal_dependency,headers.update; service.bridge,
+nex-api,POST,/v1/workspace/taskboard/issues/{task_id}/execute,execute,src/agentic_rag/api/taskboard.py:91,principal_dependency,jobs.execute,
+nex-api,POST,/v1/workspace/taskboard/issues/{task_id}/extract,extract,src/agentic_rag/api/taskboard.py:84,principal_dependency,jobs.extract,
+nex-api,GET,/v1/workspace/taskboard/projects,projects,src/agentic_rag/api/taskboard.py:51,principal_dependency,service.json; service.projects,
+nex-api,POST,/v1/workspace/taskboard/projects/import,import_project,src/agentic_rag/api/taskboard.py:95,principal_dependency,service.import_project,
+nex-api,GET,/v1/workspace/taskboard/projects/{project_id}/issues,issues,src/agentic_rag/api/taskboard.py:61,principal_dependency,service.json; service.require_project,
+nex-api,GET,/v1/workspace/taskboard/projects/{project_id}/policy,policy,src/agentic_rag/api/taskboard.py:76,principal_dependency,jobs.policy,
+nex-api,PUT,/v1/workspace/taskboard/projects/{project_id}/policy,save_policy,src/agentic_rag/api/taskboard.py:80,principal_dependency,jobs.save_policy; payload.model_dump,
+nex-api,GET,/v1/workspace/taskboard/projects/{project_id}/runs,runs,src/agentic_rag/api/taskboard.py:72,principal_dependency,jobs.runs,
 nex-api,GET,/v1/workspace/todos,list_todos,src/agentic_rag/api/workspace.py:236,principal_dependency,store.list_records,
 nex-api,POST,/v1/workspace/todos,create_todo,src/agentic_rag/api/workspace.py:242,principal_dependency,payload.model_dump; store.create,
 nex-api,DELETE,/v1/workspace/todos/{todo_id},delete_todo,src/agentic_rag/api/workspace.py:268,principal_dependency,store.delete,
 nex-api,GET,/v1/workspace/todos/{todo_id},get_todo,src/agentic_rag/api/workspace.py:251,principal_dependency,store.get,
 nex-api,PUT,/v1/workspace/todos/{todo_id},update_todo,src/agentic_rag/api/workspace.py:256,principal_dependency,payload.model_dump; store.update,
 nex-api,GET,/v1/workspace/usage,usage,src/agentic_rag/api/user_settings.py:91,principal_dependency,meter.summary,frontend/components/settings/ConnectedUsage.tsx
-nex-api,GET,/v1/workspace/web-search,configuration,src/agentic_rag/api/web_search.py:72,principal_dependency,service.configuration,frontend/components/settings/ConnectedWebSearch.tsx
-nex-api,PUT,/v1/workspace/web-search,save,src/agentic_rag/api/web_search.py:76,principal_dependency,engine.api_key.get_secret_value; engine.model_dump; engines.append; service.save,frontend/components/settings/ConnectedWebSearch.tsx
-nex-api,POST,/v1/workspace/web-search/search,search,src/agentic_rag/api/web_search.py:87,principal_dependency,service.search,
+nex-api,GET,/v1/workspace/web-search,configuration,src/agentic_rag/api/web_search.py:60,principal_dependency,service.configuration,frontend/components/settings/ConnectedWebSearch.tsx
+nex-api,PUT,/v1/workspace/web-search,save,src/agentic_rag/api/web_search.py:64,principal_dependency,engine.api_key.get_secret_value; engine.model_dump; engines.append; service.save,frontend/components/settings/ConnectedWebSearch.tsx
+nex-api,POST,/v1/workspace/web-search/search,search,src/agentic_rag/api/web_search.py:75,principal_dependency,service.search,

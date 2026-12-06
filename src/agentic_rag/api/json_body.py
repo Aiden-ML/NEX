@@ -1,13 +1,31 @@
-"""Decode bounded JSON after the caller's authentication dependency completes."""
+"""Validate JSON without returning request input in error responses."""
 
 from json import JSONDecodeError, loads
 
-from fastapi import HTTPException, Request
+from fastapi import HTTPException, Request, Response
 from fastapi.exceptions import RequestValidationError
+from fastapi.routing import APIRoute
 from pydantic import BaseModel, ValidationError
 from starlette.requests import ClientDisconnect
 
 from agentic_rag.api.file_body import read_file_body
+
+
+class RedactedValidationRoute(APIRoute):
+    """Return a fixed 422 detail for routes that accept credentials."""
+
+    validation_detail = "Invalid request fields"
+
+    def get_route_handler(self):
+        handler = super().get_route_handler()
+
+        async def handle(request: Request) -> Response:
+            try:
+                return await handler(request)
+            except RequestValidationError:
+                raise HTTPException(422, self.validation_detail) from None
+
+        return handle
 
 
 async def read_json_body[Payload: BaseModel](

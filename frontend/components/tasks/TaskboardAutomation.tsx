@@ -98,7 +98,7 @@ export function TaskboardAutomation({
     runs.reload();
     onChanged();
   };
-  async function perform(action: () => Promise<string>) {
+  async function perform(action: () => Promise<string>, errors?: Partial<Record<number, string>>) {
     if (!api || busy) {
       return;
     }
@@ -109,7 +109,7 @@ export function TaskboardAutomation({
       setFeedback(await action());
       reload();
     } catch (failure) {
-      setError(describeBackendError(failure));
+      setError(describeBackendError(failure, errors));
     } finally {
       setBusy(false);
     }
@@ -151,19 +151,22 @@ export function TaskboardAutomation({
           size="sm"
           disabled={busy || !issueId}
           onClick={() =>
-            void perform(async () => {
-              const result = await api!.post<BoardRun>(`${boardPath}/issues/${issueId}/extract`, {
-                enqueue: true,
-              });
-              return result.status === 'succeeded'
-                ? t('已从议题提取 {value0} 个子任务并保存父子关系。', {
-                    value0: result.result?.children?.length ?? 0,
-                  })
-                : t('提取{value0}：{value1}', {
-                    value0: result.status === 'partial' ? t('部分完成') : t('失败'),
-                    value1: result.error_code ?? '',
-                  });
-            })
+            void perform(
+              async () => {
+                const result = await api!.post<BoardRun>(`${boardPath}/issues/${issueId}/extract`, {
+                  enqueue: true,
+                });
+                return result.status === 'succeeded'
+                  ? t('已从议题提取 {value0} 个子任务并保存父子关系。', {
+                      value0: result.result?.children?.length ?? 0,
+                    })
+                  : t('提取{value0}：{value1}', {
+                      value0: result.status === 'partial' ? t('部分完成') : t('失败'),
+                      value1: result.error_code ?? '',
+                    });
+              },
+              { 409: t('上次提取未完成。请先核对执行记录和已有子任务。') }
+            )
           }
         >
           {t('从议题提取子任务')}
