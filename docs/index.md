@@ -24,7 +24,7 @@
 
 ## 评审与证据
 
-- [开源准备清单](open-source-readiness.md)：当前专项状态和公开前要求。
+- [开源准备清单](open-source-readiness.md)：已验证的公开候选、源码包和正式发布条件。
 - [功能验收](full-functional-acceptance.md)：真实浏览器操作的已测范围。
 - [财报使用闭环](interview-closure-2026-12-03.md)、[面试补强](interview-readiness.md)。
 - [面试演示步骤](interview-demo-runbook.md)、[源码答辩依据](interview-source-defense.md)。
