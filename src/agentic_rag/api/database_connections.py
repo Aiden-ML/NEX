@@ -24,6 +24,12 @@ class _DatabaseConfigurationRoute(RedactedValidationRoute):
     validation_detail = _INVALID_CONNECTION
 
 
+class DatabaseConfigurationError(BaseModel):
+    """Fixed validation detail returned when saving an invalid connection."""
+
+    detail: str
+
+
 class DatabaseConnectionInput(BaseModel):
     """One fixed PostgreSQL relation; a missing password keeps the previous secret."""
 
@@ -93,6 +99,7 @@ def create_database_connections_router(
         "/{source_id}/connection",
         configure,
         methods=["PUT"],
+        responses={422: {"model": DatabaseConfigurationError}},
         route_class_override=_DatabaseConfigurationRoute,
     )
 

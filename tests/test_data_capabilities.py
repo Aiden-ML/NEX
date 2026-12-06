@@ -172,6 +172,16 @@ class DataCapabilityTests(unittest.IsolatedAsyncioTestCase):
         app.include_router(
             create_database_connections_router(self.connections, lambda: self.owner)
         )
+        schema = app.openapi()
+        put = schema["paths"]["/v1/data/sources/{source_id}/connection"]["put"]
+        error_schema = put["responses"]["422"]["content"]["application/json"]["schema"]
+        error_model = error_schema["$ref"].rsplit("/", 1)[-1]
+        self.assertEqual(
+            "string",
+            schema["components"]["schemas"][error_model]["properties"]["detail"][
+                "type"
+            ],
+        )
         path = f"/v1/data/sources/{self.source.id}"
         async with httpx.AsyncClient(
             transport=httpx.ASGITransport(app=app), base_url="http://test"
