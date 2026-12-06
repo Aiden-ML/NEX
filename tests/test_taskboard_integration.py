@@ -16,9 +16,11 @@ from pathlib import Path
 from unittest.mock import AsyncMock, patch
 
 import httpx
+from fastapi import FastAPI
 
 from agentic_rag.agent.service import AgentExecution
 from agentic_rag.api.app import create_app
+from agentic_rag.api.taskboard import create_taskboard_router
 from agentic_rag.capabilities.executor import CapabilityExecutor
 from agentic_rag.contracts import AgentResponse, Principal
 from agentic_rag.persistence.sqlite import SQLiteDatabase
@@ -81,6 +83,74 @@ class TaskboardPolicyTests(unittest.IsolatedAsyncioTestCase):
             ("project", self.owner.tenant_id, self.owner.user_id),
         )
         self.jobs.save_policy(self.owner, "project", True, 1, True)
+
+    async def test_extraction_retains_partial_receipt_and_rejects_repeated_writes(self):
+        task = {
+            "id": "parent",
+            "projectId": "project",
+            "title": "Extract actions",
+            "description": "Synthetic fixture",
+        }
+        child = {
+            "id": "child",
+            "identifier": "TEST-1",
+            "title": "First calculation",
+            "version": 1,
+        }
+        with (
+            patch.object(self.gateway, "task", return_value=task),
+            patch.object(
+                self.gateway,
+                "json",
+                side_effect=[{"task": child}, ValueError("Could not link child")],
+            ) as board,
+        ):
+            receipt = await self.jobs.extract(self.owner, task["id"])
+            self.assertEqual("partial", receipt["status"])
+            self.assertEqual(
+                ["child"], [item["id"] for item in receipt["result"]["children"]]
+            )
+            self.assertEqual(2, board.await_count)
+            app = FastAPI()
+            app.include_router(
+                create_taskboard_router(self.gateway, lambda: self.owner, self.jobs)
+            )
+            async with httpx.AsyncClient(
+                transport=httpx.ASGITransport(app=app), base_url="http://fixture"
+            ) as client:
+                repeated = await client.post(
+                    "/v1/workspace/taskboard/issues/parent/extract", json={}
+                )
+            self.assertEqual(409, repeated.status_code)
+            self.assertIn("existing child issues", repeated.json()["detail"])
+            self.assertEqual(2, board.await_count)
+        self.assertEqual([receipt], self.jobs.runs(self.owner, "project"))
+
+    async def test_extraction_can_retry_after_failure_before_board_write(self):
+        task = {
+            "id": "parent",
+            "projectId": "project",
+            "title": "Extract actions",
+            "description": "Synthetic fixture",
+        }
+        with (
+            patch.object(self.gateway, "task", return_value=task),
+            patch.object(self.gateway, "json") as board,
+            patch.object(
+                FixtureAgent,
+                "run_window",
+                return_value=AgentExecution(
+                    "fixture", AgentResponse("invalid"), "success"
+                ),
+            ) as model,
+        ):
+            first = await self.jobs.extract(self.owner, task["id"])
+            retry = await self.jobs.extract(self.owner, task["id"])
+            self.assertEqual("failed", first["status"])
+            self.assertEqual("failed", retry["status"])
+            self.assertNotEqual(first["id"], retry["id"])
+            self.assertEqual(2, model.await_count)
+            board.assert_not_awaited()
 
     async def test_static_head_checks_the_same_asset_scope_as_get(self):
         with patch.object(

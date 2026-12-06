@@ -32,6 +32,10 @@ def _json_answer(answer):
         ) from None
 
 
+class TaskboardExtractionConflict(ValueError):
+    """The same issue contents already have an incomplete board write."""
+
+
 class TaskboardJobs:
     """Keep extraction receipts and automatic claims in the NEX database.
 
@@ -126,31 +130,60 @@ class TaskboardJobs:
             "result": json.loads(row["result"]) if row["result"] else None,
         }
 
+    def _existing_extraction(self, principal, task, digest):
+        existing = self.database.fetch_all(
+            """SELECT run.* FROM nex_taskboard_extractions AS extraction
+            LEFT JOIN nex_taskboard_runs AS run
+            ON run.tenant_id=extraction.tenant_id AND run.id=extraction.run_id
+            AND run.task_id=extraction.task_id
+            WHERE extraction.tenant_id=? AND extraction.task_id=? AND extraction.content_hash=?""",
+            (principal.tenant_id, task["id"], digest),
+        )
+        if not existing:
+            return None
+        row = existing[0]
+        if row["status"] != "succeeded":
+            raise TaskboardExtractionConflict(
+                "Check the previous extraction and existing child issues before retrying"
+            )
+        return {
+            **dict(row),
+            "result": json.loads(row["result"]) if row["result"] else None,
+        }
+
+    def _reserve_extraction(self, principal, task, digest):
+        # Another request may finish between the first lookup and reservation.
+        with self.database.document_transaction(
+            principal.tenant_id, "board-task:" + task["id"]
+        ):
+            existing = self._existing_extraction(principal, task, digest)
+            if existing is not None:
+                return existing
+            return self._reserve(principal, task, "extract")
+
     async def extract(self, principal, task_id, *, enqueue=True):
         """Generate child issues from the actual description and persist each parent link.
 
         Repeating an unchanged successful extraction returns its receipt. Partial
-        results retain created child IDs so failures cannot masquerade as success.
+        results retain created child IDs. An unchanged issue with an incomplete
+        board write raises TaskboardExtractionConflict before further writes.
         """
         task = await self.gateway.task(principal, task_id)
         digest = hashlib.sha256(
             (task["title"] + "\0" + task["description"]).encode()
         ).hexdigest()
-        existing = self.database.fetch_all(
-            "SELECT run_id,children FROM nex_taskboard_extractions WHERE tenant_id=? AND task_id=? AND content_hash=?",
-            (principal.tenant_id, task["id"], digest),
+        existing = await run_in_threadpool(
+            self._existing_extraction, principal, task, digest
         )
-        if existing:
-            row = self.database.fetch_one(
-                "SELECT * FROM nex_taskboard_runs WHERE tenant_id=? AND id=?",
-                (principal.tenant_id, existing[0]["run_id"]),
-            )
-            return {
-                **dict(row),
-                "result": json.loads(row["result"]) if row["result"] else None,
-            }
+        if existing is not None:
+            return existing
         agent = await run_in_threadpool(self.workspace.require_agent, principal)
-        identifier = await run_in_threadpool(self._reserve, principal, task, "extract")
+        reservation = await run_in_threadpool(
+            self._reserve_extraction, principal, task, digest
+        )
+        if isinstance(reservation, dict):
+            return reservation
+        identifier = reservation
         children = []
         try:
             async with asyncio.timeout(210):

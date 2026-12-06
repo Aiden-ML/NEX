@@ -357,7 +357,7 @@ Agent 中的查询工具调用同一组服务。[独立数据库验收](../tests
 | `GET /projects/{project_id}/issues` | 自动处理面板 | 列出当前租户指定项目的议题 ID、编号、标题和状态 |
 | `GET /projects/{project_id}/runs` | 自动处理面板 | 返回指定项目最近 50 条 NEX 执行回执 |
 | `GET /projects/{project_id}/policy`、`PUT /projects/{project_id}/policy` | 自动处理面板 | 已登记项目的成员可读或首次设置。后续由当前策略所有者或租户管理员修改，启用时需要调用方可用的模型。间隔 1 至 60 分钟 |
-| `POST /issues/{task_id}/extract` | 自动处理面板 | 在当前调用方模型权限下，从已登记项目的议题生成子议题。同一未修改议题复用已有成功回执 |
+| `POST /issues/{task_id}/extract` | 自动处理面板 | 在当前调用方模型权限下，从已登记项目的议题生成子议题。同一未修改议题复用已有成功回执。此前的看板写入未完成时返回 409，请先核对项目执行回执和已有子议题 |
 | `POST /issues/{task_id}/execute` | 自动处理面板 | 在当前调用方模型权限下领取等待中的议题，保存结果并进入人工确认 |
 | `GET /bridge/{path:path}`、`HEAD /bridge/{path:path}`、`POST /bridge/{path:path}`、`PUT /bridge/{path:path}`、`PATCH /bridge/{path:path}`、`DELETE /bridge/{path:path}` | 内嵌任务面板 | 提供允许的静态资源、项目和议题操作。后端在转发前检查路径及对象归属，操作人来自 NEX 会话。面板偏好按租户与账号保存 |
 
