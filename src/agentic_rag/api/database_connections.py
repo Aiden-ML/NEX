@@ -7,12 +7,27 @@ from typing import Annotated, Literal
 from fastapi import APIRouter, Depends, HTTPException, Response
 from pydantic import BaseModel, ConfigDict, Field, SecretStr, field_validator
 
+from agentic_rag.api.json_body import RedactedValidationRoute
 from agentic_rag.contracts import Principal
 from agentic_rag.data_platform.postgres_collection import PostgresCollectionError
 from agentic_rag.runtime.database_connections import (
     DatabaseConfigurationChanged,
     DatabaseConnections,
 )
+
+_INVALID_CONNECTION = "Invalid database connection or configured columns"
+
+
+class _DatabaseConfigurationRoute(RedactedValidationRoute):
+    """Apply the same fixed response to connection body and service validation."""
+
+    validation_detail = _INVALID_CONNECTION
+
+
+class DatabaseConfigurationError(BaseModel):
+    """Fixed validation detail returned when saving an invalid connection."""
+
+    detail: str
 
 
 class DatabaseConnectionInput(BaseModel):
@@ -68,7 +83,6 @@ def create_database_connections_router(
         response.headers["Cache-Control"] = "private, no-store"
         return service.inspect(principal, source_id)
 
-    @router.put("/{source_id}/connection")
     def configure(source_id: str, payload: DatabaseConnectionInput, principal: Caller):
         config = payload.model_dump(by_alias=True)
         config["password"] = (
@@ -79,9 +93,15 @@ def create_database_connections_router(
         try:
             return service.configure(principal, source_id, config)
         except ValueError:
-            raise HTTPException(
-                422, "Invalid database connection or configured columns"
-            ) from None
+            raise HTTPException(422, _INVALID_CONNECTION) from None
+
+    router.add_api_route(
+        "/{source_id}/connection",
+        configure,
+        methods=["PUT"],
+        responses={422: {"model": DatabaseConfigurationError}},
+        route_class_override=_DatabaseConfigurationRoute,
+    )
 
     async def read(source_id, principal, payload):
         try:

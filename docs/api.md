@@ -246,7 +246,7 @@ Data-Juicer 清洗入口未声明 `Depends`，但在读取正文前执行恒定�
 | 方法与路径 | 调用方 | 授权和结果 |
 | --- | --- | --- |
 | `GET /sources/{source_id}/connection` | 数据库连接面板、语义模型编辑页 | 来源 `manager` 读取连接配置。响应保留 `has_password` 并省略密码，禁止缓存 |
-| `PUT /sources/{source_id}/connection` | 数据库连接面板 | 来源 `manager` 保存主机、数据库、表或视图、列和排序。省略 `password` 或传 `null` 保留原密码 |
+| `PUT /sources/{source_id}/connection` | 数据库连接面板 | 来源 `manager` 保存主机、数据库、表或视图、列和排序。省略 `password` 或传 `null` 保留原密码。无效配置返回 422 和固定提示 |
 | `POST /sources/{source_id}/connection/test` | 数据库连接面板 | 来源 `manager` 通过同一只读查询链路测试连接。响应返回列和行数，不包含行内容 |
 | `POST /sources/{source_id}/query` | 数据库查询面板 | 来源 `reader` 可按已配置列做精确值过滤。`limit` 取 1–200，默认 50。`truncated` 表示展示行少于匹配行 |
 | `GET /semantic-models` | 语义工作台 | 返回当前账号可读来源的模型定义。`can_manage` 表示账号拥有对应来源管理权 |
