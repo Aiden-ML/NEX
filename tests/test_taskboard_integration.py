@@ -27,7 +27,10 @@ from agentic_rag.persistence.sqlite import SQLiteDatabase
 from agentic_rag.runtime.business import BusinessRuntime
 from agentic_rag.runtime.config import AppSettings
 from agentic_rag.runtime.taskboard import TaskboardGateway
-from agentic_rag.runtime.taskboard_jobs import TaskboardJobs
+from agentic_rag.runtime.taskboard_jobs import (
+    TaskboardExtractionConflict,
+    TaskboardJobs,
+)
 
 
 class FixtureAgent:
@@ -151,6 +154,26 @@ class TaskboardPolicyTests(unittest.IsolatedAsyncioTestCase):
             self.assertNotEqual(first["id"], retry["id"])
             self.assertEqual(2, model.await_count)
             board.assert_not_awaited()
+
+    async def test_extraction_records_invalid_board_response_without_replay(self):
+        task = {
+            "id": "parent",
+            "projectId": "project",
+            "title": "Extract actions",
+            "description": "Synthetic fixture",
+        }
+        with (
+            patch.object(self.gateway, "task", return_value=task),
+            patch.object(self.gateway, "json", return_value={"task": None}) as board,
+        ):
+            receipt = await self.jobs.extract(self.owner, task["id"])
+            self.assertEqual("failed", receipt["status"])
+            self.assertEqual([], receipt["result"]["children"])
+            self.assertIn("child issue receipt", receipt["error_code"])
+            self.assertEqual([receipt], self.jobs.runs(self.owner, "project"))
+            with self.assertRaises(TaskboardExtractionConflict):
+                await self.jobs.extract(self.owner, task["id"])
+            board.assert_awaited_once()
 
     async def test_static_head_checks_the_same_asset_scope_as_get(self):
         with patch.object(

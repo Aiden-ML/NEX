@@ -15,6 +15,7 @@ from starlette.concurrency import run_in_threadpool
 from agentic_rag.agent.service import AgentWindow
 from agentic_rag.capabilities.contracts import CapabilityError
 from agentic_rag.contracts import Principal
+from agentic_rag.runtime.taskboard import TaskboardUnavailable
 
 LOGGER = logging.getLogger(__name__)
 
@@ -240,7 +241,11 @@ class TaskboardJobs:
                             "status": "todo" if enqueue else "backlog",
                         },
                     )
-                    child = created["task"]
+                    child = created.get("task") if isinstance(created, dict) else None
+                    if not isinstance(child, dict):
+                        raise TaskboardUnavailable(
+                            "Taskboard did not return a child issue receipt"
+                        )
                     children.append(
                         {
                             "id": child["id"],
